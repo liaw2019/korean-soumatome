@@ -17,6 +17,8 @@ const state = {
   activeReadingId: "r-t2-marriage",
   readingTestMode: false,
   atlasSearch: "",
+  atlasLevelFilter: "all",
+  atlasCatFilter: "all",
   vocabLevel: "topik2",
   hangulQuizItem: null,
 };
@@ -37,24 +39,78 @@ function showToast(msg) {
   showToast._t = setTimeout(() => el.classList.remove("show"), 2200);
 }
 
-// Korean SpeechSynthesis TTS
-function speakKorean(text) {
-  if (!("speechSynthesis" in window)) {
-    showToast("Browser TTS not supported here.");
+// Native Korean Audio Engine: Google Translate Korean TTS (with verified ko-KR fallback ONLY)
+let currentAudio = null;
+let audioQueueId = 0;
+
+function splitForTts(text, maxLen = 160) {
+  const cleaned = String(text || "").replace(/\s+/g, " ").trim();
+  if (!cleaned) return [];
+  if (cleaned.length <= maxLen) return [cleaned];
+  const sentences = cleaned.split(/(?<=[.!?])\s+/);
+  const chunks = [];
+  for (const s of sentences) {
+    if (s.length <= maxLen) {
+      chunks.push(s);
+    } else {
+      for (let i = 0; i < s.length; i += maxLen) {
+        chunks.push(s.slice(i, i + maxLen));
+      }
+    }
+  }
+  return chunks.filter(Boolean);
+}
+
+function stopAudio() {
+  audioQueueId++;
+  if (currentAudio) {
+    currentAudio.pause();
+    currentAudio = null;
+  }
+  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+}
+
+function fallbackKoreanSpeech(text, rate) {
+  if (!("speechSynthesis" in window)) return;
+  const voices = window.speechSynthesis.getVoices();
+  const koVoice = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith("ko"));
+  if (!koVoice) {
+    showToast("No Korean voice available offline.");
     return;
   }
   window.speechSynthesis.cancel();
   const utter = new SpeechSynthesisUtterance(text);
   utter.lang = "ko-KR";
-  utter.rate = parseFloat(state.user.preferences.tts_rate || "0.85");
-  const voices = window.speechSynthesis.getVoices();
-  const koVoice = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith("ko"));
-  if (koVoice) utter.voice = koVoice;
+  utter.voice = koVoice;
+  utter.rate = rate;
   window.speechSynthesis.speak(utter);
 }
 
-function stopAudio() {
-  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+function speakKorean(text) {
+  stopAudio();
+  const myId = audioQueueId;
+  const rate = parseFloat(state.user.preferences.tts_rate || "0.85");
+  const chunks = splitForTts(text);
+  if (!chunks.length) return;
+
+  const playNext = (idx) => {
+    if (myId !== audioQueueId || idx >= chunks.length) return;
+    const chunk = chunks[idx];
+    const url = `https://translate.google.com/translate_tts?ie=UTF-8&tl=ko&client=tw-ob&q=${encodeURIComponent(chunk)}`;
+    const audio = new Audio(url);
+    audio.playbackRate = rate;
+    currentAudio = audio;
+    audio.onended = () => playNext(idx + 1);
+    audio.onerror = () => {
+      if (myId !== audioQueueId) return;
+      fallbackKoreanSpeech(chunks.slice(idx).join(" "), rate);
+    };
+    audio.play().catch(() => {
+      if (myId !== audioQueueId) return;
+      fallbackKoreanSpeech(chunks.slice(idx).join(" "), rate);
+    });
+  };
+  playNext(0);
 }
 
 const STORAGE_KEY = "korean_soumatome_state_v1";
@@ -736,33 +792,62 @@ function renderAtlas() {
   const root = document.getElementById("tab-atlas");
   const a = state.content.atlas;
   const q = state.atlasSearch.trim().toLowerCase();
-  const filteredGrammar = state.content.grammar_index.filter(
-    (g) =>
+  const categories = ["all", ...Array.from(new Set(state.content.grammar_index.map((g) => g.category || "General")))];
+
+  const filteredGrammar = state.content.grammar_index.filter((g) => {
+    const matchLevel = state.atlasLevelFilter === "all" || g.level_id === state.atlasLevelFilter;
+    const matchCat = state.atlasCatFilter === "all" || (g.category || "General") === state.atlasCatFilter;
+    const matchSearch =
       !q ||
       g.pattern.toLowerCase().includes(q) ||
       g.meaning.toLowerCase().includes(q) ||
-      g.jp_cn.toLowerCase().includes(q)
-  );
+      g.jp_cn.toLowerCase().includes(q) ||
+      (g.category || "").toLowerCase().includes(q);
+    return matchLevel && matchCat && matchSearch;
+  });
 
   root.innerHTML = `
     <div class="card">
       <div class="section-header">
         <div>
-          <h2>Visual Cheat-Sheet Atlas</h2>
-          <p>Inspired by your reference charts — tap any card to hear Korean audio, or click any Grammar Tree node to jump directly to its Soumatome lesson.</p>
+          <h2>Shin Kanzen Master · Grammar Matrix (${state.content.grammar_index.length} Patterns)</h2>
+          <p>Filter by TOPIK level or function category, or search in English, Korean, Japanese (e.g. しか, ほど), or Chinese. Tap any card to jump to its lesson.</p>
         </div>
-        <input class="search-input" id="atlas-search" type="search" placeholder="Search grammar (e.g. 거든요, ようになる, because)..." value="${esc(state.atlasSearch)}" />
+        <input class="search-input" id="atlas-search" type="search" placeholder="Search grammar (e.g. 밖에, しか, 거든요, cause)..." value="${esc(state.atlasSearch)}" />
       </div>
 
-      <h3 style="margin:0 0 10px; font-size:16px;">Master Grammar Tree (${filteredGrammar.length} patterns)</h3>
-      <div class="atlas-grid-6" style="grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));">
+      <div class="pill-row" style="margin-bottom:8px;">
+        ${[
+          ["all", "All Levels"],
+          ["topik1", "TOPIK 1"],
+          ["topik2", "TOPIK 2"],
+          ["topik34", "TOPIK 3–4"],
+        ]
+          .map(
+            ([id, label]) =>
+              `<button class="filter-pill ${state.atlasLevelFilter === id ? "active" : ""}" data-alvl="${id}">${label}</button>`
+          )
+          .join("")}
+      </div>
+
+      <div class="pill-row" style="margin-bottom:14px;">
+        ${categories
+          .map(
+            (cat) =>
+              `<button class="filter-pill ${state.atlasCatFilter === cat ? "active" : ""}" data-acat="${esc(cat)}">${cat === "all" ? "All Categories" : esc(cat)}</button>`
+          )
+          .join("")}
+      </div>
+
+      <h3 style="margin:0 0 10px; font-size:15px;">Showing ${filteredGrammar.length} of ${state.content.grammar_index.length} grammar points</h3>
+      <div class="atlas-grid-6" style="grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));">
         ${filteredGrammar
           .map(
             (g) => `
           <div class="atlas-cell" data-jump-level="${esc(g.level_id)}" data-jump-day="${esc(g.day_id)}">
-            <div style="display:flex; justify-content:space-between; align-items:center; gap:4px; margin-bottom:4px;">
-              <span class="badge soft">${esc(g.level_badge)}</span>
-              <span style="font-size:11px; color:var(--muted);">${esc(g.day_label)}</span>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:4px; margin-bottom:5px;">
+              <span class="badge soft">${esc(g.level_badge)} · ${esc(g.category || "General")}</span>
+              <span style="font-size:11px; color:var(--muted);">${esc(g.day_label.split("·")[0].trim())}</span>
             </div>
             <div class="atlas-ko" style="font-size:14.5px;">${esc(g.pattern)}</div>
             <div class="atlas-en">${esc(g.meaning)}</div>
@@ -912,6 +997,20 @@ function renderAtlas() {
     nextInput.setSelectionRange(nextInput.value.length, nextInput.value.length);
   };
 
+  root.querySelectorAll("[data-alvl]").forEach((b) => {
+    b.onclick = () => {
+      state.atlasLevelFilter = b.dataset.alvl;
+      renderAtlas();
+    };
+  });
+
+  root.querySelectorAll("[data-acat]").forEach((b) => {
+    b.onclick = () => {
+      state.atlasCatFilter = b.dataset.acat;
+      renderAtlas();
+    };
+  });
+
   root.querySelectorAll("[data-jump-day]").forEach((el) => {
     el.onclick = () => {
       state.activeLevelId = el.dataset.jumpLevel;
@@ -1049,8 +1148,18 @@ async function init() {
   document.getElementById("tts-rate").onchange = async (e) => {
     state.user.preferences.tts_rate = e.target.value;
     await apiPost("/api/preferences", { key: "tts_rate", value: e.target.value });
-    showToast(`Audio speed set to ${e.target.value}×`);
+    showToast(`Korean audio speed: ${e.target.value}×`);
   };
+
+  const savedTheme = localStorage.getItem("korean_soumatome_theme");
+  if (savedTheme === "dark") document.body.classList.add("dark");
+  const themeBtn = document.getElementById("theme-toggle");
+  if (themeBtn) {
+    themeBtn.onclick = () => {
+      const isDark = document.body.classList.toggle("dark");
+      localStorage.setItem("korean_soumatome_theme", isDark ? "dark" : "light");
+    };
+  }
 
   renderProgressStrip();
   renderSoumatome();

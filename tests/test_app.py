@@ -49,7 +49,7 @@ def test_content_structure(client: TestClient):
     assert all(chunk["romaja"] for s in marriage["sentences"] for chunk in s["chunks"])
 
     assert len(data["atlas"]["core_verbs"]) == 36
-    assert len(data["grammar_index"]) >= 18
+    assert len(data["grammar_index"]) >= 105
 
 
 def test_progress_bookmarks_and_preferences(client: TestClient):

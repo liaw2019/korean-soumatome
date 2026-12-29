@@ -65,6 +65,7 @@ def get_all_content():
                         {
                             "id": g["id"],
                             "pattern": g["pattern"],
+                            "category": g.get("category", "General"),
                             "meaning": g["meaning"],
                             "jp_cn": g["jp_cn"],
                             "level_id": lvl["id"],
