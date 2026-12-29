@@ -1,0 +1,3706 @@
+{
+  "hangul": {
+    "overview": {
+      "title": "Hangul Mnemonic Lab (한글)",
+      "subtitle": "Shape-based English, Japanese & Chinese mnemonics + 7-sound batchim & pronunciation shift rules to unlock fast reading.",
+      "tip": "Korean blocks always read Left → Right, Top → Bottom. If you know Japanese, tense consonants (ㄲ ㄸ ㅃ ㅆ ㅉ) feel just like holding a tiny っ before releasing the sound!"
+    },
+    "basic_consonants": [
+      {
+        "char": "ㄱ",
+        "name": "기역 (giyeok)",
+        "sound": "g / k",
+        "sample": "가",
+        "sample_romaja": "ga",
+        "mnemonic": "Looks like a Gun (G) or Japanese ク. Voiceless k- at start, voiced -g- between vowels.",
+        "jp_cn": "JP: か/が · CN: 哥(不送气)"
+      },
+      {
+        "char": "ㄴ",
+        "name": "니은 (nieun)",
+        "sound": "n",
+        "sample": "나",
+        "sample_romaja": "na",
+        "mnemonic": "Looks like a Nose (N) pointing down and right. Tongue tip touches behind upper teeth.",
+        "jp_cn": "JP: な · CN: 呢"
+      },
+      {
+        "char": "ㄷ",
+        "name": "디귿 (digeut)",
+        "sound": "d / t",
+        "sample": "다",
+        "sample_romaja": "da",
+        "mnemonic": "Looks like a Door (D) frame. Soft t- at start of a word, clear -d- between vowels.",
+        "jp_cn": "JP: た/だ · CN: 得(不送气)"
+      },
+      {
+        "char": "ㄹ",
+        "name": "리을 (rieul)",
+        "sound": "r / l",
+        "sample": "라",
+        "sample_romaja": "ra",
+        "mnemonic": "Winds like a Rattlesnake or River (R/L). Flap 'r' (like Japanese ら) initially, clear 'l' at syllable end.",
+        "jp_cn": "JP: ら行 (初声) / L (받침)"
+      },
+      {
+        "char": "ㅁ",
+        "name": "미음 (mieum)",
+        "sound": "m",
+        "sample": "마",
+        "sample_romaja": "ma",
+        "mnemonic": "Exact shape of a Mouth (M) — identical to Chinese 口!",
+        "jp_cn": "CN: 口 (形) · JP: ま"
+      },
+      {
+        "char": "ㅂ",
+        "name": "비읍 (bieup)",
+        "sound": "b / p",
+        "sample": "바",
+        "sample_romaja": "ba",
+        "mnemonic": "Looks like a Bucket (B) half-filled with water.",
+        "jp_cn": "JP: ぱ/ば · CN: 博(不送气)"
+      },
+      {
+        "char": "ㅅ",
+        "name": "시옷 (siot)",
+        "sound": "s / sh",
+        "sample": "사",
+        "sample_romaja": "sa",
+        "mnemonic": "Looks like a Summit / Chinese 人 (Standing person → S). Becomes 'sh' before 이/야/여/요/유.",
+        "jp_cn": "CN: 人 (形) · JP: さ (し before i)"
+      },
+      {
+        "char": "ㅇ",
+        "name": "이응 (ieung)",
+        "sound": "∅ / -ng",
+        "sample": "아",
+        "sample_romaja": "a",
+        "mnemonic": "A Zero (0) circle: silent placeholder at the start of a syllable; '-ng' (like Chinese -ng) at the bottom.",
+        "jp_cn": "初声=无音 · 받침=CN -ng (昂)"
+      },
+      {
+        "char": "ㅈ",
+        "name": "지읒 (jieut)",
+        "sound": "j / ch",
+        "sample": "자",
+        "sample_romaja": "ja",
+        "mnemonic": "A person (ㅅ) wearing a Jester hat (J). Soft 'ch' at start, 'j' between vowels.",
+        "jp_cn": "JP: じゃ/ちゃ · CN: 资(不送气)"
+      },
+      {
+        "char": "ㅊ",
+        "name": "치읓 (chieut)",
+        "sound": "ch (aspirated)",
+        "sample": "차",
+        "sample_romaja": "cha",
+        "mnemonic": "ㅈ with an extra plume on top → strong puff of air: CH!",
+        "jp_cn": "CN: 差/车 (送气) · JP: ちゃ(息強く)"
+      },
+      {
+        "char": "ㅋ",
+        "name": "키읔 (kieuk)",
+        "sound": "k (aspirated)",
+        "sample": "카",
+        "sample_romaja": "ka",
+        "mnemonic": "Looks like a Key (K) — ㄱ with an extra horizontal stroke for strong air.",
+        "jp_cn": "CN: 科 (送气) · JP: か(息強く)"
+      },
+      {
+        "char": "ㅌ",
+        "name": "티읕 (tieut)",
+        "sound": "t (aspirated)",
+        "sample": "타",
+        "sample_romaja": "ta",
+        "mnemonic": "Looks like stacked Teeth (T) / capital E — ㄷ with an extra stroke for strong air.",
+        "jp_cn": "CN: 他 (送气) · JP: た(息強く)"
+      },
+      {
+        "char": "ㅍ",
+        "name": "피읖 (pieup)",
+        "sound": "p (aspirated)",
+        "sample": "파",
+        "sample_romaja": "pa",
+        "mnemonic": "Two Pillars (P) or Greek Pi (π) — strong puff of air.",
+        "jp_cn": "CN: 怕 (送气) · JP: ぱ(息強く)"
+      },
+      {
+        "char": "ㅎ",
+        "name": "히읗 (hieut)",
+        "sound": "h",
+        "sample": "하",
+        "sample_romaja": "ha",
+        "mnemonic": "A person's head (ㅇ) wearing a Hat (H)!",
+        "jp_cn": "JP: は · CN: 哈"
+      }
+    ],
+    "tense_consonants": [
+      {
+        "char": "ㄲ",
+        "name": "쌍기역",
+        "sound": "kk",
+        "sample": "까",
+        "sample_romaja": "kka",
+        "mnemonic": "Tense, zero-air burst. Think Japanese っか (sokuon tension).",
+        "jp_cn": "JP: っか · CN: 紧音 g"
+      },
+      {
+        "char": "ㄸ",
+        "name": "쌍디귿",
+        "sound": "tt",
+        "sample": "따",
+        "sample_romaja": "tta",
+        "mnemonic": "Tense, zero-air burst. Think Japanese った.",
+        "jp_cn": "JP: った · CN: 紧音 d"
+      },
+      {
+        "char": "ㅃ",
+        "name": "쌍비읍",
+        "sound": "pp",
+        "sample": "빠",
+        "sample_romaja": "ppa",
+        "mnemonic": "Tense, zero-air burst. Think Japanese っぱ.",
+        "jp_cn": "JP: っぱ · CN: 紧音 b"
+      },
+      {
+        "char": "ㅆ",
+        "name": "쌍시옷",
+        "sound": "ss",
+        "sample": "싸",
+        "sample_romaja": "ssa",
+        "mnemonic": "Sharp, tight 'ss' hiss. Think Japanese っさ.",
+        "jp_cn": "JP: っさ · CN: 紧音 s"
+      },
+      {
+        "char": "ㅉ",
+        "name": "쌍지읒",
+        "sound": "jj",
+        "sample": "짜",
+        "sample_romaja": "jja",
+        "mnemonic": "Tight, unreleased 'jj'. Think Japanese っちゃ.",
+        "jp_cn": "JP: っちゃ · CN: 紧音 j"
+      }
+    ],
+    "basic_vowels": [
+      {
+        "char": "ㅏ",
+        "name": "아",
+        "sound": "a",
+        "sample": "아",
+        "sample_romaja": "a",
+        "mnemonic": "Line points Right (After / Ah!). Open 'a' like father.",
+        "jp_cn": "JP: あ · CN: 啊"
+      },
+      {
+        "char": "ㅓ",
+        "name": "어",
+        "sound": "eo",
+        "sample": "어",
+        "sample_romaja": "eo",
+        "mnemonic": "Line points Left (inward). Relaxed 'uh/aw' — drop jaw without rounding lips!",
+        "jp_cn": "CN: 鹅(嘴张大) · JP: お(唇を丸めない)"
+      },
+      {
+        "char": "ㅗ",
+        "name": "오",
+        "sound": "o",
+        "sample": "오",
+        "sample_romaja": "o",
+        "mnemonic": "Line points Up (Over). Tightly rounded lips 'o'.",
+        "jp_cn": "JP: お(唇を丸く) · CN: 哦"
+      },
+      {
+        "char": "ㅜ",
+        "name": "우",
+        "sound": "u",
+        "sample": "우",
+        "sample_romaja": "u",
+        "mnemonic": "Line points Down (Under). Rounded 'oo' like moon.",
+        "jp_cn": "JP: う(唇を突き出す) · CN: 乌"
+      },
+      {
+        "char": "ㅡ",
+        "name": "으",
+        "sound": "eu",
+        "sample": "으",
+        "sample_romaja": "eu",
+        "mnemonic": "Flat horizontal horizon: pull lips flat like a grimace ('eugh').",
+        "jp_cn": "JP: う(平唇) · CN: 丝(sī)的韵母"
+      },
+      {
+        "char": "ㅣ",
+        "name": "이",
+        "sound": "i",
+        "sample": "이",
+        "sample_romaja": "i",
+        "mnemonic": "Standing Tree (ee). Smile wide: 'ee'.",
+        "jp_cn": "JP: い · CN: 衣"
+      },
+      {
+        "char": "ㅑ",
+        "name": "야",
+        "sound": "ya",
+        "sample": "야",
+        "sample_romaja": "ya",
+        "mnemonic": "Double stroke = add 'y' → y + a = ya.",
+        "jp_cn": "JP: や · CN: 呀"
+      },
+      {
+        "char": "ㅕ",
+        "name": "여",
+        "sound": "yeo",
+        "sample": "여",
+        "sample_romaja": "yeo",
+        "mnemonic": "Double stroke = add 'y' → y + eo = yeo.",
+        "jp_cn": "JP: よ(平唇) · CN: y+eo"
+      },
+      {
+        "char": "ㅛ",
+        "name": "요",
+        "sound": "yo",
+        "sample": "요",
+        "sample_romaja": "yo",
+        "mnemonic": "Double stroke = add 'y' → y + o = yo.",
+        "jp_cn": "JP: よ · CN: 哟"
+      },
+      {
+        "char": "ㅠ",
+        "name": "유",
+        "sound": "yu",
+        "sample": "유",
+        "sample_romaja": "yu",
+        "mnemonic": "Double stroke = add 'y' → y + u = yu.",
+        "jp_cn": "JP: ゆ · CN: 优(短)"
+      }
+    ],
+    "compound_vowels": [
+      {
+        "char": "ㅐ",
+        "name": "애",
+        "sound": "ae",
+        "sample": "애",
+        "sample_romaja": "ae",
+        "mnemonic": "ㅏ + ㅣ (looks like H). Modern speech: sounds like 'eh' (merged with ㅔ).",
+        "jp_cn": "JP: え (口やや広め)"
+      },
+      {
+        "char": "ㅔ",
+        "name": "에",
+        "sound": "e",
+        "sample": "에",
+        "sample_romaja": "e",
+        "mnemonic": "ㅓ + ㅣ. Standard 'eh' sound.",
+        "jp_cn": "JP: え · CN: 欸"
+      },
+      {
+        "char": "ㅒ",
+        "name": "얘",
+        "sound": "yae",
+        "sample": "얘",
+        "sample_romaja": "yae",
+        "mnemonic": "ㅑ + ㅣ = yeh (same sound as ㅖ in daily speech).",
+        "jp_cn": "JP: いぇ"
+      },
+      {
+        "char": "ㅖ",
+        "name": "예",
+        "sound": "ye",
+        "sample": "예",
+        "sample_romaja": "ye",
+        "mnemonic": "ㅕ + ㅣ = yeh (e.g. 예 = yes).",
+        "jp_cn": "JP: いぇ · CN: 耶"
+      },
+      {
+        "char": "ㅘ",
+        "name": "와",
+        "sound": "wa",
+        "sample": "와",
+        "sample_romaja": "wa",
+        "mnemonic": "ㅗ + ㅏ = o + a → wa.",
+        "jp_cn": "JP: わ · CN: 哇"
+      },
+      {
+        "char": "ㅙ",
+        "name": "왜",
+        "sound": "wae",
+        "sample": "왜",
+        "sample_romaja": "wae",
+        "mnemonic": "ㅗ + ㅐ = wae (e.g. 왜 = why). Sounds like ㅞ & ㅚ.",
+        "jp_cn": "JP: うぇ · CN: 喂"
+      },
+      {
+        "char": "ㅚ",
+        "name": "외",
+        "sound": "oe (we)",
+        "sample": "외",
+        "sample_romaja": "oe",
+        "mnemonic": "ㅗ + ㅣ = pronounced 'we' in modern Seoul Korean (e.g. 외국).",
+        "jp_cn": "JP: うぇ · CN: 喂"
+      },
+      {
+        "char": "ㅝ",
+        "name": "워",
+        "sound": "wo",
+        "sample": "워",
+        "sample_romaja": "wo",
+        "mnemonic": "ㅜ + ㅓ = u + eo → wo (e.g. 고마워).",
+        "jp_cn": "JP: うぉ · CN: 我"
+      },
+      {
+        "char": "ㅞ",
+        "name": "웨",
+        "sound": "we",
+        "sample": "웨",
+        "sample_romaja": "we",
+        "mnemonic": "ㅜ + ㅔ = we (used in loanwords like 웨딩).",
+        "jp_cn": "JP: うぇ"
+      },
+      {
+        "char": "ㅟ",
+        "name": "위",
+        "sound": "wi",
+        "sample": "위",
+        "sample_romaja": "wi",
+        "mnemonic": "ㅜ + ㅣ = wi (e.g. 위 = above/up).",
+        "jp_cn": "JP: うぃ · CN: 威"
+      },
+      {
+        "char": "ㅢ",
+        "name": "의",
+        "sound": "ui",
+        "sample": "의",
+        "sample_romaja": "ui",
+        "mnemonic": "ㅡ + ㅣ. Start of word: 'eui' (의사); inside word: 'i' (편의점); possessive particle 의: 'e'!",
+        "jp_cn": "助词の「의」は「에(e)」と発音"
+      }
+    ],
+    "batchim_rules": [
+      {
+        "group": "ㄱ, ㅋ, ㄲ",
+        "final_sound": "[k̚] (unreleased k)",
+        "example": "박 / 부엌 / 밖",
+        "pronunciation": "[박 / 부억 / 박]",
+        "tip": "Stop air at back of throat, do NOT release."
+      },
+      {
+        "group": "ㄴ",
+        "final_sound": "[n]",
+        "example": "산 / 눈",
+        "pronunciation": "[산 / 눈]",
+        "tip": "Clear 'n' — tongue tip stays on roof."
+      },
+      {
+        "group": "ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, ㅊ, ㅎ",
+        "final_sound": "[t̚] (unreleased t)",
+        "example": "곧 / 밭 / 옷 / 낮 / 꽃",
+        "pronunciation": "[곧 / 받 / 옫 / 낟 / 꼳]",
+        "tip": "7 letters all collapse to one unreleased [t̚] at syllable end!"
+      },
+      {
+        "group": "ㄹ",
+        "final_sound": "[l]",
+        "example": "달 / 물",
+        "pronunciation": "[달 / 물]",
+        "tip": "Always 'L' (never 'R') when at the bottom."
+      },
+      {
+        "group": "ㅁ",
+        "final_sound": "[m]",
+        "example": "밤 / 마음",
+        "pronunciation": "[밤 / 마음]",
+        "tip": "Close both lips cleanly."
+      },
+      {
+        "group": "ㅂ, ㅍ",
+        "final_sound": "[p̚] (unreleased p)",
+        "example": "밥 / 앞",
+        "pronunciation": "[밥 / 압]",
+        "tip": "Close lips and hold — no puff of air."
+      },
+      {
+        "group": "ㅇ",
+        "final_sound": "[ŋ] (-ng)",
+        "example": "방 / 사랑",
+        "pronunciation": "[방 / 사랑]",
+        "tip": "Exact same as Chinese -ng or English 'song'."
+      }
+    ],
+    "sound_changes": [
+      {
+        "id": "liaison",
+        "name": "Liaison (연음화)",
+        "rule": "Batchim + ㅇ (vowel) → Batchim slides into the next syllable!",
+        "examples": [
+          {
+            "written": "한국어",
+            "spoken": "한구거",
+            "romaja": "han-gu-geo",
+            "meaning": "Korean language"
+          },
+          {
+            "written": "먹어요",
+            "spoken": "머거요",
+            "romaja": "meo-geo-yo",
+            "meaning": "eat"
+          },
+          {
+            "written": "음악",
+            "spoken": "으막",
+            "romaja": "eu-mak",
+            "meaning": "music"
+          }
+        ],
+        "why": "Number 1 reason reading feels slow: train your eyes to slide the bottom consonant straight into the following ㅇ!"
+      },
+      {
+        "id": "nasalization",
+        "name": "Nasalization (비음화)",
+        "rule": "Stops [k/t/p] before ㄴ/ㅁ turn into nasal [ㅇ/ㄴ/ㅁ]!",
+        "examples": [
+          {
+            "written": "합니다",
+            "spoken": "함니다",
+            "romaja": "ham-ni-da",
+            "meaning": "do (formal)"
+          },
+          {
+            "written": "학년",
+            "spoken": "항년",
+            "romaja": "hang-nyeon",
+            "meaning": "school year (学年)"
+          },
+          {
+            "written": "있는",
+            "spoken": "인는",
+            "romaja": "in-neun",
+            "meaning": "existing"
+          }
+        ],
+        "why": "Makes transitions effortless: ㅂ+ㄴ → ㅁ+ㄴ (like how '합니다' is always 'hamnida')."
+      },
+      {
+        "id": "liquidization",
+        "name": "Liquidization (유음화)",
+        "rule": "ㄴ + ㄹ or ㄹ + ㄴ → both become ㄹ + ㄹ [ll]!",
+        "examples": [
+          {
+            "written": "신라",
+            "spoken": "실라",
+            "romaja": "sil-la",
+            "meaning": "Silla"
+          },
+          {
+            "written": "설날",
+            "spoken": "설랄",
+            "romaja": "seol-lal",
+            "meaning": "Lunar New Year"
+          },
+          {
+            "written": "연락",
+            "spoken": "열락",
+            "romaja": "yeol-lak",
+            "meaning": "contact (連絡)"
+          }
+        ],
+        "why": "Super common in Sino-Korean words (連絡 연락 → yeollak, 便利 편리 → pyeolli)."
+      },
+      {
+        "id": "aspiration",
+        "name": "Aspiration (거센소리되기)",
+        "rule": "ㅎ merges with ㄱ/ㄷ/ㅂ/ㅈ → ㅋ/ㅌ/ㅍ/ㅊ!",
+        "examples": [
+          {
+            "written": "좋다",
+            "spoken": "조타",
+            "romaja": "jo-ta",
+            "meaning": "to be good"
+          },
+          {
+            "written": "어떻게",
+            "spoken": "어떠케",
+            "romaja": "eo-tteo-ke",
+            "meaning": "how"
+          },
+          {
+            "written": "축하",
+            "spoken": "추카",
+            "romaja": "chu-ka",
+            "meaning": "congratulations (祝賀)"
+          }
+        ],
+        "why": "Explains why 좋다 sounds like 'jota' and 많다 sounds like 'manta'."
+      },
+      {
+        "id": "palatalization",
+        "name": "Palatalization (구개음화)",
+        "rule": "Batchim ㄷ/ㅌ + 이 → 지/치!",
+        "examples": [
+          {
+            "written": "같이",
+            "spoken": "가치",
+            "romaja": "ga-chi",
+            "meaning": "together"
+          },
+          {
+            "written": "굳이",
+            "spoken": "구지",
+            "romaja": "gu-ji",
+            "meaning": "stubbornly / intentionally"
+          }
+        ],
+        "why": "Classic Sejong 1 word: 같이 is ALWAYS pronounced 'gachi'!"
+      },
+      {
+        "id": "tensification",
+        "name": "Tensification (경음화)",
+        "rule": "Stop batchim [k/t/p] + plain ㄱ/ㄷ/ㅂ/ㅅ/ㅈ → tense ㄲ/ㄸ/ㅃ/ㅆ/ㅉ!",
+        "examples": [
+          {
+            "written": "학교",
+            "spoken": "학꾜",
+            "romaja": "hak-kkyo",
+            "meaning": "school (学校)"
+          },
+          {
+            "written": "식당",
+            "spoken": "식땅",
+            "romaja": "sik-ttang",
+            "meaning": "restaurant (食堂)"
+          },
+          {
+            "written": "학생",
+            "spoken": "학쌩",
+            "romaja": "hak-ssaeng",
+            "meaning": "student (学生)"
+          }
+        ],
+        "why": "Just like Japanese 促音 (がっこう gakkou → hak-kkyo!)."
+      }
+    ]
+  },
+  "soumatome": {
+    "pacing_guide": {
+      "title": "Soumatome-Style Daily Pacing Roadmap",
+      "subtitle": "1–2 focused pages per day (15–20 min). Built for English/Japanese/Chinese speakers moving from Sejong 1–3 & Vitamin 1–2 into TOPIK II.",
+      "current_beacon": {
+        "day_id": "t2-w3-d1",
+        "label": "Halfway Sejong 3 (Your Current Spot)",
+        "advice": "Skim TOPIK 1 & TOPIK 2 Weeks 1–2 as a 5-min speed-check, then start daily deep study at TOPIK 2 · Week 3, Day 1 alongside 1 short Reading passage per day."
+      },
+      "tracks": [
+        {
+          "id": "topik1",
+          "badge": "TOPIK 1",
+          "title": "TOPIK I · Level 1 (Foundations)",
+          "textbooks": "Sejong 1–2 · Vitamin Korean 1",
+          "pace": "2 Weeks · 10 Daily Spreads · ~15 min/day",
+          "vocab_target": "~800 core words",
+          "goal": "Master particle nuance (은/는 vs 이/가), tenses, negation, basic connectors, and noun modifiers."
+        },
+        {
+          "id": "topik2",
+          "badge": "TOPIK 2",
+          "title": "TOPIK I · Level 2 (Elementary-Intermediate)",
+          "textbooks": "Sejong 2–3 (Dream Sower) · Vitamin Korean 2",
+          "pace": "4 Weeks · 12 Daily Spreads · ~20 min/day",
+          "vocab_target": "~1,800 words",
+          "goal": "Conquer Sejong 3: guesses, state changes, soft endings (-거든요/-네요), habits, and indirect quotation (-대요)."
+        },
+        {
+          "id": "topik34",
+          "badge": "TOPIK 3–4",
+          "title": "TOPIK II · Level 3–4 Bridge",
+          "textbooks": "Sejong 4 · Vitamin Korean 3",
+          "pace": "2 Weeks · 6 Daily Spreads · ~25 min/day",
+          "vocab_target": "~3,500 words",
+          "goal": "Handle TOPIK II essays & news: negative causes (-느라고/-는 바람에), conditions (-기만 하면 되다), nuances (-다니/-나 마나)."
+        }
+      ]
+    },
+    "levels": [
+      {
+        "id": "topik1",
+        "badge": "TOPIK 1",
+        "title": "TOPIK 1 · Core Foundations",
+        "textbooks": "Sejong 1–2 · Vitamin Korean 1",
+        "weeks": [
+          {
+            "id": "t1-w1",
+            "title": "Week 1 · Sentence Skeleton, Particles & Negation",
+            "days": [
+              {
+                "id": "t1-w1-d1",
+                "day_label": "Day 1",
+                "title": "Identity, Topic vs Subject & Copula",
+                "textbook_ref": "Sejong 1 Ch 1–2 · Vitamin 1 Ch 1",
+                "est_minutes": 15,
+                "summary": "If you know Japanese は vs が, Korean 은/는 vs 이/가 is almost a 1:1 mirror!",
+                "grammar": [
+                  {
+                    "id": "g-ieyo",
+                    "pattern": "N-이에요/예요 & N-이/가 아니다",
+                    "meaning": "To be N / To NOT be N",
+                    "conjugation": "Consonant + 이에요 / Vowel + 예요 · Neg: N-이/가 아니에요",
+                    "jp_cn": "JP: 〜です / 〜ではありません · CN: 是 / 不是",
+                    "nuance": "Unlike English 'not', 아니다 ALWAYS requires the subject particle 이/가 before it!",
+                    "examples": [
+                      {
+                        "ko": "저는 회사원이에요.",
+                        "romaja": "jeo-neun hoe-sa-won-i-e-yo.",
+                        "en": "I am an office worker.",
+                        "jp_cn": "会社員 (회사원) = かいしゃいん"
+                      },
+                      {
+                        "ko": "이것은 커피가 아니에요.",
+                        "romaja": "i-geo-seun keo-pi-ga a-ni-e-yo.",
+                        "en": "This is not coffee.",
+                        "jp_cn": "コーヒーではありません"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "g-eunneun-iga",
+                    "pattern": "N-은/는 vs N-이/가",
+                    "meaning": "Topic/Contrast marker vs Subject/New-info marker",
+                    "conjugation": "Consonant + 은 / 이 · Vowel + 는 / 가",
+                    "jp_cn": "JP: は (은/는) vs が (이/가) — nearly identical!",
+                    "nuance": "Use 은/는 for known topics, general facts, or contrast ('A is..., but B is...'). Use 이/가 for new info, answering 'who/what?', or before 있다/없다/아니다.",
+                    "examples": [
+                      {
+                        "ko": "일본어는 쉬운데 한국어는 조금 어려워요.",
+                        "romaja": "il-bo-neo-neun swi-un-de han-gu-geo-neun jo-geum eo-ryeo-wo-yo.",
+                        "en": "Japanese is easy, but Korean is a bit hard.",
+                        "jp_cn": "Contrast は…は…"
+                      },
+                      {
+                        "ko": "비가 와요.",
+                        "romaja": "bi-ga wa-yo.",
+                        "en": "It is raining.",
+                        "jp_cn": "雨が降っています (neutral observation → が)"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "g-e-eseo",
+                    "pattern": "Place-에 vs Place-에서",
+                    "meaning": "Static location / destination vs Action location / 'from'",
+                    "conjugation": "Noun + 에 (있다/없다/가다/오다) · Noun + 에서 (action verbs)",
+                    "jp_cn": "JP: に (에) vs で・から (에서) · CN: 在(静态)/去 vs 在(动作)/从",
+                    "nuance": "Direct JP parallel: 집**에** 있어요 (家にいる) vs 카페**에서** 공부해요 (カフェで勉強する).",
+                    "examples": [
+                      {
+                        "ko": "도서관에 책이 많아요.",
+                        "romaja": "do-seo-gwa-ne chae-gi ma-na-yo.",
+                        "en": "There are many books in the library.",
+                        "jp_cn": "図書館 (도서관) = としょかん"
+                      },
+                      {
+                        "ko": "도서관에서 한국어를 공부해요.",
+                        "romaja": "do-seo-gwa-ne-seo han-gu-geo-reul gong-bu-hae-yo.",
+                        "en": "I study Korean at the library.",
+                        "jp_cn": "図書館で韓国語を勉強します"
+                      }
+                    ]
+                  }
+                ],
+                "quiz": [
+                  {
+                    "q": "Choose the right particle: 저는 학생___ 아니에요.",
+                    "options": [
+                      "은",
+                      "이",
+                      "를",
+                      "에"
+                    ],
+                    "answer": 1,
+                    "explain": "아니다 always takes 이/가 (학생 ends in consonant → 학생이 아니에요)."
+                  },
+                  {
+                    "q": "카페___ 친구를 만나요. (Meet a friend at a café)",
+                    "options": [
+                      "에",
+                      "에서",
+                      "을",
+                      "로"
+                    ],
+                    "answer": 1,
+                    "explain": "만나다 is an action happening at a place → 에서 (like JP で)."
+                  }
+                ]
+              },
+              {
+                "id": "t1-w1-d2",
+                "day_label": "Day 2",
+                "title": "Negation (안 / 못) & Desires / Polite Requests",
+                "textbook_ref": "Sejong 1 Ch 5–8 · Vitamin 1 Ch 3",
+                "est_minutes": 15,
+                "summary": "Distinguish 'won't' (안) vs 'can't' (못), express wants, and ask politely.",
+                "grammar": [
+                  {
+                    "id": "g-an-mot",
+                    "pattern": "안 / -지 않다 vs 못 / -지 못하다",
+                    "meaning": "Don't (choice/fact) vs Can't (inability/circumstance)",
+                    "conjugation": "안/못 + V (Note: N + 안/못 + 하다!) · Stem + -지 않다/못하다",
+                    "jp_cn": "JP: 〜ない (안) vs 〜できない (못) · CN: 不 vs 不能/没能",
+                    "nuance": "For 하다 verbs with a noun (공부하다, 운동하다), put 안/못 BEFORE 하다: 공부 안 해요, 운동 못 해요! (Never *안 공부해요).",
+                    "examples": [
+                      {
+                        "ko": "저는 결혼하지 않아요.",
+                        "romaja": "jeo-neun gyeol-ho-na-ji a-na-yo.",
+                        "en": "I don't plan to get married.",
+                        "jp_cn": "結婚しません (choice)"
+                      },
+                      {
+                        "ko": "배가 아파서 매운 음식을 못 먹어요.",
+                        "romaja": "bae-ga a-pa-seo mae-un eum-si-geul mon meo-geo-yo.",
+                        "en": "My stomach hurts so I can't eat spicy food.",
+                        "jp_cn": "食べられません (inability)"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "g-gosipda",
+                    "pattern": "V-고 싶다",
+                    "meaning": "Want to V (1st & 2nd person only!)",
+                    "conjugation": "Verb stem + 고 싶다 → 고 싶어요",
+                    "jp_cn": "JP: 〜たい · CN: 想做…",
+                    "nuance": "Just like Japanese 〜たい vs 〜たがる: for 3rd person ('he/she wants to'), use V-고 싶어하다!",
+                    "examples": [
+                      {
+                        "ko": "서울에 여행 가고 싶어요.",
+                        "romaja": "seo-u-re yeo-haeng ga-go si-peo-yo.",
+                        "en": "I want to travel to Seoul.",
+                        "jp_cn": "ソウルへ旅行に行きたいです"
+                      },
+                      {
+                        "ko": "오늘은 집에서 쉬고 싶어요.",
+                        "romaja": "o-neu-reun ji-be-seo swi-go si-peo-yo.",
+                        "en": "Today I want to rest at home.",
+                        "jp_cn": "今日は家で休みたいです"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "g-useyo-juseyo",
+                    "pattern": "V-(으)세요 & V-아/어 주세요",
+                    "meaning": "Please do (polite command) / Please do FOR me",
+                    "conjugation": "Consonant + 으세요 / Vowel or ㄹ-drop + 세요 · V-아/어 주세요",
+                    "jp_cn": "JP: 〜てください (세요) / 〜てくれますか (아/어 주세요) · CN: 请… / 请帮我…",
+                    "nuance": "Use -아/어 주세요 whenever the action benefits the speaker (e.g. 'please explain for me': 설명해 주세요).",
+                    "examples": [
+                      {
+                        "ko": "천천히 말해 주세요.",
+                        "romaja": "cheon-cheo-ni ma-rae ju-se-yo.",
+                        "en": "Please speak slowly (for me).",
+                        "jp_cn": "ゆっくり話してください"
+                      },
+                      {
+                        "ko": "여기에 앉으세요.",
+                        "romaja": "yeo-gi-e an-jeu-se-yo.",
+                        "en": "Please sit here.",
+                        "jp_cn": "ここに座ってください"
+                      }
+                    ]
+                  }
+                ],
+                "quiz": [
+                  {
+                    "q": "How do you say 'I didn't study yesterday'?",
+                    "options": [
+                      "안 공부했어요",
+                      "공부 안 했어요",
+                      "공부 못 해요",
+                      "안 공부해요"
+                    ],
+                    "answer": 1,
+                    "explain": "With N+하다 verbs, 안 goes right before 하다 → 공부 안 했어요."
+                  },
+                  {
+                    "q": "Which fits: 'My friend wants to learn Korean'?",
+                    "options": [
+                      "친구가 한국어를 배우고 싶어요",
+                      "친구가 한국어를 배우고 싶어해요"
+                    ],
+                    "answer": 1,
+                    "explain": "3rd person desire uses -고 싶어하다 (just like JP 〜たがっている)."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "t1-w2",
+            "title": "Week 2 · Connectors, Time Clauses & Noun Modifiers",
+            "days": [
+              {
+                "id": "t1-w2-d1",
+                "day_label": "Day 3",
+                "title": "Linking Actions: -고, -아/어서, -(으)면서",
+                "textbook_ref": "Sejong 1 Ch 10–12 · Vitamin 1 Ch 5",
+                "est_minutes": 15,
+                "summary": "The 3 essential glue connectors for smooth, multi-clause sentences.",
+                "grammar": [
+                  {
+                    "id": "g-go-aseo",
+                    "pattern": "V-고 vs A/V-아/어서",
+                    "meaning": "And / then (independent) vs Because / and then (tight sequence)",
+                    "conjugation": "Stem + 고 · Stem + 아/어서 (NO past tense -았/었 before -아/어서!)",
+                    "jp_cn": "JP: 〜て (고/아/어서) / 〜ので (아/어서) · CN: 和·然后 vs 因为·接着",
+                    "nuance": "CRITICAL RULE: Never attach -았/었- before -아/어서, and never use -아/어서 with imperatives (-세요) or suggestions (-읍시다)! Use -(으)니까 instead.",
+                    "examples": [
+                      {
+                        "ko": "친구를 만나서 밥을 먹었어요.",
+                        "romaja": "chin-gu-reul man-na-seo ba-beul meo-geo-sseo-yo.",
+                        "en": "I met my friend and ate (with them).",
+                        "jp_cn": "友達に会って(そのまま一緒に)食べた"
+                      },
+                      {
+                        "ko": "날씨가 추워서 코트를 입었어요.",
+                        "romaja": "nal-ssi-ga chu-wo-seo ko-teu-reul i-beo-sseo-yo.",
+                        "en": "Because it was cold, I wore a coat.",
+                        "jp_cn": "寒かったのでコートを着た"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "g-myeonseo",
+                    "pattern": "V-(으)면서",
+                    "meaning": "While doing V1, (same subject) does V2",
+                    "conjugation": "Consonant + 으면서 / Vowel or ㄹ + 면서",
+                    "jp_cn": "JP: 〜ながら · CN: 一边…一边…",
+                    "nuance": "Both clauses MUST have the exact same subject!",
+                    "examples": [
+                      {
+                        "ko": "음악을 들으면서 산책해요.",
+                        "romaja": "eu-ma-geul deu-reu-myeon-seo san-chae-kae-yo.",
+                        "en": "I take a walk while listening to music.",
+                        "jp_cn": "音楽を聴きながら散歩します (散策)"
+                      }
+                    ]
+                  }
+                ],
+                "quiz": [
+                  {
+                    "q": "Which sentence is grammatically CORRECT?",
+                    "options": [
+                      "피곤했어서 일찍 잤어요.",
+                      "피곤해서 일찍 잤어요.",
+                      "피곤해서 일찍 자세요."
+                    ],
+                    "answer": 1,
+                    "explain": "Never put past tense -았/었- before -아/어서, and don't pair -아/어서 with commands (-세요)."
+                  }
+                ]
+              },
+              {
+                "id": "t1-w2-d2",
+                "day_label": "Day 4",
+                "title": "Ability, Permission & Noun Modifiers (관형형)",
+                "textbook_ref": "Sejong 2 Ch 1–4 · Vitamin 1 Ch 6",
+                "est_minutes": 20,
+                "summary": "Turning verbs/adjectives into noun modifiers is the #1 key to reading Korean paragraphs fast!",
+                "grammar": [
+                  {
+                    "id": "g-su-itda",
+                    "pattern": "V-(으)ㄹ 수 있다 / 없다 & -아/어도 되다 / -(으)면 안 되다",
+                    "meaning": "Can / cannot V · May I V / Must not V",
+                    "conjugation": "V-(으)ㄹ 수 있어요/없어요 · V-아/어도 돼요 · V-(으)면 안 돼요",
+                    "jp_cn": "JP: 〜ことができる / 〜てもいい / 〜てはいけない · CN: 能/不能 · 可以/不可以",
+                    "nuance": "Asking permission: 여기에서 사진을 찍어도 돼요? (May I take photos here?).",
+                    "examples": [
+                      {
+                        "ko": "한국 신문을 조금 읽을 수 있어요.",
+                        "romaja": "han-guk sin-mu-neul jo-geum il-geul su i-sseo-yo.",
+                        "en": "I can read Korean newspapers a little.",
+                        "jp_cn": "新聞 (신문) = しんぶん"
+                      },
+                      {
+                        "ko": "도서관에서 떠들면 안 돼요.",
+                        "romaja": "do-seo-gwa-ne-seo tteo-deul-myeon an dwae-yo.",
+                        "en": "You must not make noise in the library.",
+                        "jp_cn": "騒いではいけません"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "g-modifiers",
+                    "pattern": "Noun Modifiers: A-(으)ㄴ N · V-는 N (pres) · V-(으)ㄴ N (past) · V-(으)ㄹ N (fut)",
+                    "meaning": "Adjective/Verb describing a Noun (the N that...)",
+                    "conjugation": "Adj: -(으)ㄴ · Verb Present: -는 · Verb Past: -(으)ㄴ · Verb Future: -(으)ㄹ",
+                    "jp_cn": "JP: 連体形 (食べる人 / 食べた人) · CN: …的 + 名词",
+                    "nuance": "Remember the 3-way Verb split: 먹는 음식 (food I eat), 먹은 음식 (food I ate), 먹을 음식 (food I will eat). Adjectives ONLY use -(으)ㄴ (예쁜 꽃, 좋은 책)!",
+                    "examples": [
+                      {
+                        "ko": "제가 어제 본 영화가 정말 재미있었어요.",
+                        "romaja": "je-ga eo-je bon yeong-hwa-ga jeong-mal jae-mi-i-sseo-sseo-yo.",
+                        "en": "The movie I watched yesterday was really fun.",
+                        "jp_cn": "昨日見た映画 (보다 → 본)"
+                      },
+                      {
+                        "ko": "주말에 만날 친구에게 연락했어요.",
+                        "romaja": "ju-ma-re man-nal chin-gu-e-ge yeol-la-kae-sseo-yo.",
+                        "en": "I contacted the friend I'll meet on the weekend.",
+                        "jp_cn": "週末に会う(予定の)友達 (만나다 → 만날)"
+                      }
+                    ]
+                  }
+                ],
+                "quiz": [
+                  {
+                    "q": "Translate 'the book I am reading now': 지금 ___ 책",
+                    "options": [
+                      "읽은",
+                      "읽는",
+                      "읽을"
+                    ],
+                    "answer": 1,
+                    "explain": "Present-tense verb modifier always uses -는 → 읽는 책."
+                  },
+                  {
+                    "q": "Translate 'delicious food' (맛있다 is special: takes -는!):",
+                    "options": [
+                      "맛있는 음식",
+                      "맛있은 음식",
+                      "맛있을 음식"
+                    ],
+                    "answer": 0,
+                    "explain": "있다/없다 words (맛있다, 재미있다) ALWAYS take -는 as modifiers!"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "topik2",
+        "badge": "TOPIK 2",
+        "title": "TOPIK 2 · Sejong 2–3 & Vitamin 2 Core",
+        "textbooks": "Dream Sower / Sejong 2–3 · Vitamin Korean 2",
+        "weeks": [
+          {
+            "id": "t2-w1",
+            "title": "Week 1 · Intentions, Decisions & Trying Things",
+            "days": [
+              {
+                "id": "t2-w1-d1",
+                "day_label": "Day 1",
+                "title": "Plans & Decisions: -(으)려고 하다 vs -기로 하다",
+                "textbook_ref": "Sejong 2 Ch 11–13 · Vitamin 2 Ch 1",
+                "est_minutes": 18,
+                "summary": "Compare 'intend to' vs 'decided/promised to', plus 'try doing' and past experience.",
+                "grammar": [
+                  {
+                    "id": "g-ryeogo-giro",
+                    "pattern": "V-(으)려고 하다 vs V-기로 하다",
+                    "meaning": "Intend to / plan to vs Decided to / agreed to",
+                    "conjugation": "V-(으)려고 해요 (intention) · V-기로 했어요 (decision already made!)",
+                    "jp_cn": "JP: 〜ようと思う vs 〜ことにする · CN: 打算做 vs 决定做",
+                    "nuance": "-기로 하다 is almost always used in the past tense (-기로 했어요 = 'decided to', just like JP 〜ことにした).",
+                    "examples": [
+                      {
+                        "ko": "올해 토픽 3급을 따려고 해요.",
+                        "romaja": "ol-hae to-pik sam-geu-beul tta-ryeo-go hae-yo.",
+                        "en": "I plan to get TOPIK Level 3 this year.",
+                        "jp_cn": "TOPIK3級を取ろうと思っています"
+                      },
+                      {
+                        "ko": "매일 한국어 짧은 글을 읽기로 했어요.",
+                        "romaja": "mae-il han-gu-geo jjal-beun geu-reul il-kki-ro hae-sseo-yo.",
+                        "en": "I decided to read a short Korean passage every day.",
+                        "jp_cn": "毎日短い文を読むことにしました"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "g-boda-jeok",
+                    "pattern": "V-아/어 보다 & V-(으)ㄴ 적이 있다/없다",
+                    "meaning": "Try doing V / Have (never) experienced V",
+                    "conjugation": "V-아/어 봐요 · V-(으)ㄴ 적이 있어요/없어요",
+                    "jp_cn": "JP: 〜てみる / 〜たことがある · CN: 试着做 / 曾经做过",
+                    "nuance": "Combine them for 'have tried doing': 먹어 본 적이 있어요 (食べてみたことがある).",
+                    "examples": [
+                      {
+                        "ko": "이 옷을 한번 입어 봐도 돼요?",
+                        "romaja": "i o-seul han-beon i-beo bwa-do dwae-yo?",
+                        "en": "May I try on these clothes?",
+                        "jp_cn": "一度着てみてもいいですか"
+                      },
+                      {
+                        "ko": "제주도에 가 본 적이 없어요.",
+                        "romaja": "je-ju-do-e ga bon jeo-gi eop-sseo-yo.",
+                        "en": "I have never been to Jeju Island.",
+                        "jp_cn": "済州島に行ったことがありません"
+                      }
+                    ]
+                  }
+                ],
+                "quiz": [
+                  {
+                    "q": "We decided to meet at 6 PM: 6시에 ___.",
+                    "options": [
+                      "만나기로 했어요",
+                      "만나려고 했어요",
+                      "만나 본 적이 있어요"
+                    ],
+                    "answer": 0,
+                    "explain": "Mutual decision/agreement uses -기로 했어요 (〜ことにした)."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "t2-w2",
+            "title": "Week 2 · Conditions, Purpose & Background (-(으)ㄴ/는데)",
+            "days": [
+              {
+                "id": "t2-w2-d1",
+                "day_label": "Day 2",
+                "title": "Background -(으)ㄴ/는데, Purpose -기 위해서 & Reasons",
+                "textbook_ref": "Sejong 3 Ch 1–5 · Vitamin 2 Ch 3",
+                "est_minutes": 20,
+                "summary": "Master the single most versatile connector in spoken Korean: -(으)ㄴ/는데.",
+                "grammar": [
+                  {
+                    "id": "g-neunde",
+                    "pattern": "A-(으)ㄴ데 / V-는데 / N-인데",
+                    "meaning": "Sets background context / soft 'but' / 'and so...'",
+                    "conjugation": "Verb + 는데 · Adj + (으)ㄴ데 · Noun + 인데 · Past + 았/었는데",
+                    "jp_cn": "JP: 〜んですが / 〜けれど · CN: …但是 / (铺垫背景)",
+                    "nuance": "Used constantly before asking a question, making a request, or contrasting two facts. Think Japanese 〜んですが!",
+                    "examples": [
+                      {
+                        "ko": "한국어를 배우고 있는데 읽기가 좀 어려워요.",
+                        "romaja": "han-gu-geo-reul bae-u-go in-neun-de il-kki-ga jom eo-ryeo-wo-yo.",
+                        "en": "I'm learning Korean, and/but reading is a bit tough.",
+                        "jp_cn": "韓国語を習っているんですが、読むのが少し難しいです"
+                      },
+                      {
+                        "ko": "지금 시간이 있는데 같이 커피 마실까요?",
+                        "romaja": "ji-geum si-ga-ni in-neun-de ga-chi keo-pi ma-sil-kka-yo?",
+                        "en": "I have time right now, so shall we grab coffee?",
+                        "jp_cn": "今時間があるんですが、一緒にコーヒー飲みましょうか"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "g-giwihaeseo",
+                    "pattern": "V-기 위해서 / N-을/를 위해서",
+                    "meaning": "In order to V / For the sake of N",
+                    "conjugation": "Verb stem + 기 위해서 · Noun + 을/를 위해서",
+                    "jp_cn": "JP: 〜ために · CN: 为了…",
+                    "nuance": "Slightly more formal/emphatic than -(으)려고. Appears constantly in TOPIK reading passages.",
+                    "examples": [
+                      {
+                        "ko": "건강을 위해서 매일 운동해요.",
+                        "romaja": "geon-gang-eul wi-hae-seo mae-il un-dong-hae-yo.",
+                        "en": "I exercise every day for my health.",
+                        "jp_cn": "健康(건강)のために毎日運動します"
+                      },
+                      {
+                        "ko": "한국 친구와 이야기하기 위해서 공부해요.",
+                        "romaja": "han-guk chin-gu-wa i-ya-gi-ha-gi wi-hae-seo gong-bu-hae-yo.",
+                        "en": "I study in order to chat with Korean friends.",
+                        "jp_cn": "韓国の友達と話すために勉強します"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "g-nikka-ttaemune",
+                    "pattern": "-(으)니까 vs -기 때문에",
+                    "meaning": "Because (subjective / pairs with commands) vs Because (clear objective cause)",
+                    "conjugation": "A/V-(으)니까 (OK with -세요/-읍시다!) · A/V-기 때문에 / N 때문에",
+                    "jp_cn": "JP: 〜から (니까) vs 〜せいで・〜ため (때문에) · CN: 因为(可接祈使) vs 因为(客观原因)",
+                    "nuance": "When giving advice/suggestions ('It's cold, so wear a coat!'), ALWAYS use -(으)니까, never -아/어서 or -기 때문에!",
+                    "examples": [
+                      {
+                        "ko": "비가 오니까 우산을 가져가세요.",
+                        "romaja": "bi-ga o-ni-kka u-sa-neul ga-jyeo-ga-se-yo.",
+                        "en": "Since it's raining, please take an umbrella.",
+                        "jp_cn": "雨が降っているから傘を持っていってください"
+                      },
+                      {
+                        "ko": "눈이 많이 왔기 때문에 길이 막혀요.",
+                        "romaja": "nu-ni ma-ni wat-kki ttae-mu-ne gi-ri ma-kyeo-yo.",
+                        "en": "Because it snowed heavily, the road is jammed.",
+                        "jp_cn": "雪がたくさん降ったため道が混んでいます"
+                      }
+                    ]
+                  }
+                ],
+                "quiz": [
+                  {
+                    "q": "Choose the natural sentence for giving advice: 'It's late, so take a taxi.'",
+                    "options": [
+                      "늦어서 택시를 타세요.",
+                      "늦으니까 택시를 타세요.",
+                      "늦기 때문에 택시를 타세요."
+                    ],
+                    "answer": 1,
+                    "explain": "With commands (-세요) or suggestions (-ㄹ까요), use -(으)니까!"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "t2-w3",
+            "title": "Week 3 · Halfway Sejong 3: Changes, Guesses & Sequences",
+            "is_current_week": true,
+            "days": [
+              {
+                "id": "t2-w3-d1",
+                "day_label": "Day 3 · YOU ARE HERE",
+                "title": "State Changes (-게 되다), Sequences (-고 나서) & Ongoing (-고 있다)",
+                "textbook_ref": "Sejong 3 Ch 6–8 (Dream Sower) · Vitamin 2 Ch 4",
+                "est_minutes": 20,
+                "is_current_day": true,
+                "summary": "Right at your Sejong 3 midpoint! These 3 patterns appear on almost every TOPIK reading page.",
+                "grammar": [
+                  {
+                    "id": "g-gedoeda",
+                    "pattern": "V-게 되다",
+                    "meaning": "Come to / end up / turn out to V (change by circumstance)",
+                    "conjugation": "Verb stem + 게 되다 → 게 됐어요 (came to / ended up)",
+                    "jp_cn": "JP: 〜ようになる / 〜ことになる · CN: 变得… / 成为…",
+                    "nuance": "Exact twin of Japanese 〜ようになる & 〜ことになる! Emphasizes a shift in state or circumstance rather than pure willpower.",
+                    "examples": [
+                      {
+                        "ko": "한국 드라마를 자주 보면서 한국어에 관심이 생기게 됐어요.",
+                        "romaja": "han-guk deu-ra-ma-reul ja-ju bo-myeon-seo han-gu-geo-e gwan-si-mi saeng-gi-ge dwae-sseo-yo.",
+                        "en": "While watching K-dramas often, I came to get interested in Korean.",
+                        "jp_cn": "興味を持つようになりました"
+                      },
+                      {
+                        "ko": "다음 달에 서울로 출장을 가게 됐어요.",
+                        "romaja": "da-eum da-re seo-ul-lo chul-jang-eul ga-ge dwae-sseo-yo.",
+                        "en": "It turned out I'm going on a business trip to Seoul next month.",
+                        "jp_cn": "出張に行くことになりました (出張 = 출장)"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "g-gonaseo",
+                    "pattern": "V-고 나서",
+                    "meaning": "After finishing V1, do V2",
+                    "conjugation": "Verb stem + 고 나서 (stronger 'after completion' than plain -고)",
+                    "jp_cn": "JP: 〜てから · CN: 做完…以后",
+                    "nuance": "Highlights that V1 is completely finished before V2 begins. Never used with adjectives.",
+                    "examples": [
+                      {
+                        "ko": "숙제를 다 하고 나서 게임을 했어요.",
+                        "romaja": "suk-jje-reul da ha-go na-seo ge-i-meul hae-sseo-yo.",
+                        "en": "After finishing all my homework, I played games.",
+                        "jp_cn": "宿題を全部してからゲームをした"
+                      },
+                      {
+                        "ko": "밥을 먹고 나서 커피를 마셔요.",
+                        "romaja": "ba-beul meok-kko na-seo keo-pi-reul ma-syeo-yo.",
+                        "en": "After eating, I drink coffee.",
+                        "jp_cn": "ご飯を食べてからコーヒーを飲みます"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "g-goitda",
+                    "pattern": "V-고 있다",
+                    "meaning": "Be in the middle of V-ing / wearing (resultant state)",
+                    "conjugation": "Verb stem + 고 있어요 (Honorific: -고 계세요)",
+                    "jp_cn": "JP: 〜ている · CN: 正在做… / 穿着…",
+                    "nuance": "Just like Japanese 着ている, Korean 입고 있다 / 쓰고 있다 means 'currently wearing' (clothes/glasses/hat)!",
+                    "examples": [
+                      {
+                        "ko": "지금 세종 3권을 공부하고 있어요.",
+                        "romaja": "ji-geum se-jong sam-gwo-neul gong-bu-ha-go i-sseo-yo.",
+                        "en": "I am currently studying Sejong Book 3.",
+                        "jp_cn": "今セジョン3巻を勉強しています"
+                      },
+                      {
+                        "ko": "안경을 쓰고 있는 사람이 제 친구예요.",
+                        "romaja": "an-gyeong-eul sseu-go in-neun sa-ra-mi je chin-gu-ye-yo.",
+                        "en": "The person wearing glasses is my friend.",
+                        "jp_cn": "眼鏡をかけている人 (眼鏡 = 안경)"
+                      }
+                    ]
+                  }
+                ],
+                "quiz": [
+                  {
+                    "q": "Translate 'I ended up working in Tokyo (東京で働くことになった)': 도쿄에서 일하___.",
+                    "options": [
+                      "게 됐어요",
+                      "고 나서요",
+                      "기 위해서요"
+                    ],
+                    "answer": 0,
+                    "explain": "-게 되다 matches Japanese 〜ことになる / 〜ようになる."
+                  },
+                  {
+                    "q": "Translate 'After waking up, I drink water': 일어나___ 물을 마셔요.",
+                    "options": [
+                      "게 되고",
+                      "고 나서",
+                      "고 있어서"
+                    ],
+                    "answer": 1,
+                    "explain": "-고 나서 = 〜てから (after completing V1)."
+                  }
+                ]
+              },
+              {
+                "id": "t2-w3-d2",
+                "day_label": "Day 4",
+                "title": "Guesses & Soft Questions: -것 같다, -나 보다, -(으)ㄹ 줄 알다",
+                "textbook_ref": "Sejong 3 Ch 8–10 · Vitamin 2 Ch 5",
+                "est_minutes": 20,
+                "summary": "Sound natural and polite by softening statements and questions (all featured in your grammar chart!).",
+                "grammar": [
+                  {
+                    "id": "g-geotgatda",
+                    "pattern": "A-(으)ㄴ / V-는 / -(으)ㄹ 것 같다",
+                    "meaning": "It seems / looks like / I think (soft opinion or guess)",
+                    "conjugation": "Adj: -(으)ㄴ 것 같다 · Verb pres: -는 것 같다 · Past: -(으)ㄴ 것 같다 · Future/Guess: -(으)ㄹ 것 같다",
+                    "jp_cn": "JP: 〜みたいだ / 〜と思う · CN: 好像… / 似乎…",
+                    "nuance": "Koreans use -(으)ㄹ 것 같다 constantly to soften opinions ('I think it'll be good' = 좋을 것 같아요), just like Japanese いいと思います.",
+                    "examples": [
+                      {
+                        "ko": "내일은 비가 올 것 같아요.",
+                        "romaja": "nae-i-reun bi-ga ol kkeot ga-ta-yo.",
+                        "en": "It looks like it's going to rain tomorrow.",
+                        "jp_cn": "明日は雨が降りそうです"
+                      },
+                      {
+                        "ko": "이 식당 음식이 맛있는 것 같아요.",
+                        "romaja": "i sik-ttang eum-si-gi ma-sin-neun geot ga-ta-yo.",
+                        "en": "This restaurant's food seems delicious.",
+                        "jp_cn": "美味しいみたいです"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "g-naboda",
+                    "pattern": "V-나 보다 / A-(으)ㄴ가 보다",
+                    "meaning": "Must be / seems like (inference from direct evidence!)",
+                    "conjugation": "Verb + 나 보다 · Adj + (으)ㄴ가 보다 · Past + 았/었나 보다",
+                    "jp_cn": "JP: 〜ようだ / 〜らしい (根拠あり) · CN: 看来… / 好像(有依据)",
+                    "nuance": "Stronger evidence-based guess than -것 같다 (e.g. seeing wet streets → 비가 왔나 봐요 = 'It must have rained!').",
+                    "examples": [
+                      {
+                        "ko": "길이 젖어 있어요. 밤에 비가 왔나 봐요.",
+                        "romaja": "gi-ri jeo-jeo i-sseo-yo. ba-me bi-ga wan-na bwa-yo.",
+                        "en": "The street is wet. It must have rained last night.",
+                        "jp_cn": "夜に雨が降ったみたいですね"
+                      },
+                      {
+                        "ko": "사람들이 줄을 길게 서 있어요. 정말 유명한가 봐요.",
+                        "romaja": "sa-ram-deu-ri ju-reul gil-ge seo i-sseo-yo. jeong-mal yu-myeong-han-ga bwa-yo.",
+                        "en": "People are lining up long. It must be really famous.",
+                        "jp_cn": "本当に有名みたいですね (有名 = 유명)"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "g-jul-alda",
+                    "pattern": "V-(으)ㄹ 줄 알다 / 모르다 & -나요? / -(으)ㄴ가요?",
+                    "meaning": "Know how to V / Don't know how to V · Soft polite questions",
+                    "conjugation": "V-(으)ㄹ 줄 알아요/몰라요 · Verb/있다/없다 + 나요? · Adj + (으)ㄴ가요?",
+                    "jp_cn": "JP: 〜方を知っている / 〜でしょうか(柔らかな質問) · CN: 会做… / 委婉疑问",
+                    "nuance": "Watch the double meaning of -줄 알다: with -(으)ㄹ (운전할 줄 알아요) = 'know how to drive'; with past -(으)ㄴ/는 줄 알았어요 = 'I thought that...'!",
+                    "examples": [
+                      {
+                        "ko": "김치를 만들 줄 알아요?",
+                        "romaja": "gim-chi-reul man-deul jjul a-ra-yo?",
+                        "en": "Do you know how to make kimchi?",
+                        "jp_cn": "キムチの作り方を知っていますか"
+                      },
+                      {
+                        "ko": "여기가 좀 추운가요? 문 닫을까요?",
+                        "romaja": "yeo-gi-ga jom chu-un-ga-yo? mun da-deul-kka-yo?",
+                        "en": "Is it a bit cold in here? Shall I close the door?",
+                        "jp_cn": "少し寒いですか？ (soft question)"
+                      }
+                    ]
+                  }
+                ],
+                "quiz": [
+                  {
+                    "q": "You see your friend yawning nonstop. Best evidence-based guess: 많이 피곤___.",
+                    "options": [
+                      "한가 봐요",
+                      "할 줄 알아요",
+                      "하나요"
+                    ],
+                    "answer": 0,
+                    "explain": "피곤하다 is an adjective → -(으)ㄴ가 보다 (피곤한가 봐요 = must be tired)."
+                  },
+                  {
+                    "q": "Soft polite question with 있다: 혹시 시간 ___?",
+                    "options": [
+                      "있은가요?",
+                      "있나요?",
+                      "있는가요?"
+                    ],
+                    "answer": 1,
+                    "explain": "있다/없다 naturally take -나요? → 시간 있나요?"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "t2-w4",
+            "title": "Week 4 · Conversational Nuance & Indirect Quotation (-대요)",
+            "days": [
+              {
+                "id": "t2-w4-d1",
+                "day_label": "Day 5",
+                "title": "Conversational Endings: -거든요, -네요, -는걸요, -곤 하다",
+                "textbook_ref": "Sejong 3 Ch 11–13 · Vitamin 2 Ch 6",
+                "est_minutes": 20,
+                "summary": "The exact natural endings natives use in every conversation (all on your grammar sheet!).",
+                "grammar": [
+                  {
+                    "id": "g-geodeunyo",
+                    "pattern": "A/V-거든요 & A/V-네요 & A/V-는걸요",
+                    "meaning": "Giving a reason listener doesn't know / Expressing surprise / Mildly countering or exclaiming",
+                    "conjugation": "Stem + 거든요 · Stem + 네요 · Verb + 는걸요 / Adj + (으)ㄴ걸요",
+                    "jp_cn": "JP: 〜んですよ (거든요) / 〜ですね!(네요) / 〜ものですよ(는걸요) · CN: 因为…嘛 / 真…呀 / 其实…呢",
+                    "nuance": "-거든요 = 'You see, it's because...' (info new to listener). -네요 = immediate reaction ('Oh, it's so warm today!'). -는걸요 = gentle surprise or polite disagreement ('Actually, it's quite easy!').",
+                    "examples": [
+                      {
+                        "ko": "내일 시험이 있거든요. 그래서 못 가요.",
+                        "romaja": "nae-il si-heo-mi it-kkeo-deu-nyo. geu-rae-seo mot kka-yo.",
+                        "en": "You see, I have an exam tomorrow. So I can't go.",
+                        "jp_cn": "明日試験があるんですよ (試験 = 시험)"
+                      },
+                      {
+                        "ko": "한국어를 정말 잘하시네요!",
+                        "romaja": "han-gu-geo-reul jeong-mal ja-ra-si-ne-yo!",
+                        "en": "Wow, you speak Korean really well!",
+                        "jp_cn": "韓国語がとてもお上手ですね！"
+                      },
+                      {
+                        "ko": "생각보다 어렵지 않은걸요.",
+                        "romaja": "saeng-gak-ppo-da eo-ryeop-jji a-neun-geol-lyo.",
+                        "en": "Actually, it's not as hard as I thought!",
+                        "jp_cn": "思ったより難しくないですよ"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "g-gonhada-gidohada",
+                    "pattern": "V-곤 하다 · V-기도 하다 · V-는 길이다",
+                    "meaning": "Used to / often do · Also sometimes do · Be on the way to",
+                    "conjugation": "V-곤 해요/했어요 · V-기도 해요 · V-는 길이에요",
+                    "jp_cn": "JP: よく〜したものだ / 〜することもある / 〜途中だ · CN: 常常… / 也做… / 去…的路上",
+                    "nuance": "All 3 are high-frequency Sejong 3 / TOPIK 2 expressions.",
+                    "examples": [
+                      {
+                        "ko": "스트레스를 받으면 매운 음식을 먹곤 해요.",
+                        "romaja": "seu-teu-re-seu-reul ba-deu-myeon mae-un eum-si-geul meok-kkon hae-yo.",
+                        "en": "When I'm stressed, I often eat spicy food.",
+                        "jp_cn": "よく辛いものを食べます"
+                      },
+                      {
+                        "ko": "지금 집에 가는 길이에요.",
+                        "romaja": "ji-geum ji-be ga-neun gi-ri-e-yo.",
+                        "en": "I'm on my way home right now.",
+                        "jp_cn": "今家に帰る途中です"
+                      }
+                    ]
+                  }
+                ],
+                "quiz": [
+                  {
+                    "q": "Your friend asks why you're studying late. You explain (new info): 내일 발표가 있___.",
+                    "options": [
+                      "거든요",
+                      "네요",
+                      "곤 해요"
+                    ],
+                    "answer": 0,
+                    "explain": "-거든요 gives a background reason the listener didn't know (〜んですよ)."
+                  }
+                ]
+              },
+              {
+                "id": "t2-w4-d2",
+                "day_label": "Day 6",
+                "title": "Indirect Quotation & Hearsay: -다고/-대요, -래요, -냬요, -재요",
+                "textbook_ref": "Sejong 3 Ch 13–14 · Vitamin 2 Ch 7",
+                "est_minutes": 20,
+                "summary": "The big boss of Sejong 3! Once you see the 4-way pattern, it clicks immediately.",
+                "grammar": [
+                  {
+                    "id": "g-indirect-quote",
+                    "pattern": "Statement -ㄴ/는대요 · Adj -대요 · Noun -(이)래요 · Question -냬요 · Command -(으)래요 · Suggestion -재요",
+                    "meaning": "I heard that... / (Someone) said that...",
+                    "conjugation": "Short form of -다고 해요 → -대요 · -라고 해요 → -래요 · -냐고 해요 → -냬요 · -자고 해요 → -재요",
+                    "jp_cn": "JP: 〜そうだ / 〜と言っていた (伝聞・間接話法) · CN: 听说… / 说…(间接引语)",
+                    "nuance": "Remember the 4 vowels: 다→대 (statement), 라→래 (noun/command), 냐→냬 (question), 자→재 (let's)! Also notice formal -답니다 (written/storytelling) and -데요 (recounting what you personally saw/experienced).",
+                    "examples": [
+                      {
+                        "ko": "내일 눈이 온대요.",
+                        "romaja": "nae-il nu-ni on-dae-yo.",
+                        "en": "I heard it's going to snow tomorrow.",
+                        "jp_cn": "明日雪が降るそうです (오다 → 온대요)"
+                      },
+                      {
+                        "ko": "이 카페 커피가 맛있대요.",
+                        "romaja": "i ka-pe keo-pi-ga ma-sit-ttae-yo.",
+                        "en": "They say this café's coffee is delicious.",
+                        "jp_cn": "美味しいそうです (Adj → -대요)"
+                      },
+                      {
+                        "ko": "친구가 같이 영화 보재요.",
+                        "romaja": "chin-gu-ga ga-chi yeong-hwa bo-jae-yo.",
+                        "en": "My friend says let's watch a movie together.",
+                        "jp_cn": "一緒に映画を見ようって (자고 해요 → 재요)"
+                      }
+                    ]
+                  }
+                ],
+                "quiz": [
+                  {
+                    "q": "Report a statement (Action verb 가다): 민수가 한국에 ___.",
+                    "options": [
+                      "가대요",
+                      "간대요",
+                      "가재요"
+                    ],
+                    "answer": 1,
+                    "explain": "Present-tense action verbs take -ㄴ/는대요 → 간대요."
+                  },
+                  {
+                    "q": "Report a suggestion ('Let's eat together'): 친구가 같이 밥 ___.",
+                    "options": [
+                      "먹대요",
+                      "먹래요",
+                      "먹재요"
+                    ],
+                    "answer": 2,
+                    "explain": "Suggestions (-자고 해요) contract to -재요 → 먹재요!"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "topik34",
+        "badge": "TOPIK 3–4",
+        "title": "TOPIK 3–4 · Intermediate Bridge",
+        "textbooks": "Sejong 4 · Vitamin Korean 3",
+        "weeks": [
+          {
+            "id": "t3-w1",
+            "title": "Week 1 · Negative Causes, Habits & Conditions",
+            "days": [
+              {
+                "id": "t3-w1-d1",
+                "day_label": "Day 1",
+                "title": "Negative Causes: -느라고 vs -는 바람에 & -다 보면",
+                "textbook_ref": "Sejong 4 Ch 1–3 · Vitamin 3 Ch 1",
+                "est_minutes": 25,
+                "summary": "High-frequency TOPIK II grammar for explaining excuses, unexpected causes, and gradual outcomes.",
+                "grammar": [
+                  {
+                    "id": "g-neurago-barame",
+                    "pattern": "V-느라고 vs V-는 바람에",
+                    "meaning": "Because I was busy doing V (same subj, neg result) vs Because V unexpectedly happened (neg result)",
+                    "conjugation": "V-느라고 (same subject only!) · V-는 바람에 (any subject, past tense result)",
+                    "jp_cn": "JP: 〜するのに(忙しくて) vs 〜したせいで(急に) · CN: 因为忙着做… / 因为(意外)…导致",
+                    "nuance": "Both end in a NEGATIVE result! Key difference: -느라고 = intentional action by same subject ('busy studying so I couldn't sleep'); -는 바람에 = sudden/unexpected event ('bus broke down so I was late').",
+                    "examples": [
+                      {
+                        "ko": "시험 공부를 하느라고 잠을 못 잤어요.",
+                        "romaja": "si-heom gong-bu-reul ha-neu-ra-go ja-meul mot jja-sseo-yo.",
+                        "en": "I was so busy studying for the exam that I couldn't sleep.",
+                        "jp_cn": "試験勉強をしていて寝られなかった"
+                      },
+                      {
+                        "ko": "갑자기 비가 오는 바람에 옷이 다 젖었어요.",
+                        "romaja": "gap-jja-gi bi-ga o-neun ba-ra-me o-si da jeo-jeo-sseo-yo.",
+                        "en": "Because it suddenly rained, my clothes got completely soaked.",
+                        "jp_cn": "急に雨が降ったせいで全部濡れた"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "g-dabomyeon",
+                    "pattern": "V-다 보면",
+                    "meaning": "If you keep doing V, eventually you'll find/become...",
+                    "conjugation": "Verb stem + 다 보면 (often paired with -게 되다 or -(으)ㄹ 거예요)",
+                    "jp_cn": "JP: 〜し続けていると / 〜しているうちに · CN: 如果继续做…的话(自然就会…)",
+                    "nuance": "Encouraging, natural pattern for habits and language learning!",
+                    "examples": [
+                      {
+                        "ko": "매일 조금씩 읽다 보면 읽기 속도가 빨라질 거예요.",
+                        "romaja": "mae-il jo-geum-ssik ik-tta bo-myeon il-kki sok-tto-ga ppal-la-jil kkeo-ye-yo.",
+                        "en": "If you keep reading a little every day, your reading speed will get faster.",
+                        "jp_cn": "毎日少しずつ読んでいるうちに速くなりますよ"
+                      }
+                    ]
+                  }
+                ],
+                "quiz": [
+                  {
+                    "q": "Choose the right connector (different subjects, sudden event): 지하철이 고장 나___ 지각했어요.",
+                    "options": [
+                      "느라고",
+                      "는 바람에",
+                      "다 보면"
+                    ],
+                    "answer": 1,
+                    "explain": "Subway breaking down is an unexpected event with a different subject → -는 바람에!"
+                  }
+                ]
+              },
+              {
+                "id": "t3-w1-d2",
+                "day_label": "Day 2",
+                "title": "High-Yield Nuances: -기만 하면 되다, -는 척하다, -다시피, -다니, -나 마나",
+                "textbook_ref": "Sejong 4 Ch 4–7 · Vitamin 3 Ch 3",
+                "est_minutes": 25,
+                "summary": "Completes every single pattern from your Xiaohongshu grammar chart with crisp JP/CN hooks.",
+                "grammar": [
+                  {
+                    "id": "g-giman-cheok",
+                    "pattern": "V-기만 하면 되다 · A/V-는 척하다 · V-고자 하다",
+                    "meaning": "All you need to do is V · Pretend to V · Intend/wish to V (formal)",
+                    "conjugation": "V-기만 하면 돼요 · V-는/(으)ㄴ 척해요 · V-고자 합니다",
+                    "jp_cn": "JP: 〜さえすればいい / 〜ふりをする / 〜ようとする · CN: 只要做…就可以 / 装作… / 打算做…(书面)",
+                    "nuance": "-고자 하다 is the formal/essay cousin of -(으)려고 하다 — great for TOPIK II writing!",
+                    "examples": [
+                      {
+                        "ko": "여기에 이름만 쓰기만 하면 돼요.",
+                        "romaja": "yeo-gi-e i-reum-man sseu-gi-man ha-myeon dwae-yo.",
+                        "en": "All you have to do is write your name here.",
+                        "jp_cn": "名前を書くだけでいいです"
+                      },
+                      {
+                        "ko": "모르는데 아는 척했어요.",
+                        "romaja": "mo-reu-neun-de a-neun cheo-kae-sseo-yo.",
+                        "en": "I didn't know, yet I pretended to know.",
+                        "jp_cn": "知らないのに知っているふりをした"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "g-dasipi-dani-namana",
+                    "pattern": "V-다시피 · A/V-다니 · V-나 마나 · V-듯이 · 될 수 있는 대로 / -ㄴ 한",
+                    "meaning": "As you know/see · Surprise ('To think that...!') · Pointless whether or not · As if · As much as possible",
+                    "conjugation": "알다시피/보시다시피 · -다니(요)! · V-나 마나 · V-듯이 · 가능한 한 / 될 수 있는 대로",
+                    "jp_cn": "JP: ご存じの通り / 〜なんて! / 〜ても無駄 / 〜のように / できるだけ · CN: 正如… / 居然… / 不管是否都 / 像…一样 / 尽可能",
+                    "nuance": "Pair these with V-기를 바라다 ('hope that...', formal) and you've covered 100% of the chart!",
+                    "examples": [
+                      {
+                        "ko": "아시다시피 다음 주는 휴가입니다.",
+                        "romaja": "a-si-da-si-pi da-eum ju-neun hyu-ga-im-ni-da.",
+                        "en": "As you know, next week is vacation.",
+                        "jp_cn": "ご存じの通り来週は休暇(휴가)です"
+                      },
+                      {
+                        "ko": "벌써 한국어를 그렇게 잘하다니 놀랐어요!",
+                        "romaja": "beol-sseo han-gu-geo-reul geu-reo-ke ja-ra-da-ni nol-la-sseo-yo!",
+                        "en": "I'm amazed that you already speak Korean so well!",
+                        "jp_cn": "もうそんなに上手だなんて驚いた！"
+                      },
+                      {
+                        "ko": "지금 출발해도 늦었으니까 가나 마나예요.",
+                        "romaja": "ji-geum chul-ba-rae-do neu-jeo-sseu-ni-kka ga-na ma-na-ye-yo.",
+                        "en": "Even if we leave now it's late, so there's no point going.",
+                        "jp_cn": "行っても行かなくても同じ(無駄)だ"
+                      }
+                    ]
+                  }
+                ],
+                "quiz": [
+                  {
+                    "q": "Translate 'As you can see' (보다): 보시___",
+                    "options": [
+                      "다시피",
+                      "나 마나",
+                      "는 척해요"
+                    ],
+                    "answer": 0,
+                    "explain": "보시다시피 = as you can see (ご覧の通り)."
+                  },
+                  {
+                    "q": "Translate 'He pretended to sleep': 자___ 했어요.",
+                    "options": [
+                      "는 척",
+                      "나 마나",
+                      "기만 하면"
+                    ],
+                    "answer": 0,
+                    "explain": "자다 + -는 척하다 → 자는 척했어요 (寝たふりをした)."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "readings": [
+    {
+      "id": "r-t2-marriage",
+      "level": "topik2",
+      "badge": "TOPIK 2",
+      "title_ko": "결혼하지 않아요",
+      "title_en": "Not Getting Married (From Your Screenshot)",
+      "source_tag": "Screenshot Feature · Sejong 2–3",
+      "sentences": [
+        {
+          "full_ko": "미래에 결혼하지 않아요. 인생은 부부가 함께하는 것이 아니에요.",
+          "chunks": [
+            {
+              "ko": "미래에",
+              "romaja": "mi-rae-e",
+              "en": "in the future",
+              "jp_cn": "未来(みらい)",
+              "tone": "c1"
+            },
+            {
+              "ko": "결혼하지 않아요.",
+              "romaja": "gyeol-ho-na-ji a-na-yo.",
+              "en": "won't marry",
+              "jp_cn": "結婚しない",
+              "tone": "c2"
+            },
+            {
+              "ko": "인생은",
+              "romaja": "in-saeng-eun",
+              "en": "life (topic)",
+              "jp_cn": "人生は",
+              "tone": "c3"
+            },
+            {
+              "ko": "부부가",
+              "romaja": "bu-bu-ga",
+              "en": "a couple",
+              "jp_cn": "夫婦が",
+              "tone": "c4"
+            },
+            {
+              "ko": "함께하는 것이",
+              "romaja": "ham-kke-ha-neun geo-si",
+              "en": "being together",
+              "jp_cn": "一緒にすること",
+              "tone": "c1"
+            },
+            {
+              "ko": "아니에요.",
+              "romaja": "a-ni-e-yo.",
+              "en": "is not",
+              "jp_cn": "ではない",
+              "tone": "c2"
+            }
+          ]
+        },
+        {
+          "full_ko": "나에게 자유를 더 선호해. 스스로를 존중하고, 여행하며, 일하고, 공부를 하고 싶어.",
+          "chunks": [
+            {
+              "ko": "나에게",
+              "romaja": "na-e-ge",
+              "en": "for me",
+              "jp_cn": "私には",
+              "tone": "c1"
+            },
+            {
+              "ko": "자유를 더 선호해.",
+              "romaja": "ja-yu-reul deo seon-ho-hae.",
+              "en": "prefer freedom more",
+              "jp_cn": "自由を選好(好む)",
+              "tone": "c2"
+            },
+            {
+              "ko": "스스로를",
+              "romaja": "seu-seu-ro-reul",
+              "en": "myself",
+              "jp_cn": "自分自身を",
+              "tone": "c3"
+            },
+            {
+              "ko": "존중하고,",
+              "romaja": "jon-jung-ha-go,",
+              "en": "respect, and",
+              "jp_cn": "尊重して",
+              "tone": "c4"
+            },
+            {
+              "ko": "여행하며,",
+              "romaja": "yeo-haeng-ha-myeo,",
+              "en": "travel, and",
+              "jp_cn": "旅行しながら",
+              "tone": "c1"
+            },
+            {
+              "ko": "일하고,",
+              "romaja": "i-ra-go,",
+              "en": "work, and",
+              "jp_cn": "働いて",
+              "tone": "c2"
+            },
+            {
+              "ko": "공부를 하고 싶어.",
+              "romaja": "gong-bu-reul ha-go si-peo.",
+              "en": "want to study",
+              "jp_cn": "勉強したい",
+              "tone": "c3"
+            }
+          ]
+        },
+        {
+          "full_ko": "나는 아무것도 걱정하지 않고, 일에 신경 쓰지 않아. 아무도 나에게 기대하지 않아.",
+          "chunks": [
+            {
+              "ko": "나는 아무것도",
+              "romaja": "na-neun a-mu-geot-tto",
+              "en": "I nothing",
+              "jp_cn": "私は何も",
+              "tone": "c1"
+            },
+            {
+              "ko": "걱정하지 않고,",
+              "romaja": "geok-jjeong-ha-ji an-ko,",
+              "en": "don't worry, and",
+              "jp_cn": "心配せず",
+              "tone": "c2"
+            },
+            {
+              "ko": "일에 신경 쓰지 않아.",
+              "romaja": "i-re sin-gyeong sseu-ji a-na.",
+              "en": "don't stress over things",
+              "jp_cn": "気にしない",
+              "tone": "c3"
+            },
+            {
+              "ko": "아무도",
+              "romaja": "a-mu-do",
+              "en": "nobody",
+              "jp_cn": "誰も",
+              "tone": "c4"
+            },
+            {
+              "ko": "나에게 기대하지 않아.",
+              "romaja": "na-e-ge gi-dae-ha-ji a-na.",
+              "en": "expects of me",
+              "jp_cn": "期待しない",
+              "tone": "c1"
+            }
+          ]
+        },
+        {
+          "full_ko": "나는 또한 만족할 때까지 기다려. 나는 혼자서 단순함과 행복을 느끼는 것을 좋아해.",
+          "chunks": [
+            {
+              "ko": "나는 또한",
+              "romaja": "na-neun tto-han",
+              "en": "I also",
+              "jp_cn": "私もまた",
+              "tone": "c2"
+            },
+            {
+              "ko": "만족할 때까지",
+              "romaja": "man-jo-kal ttae-kka-ji",
+              "en": "until satisfied",
+              "jp_cn": "満足するまで",
+              "tone": "c3"
+            },
+            {
+              "ko": "기다려.",
+              "romaja": "gi-da-ryeo.",
+              "en": "wait",
+              "jp_cn": "待つ",
+              "tone": "c4"
+            },
+            {
+              "ko": "혼자서",
+              "romaja": "hon-ja-seo",
+              "en": "alone",
+              "jp_cn": "一人で",
+              "tone": "c1"
+            },
+            {
+              "ko": "단순함과 행복을",
+              "romaja": "dan-su-nam-gwa haeng-bo-geul",
+              "en": "simplicity & happiness",
+              "jp_cn": "単純さと幸福を",
+              "tone": "c2"
+            },
+            {
+              "ko": "느끼는 것을 좋아해.",
+              "romaja": "neu-kki-neun geo-seul jo-a-hae.",
+              "en": "like feeling",
+              "jp_cn": "感じるのが好き",
+              "tone": "c3"
+            }
+          ]
+        },
+        {
+          "full_ko": "모든 사람은 자신의 선택을 하기를 원하고, 나의 길을 포함하지 않는 사람을 선택해.",
+          "chunks": [
+            {
+              "ko": "모든 사람은",
+              "romaja": "mo-deun sa-ra-meun",
+              "en": "everyone",
+              "jp_cn": "すべての人は",
+              "tone": "c1"
+            },
+            {
+              "ko": "자신의 선택을",
+              "romaja": "ja-si-ne seon-tae-geul",
+              "en": "their own choice",
+              "jp_cn": "自身の選択を",
+              "tone": "c2"
+            },
+            {
+              "ko": "하기를 원하고,",
+              "romaja": "ha-gi-reul wo-na-go,",
+              "en": "wants to make, and",
+              "jp_cn": "することを望み",
+              "tone": "c3"
+            },
+            {
+              "ko": "나의 길을",
+              "romaja": "na-e gi-reul",
+              "en": "my path",
+              "jp_cn": "私の道を",
+              "tone": "c4"
+            },
+            {
+              "ko": "포함하지 않는",
+              "romaja": "po-ha-ma-ji an-neun",
+              "en": "not including",
+              "jp_cn": "包含しない",
+              "tone": "c1"
+            },
+            {
+              "ko": "사람을 선택해.",
+              "romaja": "sa-ra-meul seon-tae-kae.",
+              "en": "chooses people",
+              "jp_cn": "人を選ぶ",
+              "tone": "c2"
+            }
+          ]
+        }
+      ],
+      "full_translation_en": "I don't plan to get married in the future. Life isn't just about a couple being together. I prefer freedom; I want to respect myself, travel, work, and study. I don't worry about anything or stress over things, and nobody puts expectations on me. I also wait until I'm satisfied. I love feeling simplicity and happiness on my own. Everyone wants to make their own choices, and they choose people who don't overlap with my path.",
+      "full_translation_zh": "我未来不想结婚。人生不只是夫妻两个人在一起的事情。我更喜欢自由，想尊重自己、旅行、工作和学习。我不想担心任何事，也不放在心上，也没有人对我有所期待。我也会耐心等到满足为止。我喜欢独自感受简单和幸福。每个人都希望做出自己的选择，而选择不包含我的道路的人。",
+      "key_notes": [
+        "Notice how many free Hanja/JP cognates appear: 미래(未来), 결혼(結婚), 인생(人生), 부부(夫婦), 자유(自由), 존중(尊重), 기대(期待), 만족(満足), 단순(単純), 행복(幸福), 선택(選択), 포함(包含)!",
+        "Grammar spotted: -지 않다 (negation), -는 것 (nominalizer, like JP 〜こと), -(으)ㄹ 때까지 (until 〜まで), -기를 원하다 (want to)."
+      ]
+    },
+    {
+      "id": "r-t1-cafe",
+      "level": "topik1",
+      "badge": "TOPIK 1",
+      "title_ko": "조용한 카페에서 공부해요",
+      "title_en": "Studying at a Quiet Café",
+      "source_tag": "Sejong 1–2 · Vitamin 1",
+      "sentences": [
+        {
+          "full_ko": "주말에는 보통 집 근처에 있는 조용한 카페에 가요.",
+          "chunks": [
+            {
+              "ko": "주말에는",
+              "romaja": "ju-ma-re-neun",
+              "en": "on weekends",
+              "jp_cn": "週末には",
+              "tone": "c1"
+            },
+            {
+              "ko": "보통",
+              "romaja": "bo-tong",
+              "en": "usually (90%)",
+              "jp_cn": "普通・たいてい",
+              "tone": "c2"
+            },
+            {
+              "ko": "집 근처에 있는",
+              "romaja": "jip geun-cheo-e in-neun",
+              "en": "near my home",
+              "jp_cn": "家の近所にある",
+              "tone": "c3"
+            },
+            {
+              "ko": "조용한 카페에 가요.",
+              "romaja": "jo-yong-han ka-pe-e ga-yo.",
+              "en": "go to a quiet café",
+              "jp_cn": "静かなカフェへ行く",
+              "tone": "c4"
+            }
+          ]
+        },
+        {
+          "full_ko": "따뜻한 라떼를 한 잔 시키고 창가 자리에 앉아요.",
+          "chunks": [
+            {
+              "ko": "따뜻한 라떼를",
+              "romaja": "tta-tteu-tan la-tte-reul",
+              "en": "a warm latte",
+              "jp_cn": "温かいラテを",
+              "tone": "c1"
+            },
+            {
+              "ko": "한 잔 시키고",
+              "romaja": "han jan si-ki-go",
+              "en": "order one cup and",
+              "jp_cn": "一杯注文して",
+              "tone": "c2"
+            },
+            {
+              "ko": "창가 자리에",
+              "romaja": "chang-kka ja-ri-e",
+              "en": "at a window seat",
+              "jp_cn": "窓際の席に",
+              "tone": "c3"
+            },
+            {
+              "ko": "앉아요.",
+              "romaja": "an-ja-yo.",
+              "en": "sit down",
+              "jp_cn": "座る",
+              "tone": "c4"
+            }
+          ]
+        },
+        {
+          "full_ko": "그곳에서 안키로 단어를 복습하고 짧은 글을 두 편 읽어요.",
+          "chunks": [
+            {
+              "ko": "그곳에서",
+              "romaja": "geu-go-se-seo",
+              "en": "there (at that place)",
+              "jp_cn": "そこで",
+              "tone": "c1"
+            },
+            {
+              "ko": "안키로",
+              "romaja": "an-ki-ro",
+              "en": "with Anki",
+              "jp_cn": "Ankiで",
+              "tone": "c2"
+            },
+            {
+              "ko": "단어를 복습하고",
+              "romaja": "da-neo-reul bok-sseu-pa-go",
+              "en": "review vocab and",
+              "jp_cn": "単語を復習して",
+              "tone": "c3"
+            },
+            {
+              "ko": "짧은 글을 두 편 읽어요.",
+              "romaja": "jjal-beun geu-reul du pyeon il-geo-yo.",
+              "en": "read 2 short texts",
+              "jp_cn": "短い文を2編読む",
+              "tone": "c4"
+            }
+          ]
+        },
+        {
+          "full_ko": "집보다 카페에서 공부하면 집중이 더 잘 돼요.",
+          "chunks": [
+            {
+              "ko": "집보다",
+              "romaja": "jip-ppo-da",
+              "en": "than at home",
+              "jp_cn": "家より",
+              "tone": "c1"
+            },
+            {
+              "ko": "카페에서 공부하면",
+              "romaja": "ka-pe-e-seo gong-bu-ha-myeon",
+              "en": "if I study at a café",
+              "jp_cn": "カフェで勉強すると",
+              "tone": "c2"
+            },
+            {
+              "ko": "집중이",
+              "romaja": "jip-jjung-i",
+              "en": "concentration",
+              "jp_cn": "集中が",
+              "tone": "c3"
+            },
+            {
+              "ko": "더 잘 돼요.",
+              "romaja": "deo jal dwae-yo.",
+              "en": "works even better",
+              "jp_cn": "もっとうまくいく",
+              "tone": "c4"
+            }
+          ]
+        }
+      ],
+      "full_translation_en": "On weekends, I usually go to a quiet café near my house. I order a warm latte and sit by the window. There, I review vocabulary with Anki and read two short passages. When I study at a café rather than home, I can concentrate much better.",
+      "full_translation_zh": "周末我通常会去家附近的安静咖啡馆。点一杯热拿铁，坐在窗边的位置。在那里用Anki复习单词，再读两篇短文。比起在家里，在咖啡馆学习更能集中注意力。",
+      "key_notes": [
+        "Notice the particle contrast: 카페**에** 가요 (destination = に) vs 카페**에서** 공부하면 (action location = で).",
+        "Sound change practice: 복습하고 → [복쓰파고] (aspiration ㅂ+ㅎ → ㅍ), 잘 돼요 → [잘 돼요]."
+      ]
+    },
+    {
+      "id": "r-t2-subway",
+      "level": "topik2",
+      "badge": "TOPIK 2",
+      "title_ko": "서울 지하철은 정말 편리해요",
+      "title_en": "The Seoul Subway Is Really Convenient",
+      "source_tag": "Sejong 3 · Vitamin 2",
+      "sentences": [
+        {
+          "full_ko": "서울에 여행 갔을 때 지하철을 자주 탔어요.",
+          "chunks": [
+            {
+              "ko": "서울에 여행 갔을 때",
+              "romaja": "seo-u-re yeo-haeng ga-sseul ttae",
+              "en": "when I traveled to Seoul",
+              "jp_cn": "ソウルへ旅行に行った時",
+              "tone": "c1"
+            },
+            {
+              "ko": "지하철을",
+              "romaja": "ji-ha-cheo-reul",
+              "en": "the subway",
+              "jp_cn": "地下鉄を",
+              "tone": "c2"
+            },
+            {
+              "ko": "자주 탔어요.",
+              "romaja": "ja-ju ta-sseo-yo.",
+              "en": "rode often (70%)",
+              "jp_cn": "よく乗った",
+              "tone": "c3"
+            }
+          ]
+        },
+        {
+          "full_ko": "처음에는 노선이 복잡해 보여서 길을 잃을 것 같았어요.",
+          "chunks": [
+            {
+              "ko": "처음에는",
+              "romaja": "cheo-eu-me-neun",
+              "en": "at first",
+              "jp_cn": "最初は",
+              "tone": "c1"
+            },
+            {
+              "ko": "노선이 복잡해 보여서",
+              "romaja": "no-seo-ni bok-jja-pae bo-yeo-seo",
+              "en": "lines looked complex so",
+              "jp_cn": "路線が複雑に見えて",
+              "tone": "c2"
+            },
+            {
+              "ko": "길을 잃을 것 같았어요.",
+              "romaja": "gi-reul i-reul kkeot ga-ta-sseo-yo.",
+              "en": "felt like I'd get lost",
+              "jp_cn": "道に迷いそうだった",
+              "tone": "c3"
+            }
+          ]
+        },
+        {
+          "full_ko": "하지만 역마다 색깔과 번호가 잘 표시되어 있어서 금방 익숙해지게 됐어요.",
+          "chunks": [
+            {
+              "ko": "하지만",
+              "romaja": "ha-ji-man",
+              "en": "however",
+              "jp_cn": "しかし",
+              "tone": "c4"
+            },
+            {
+              "ko": "역마다 색깔과 번호가",
+              "romaja": "yeong-ma-da saek-kkal-gwa beo-no-ga",
+              "en": "colors & numbers at each station",
+              "jp_cn": "駅ごとに色と番号が",
+              "tone": "c1"
+            },
+            {
+              "ko": "잘 표시되어 있어서",
+              "romaja": "jal pyo-si-doe-eo i-sseo-seo",
+              "en": "were clearly displayed so",
+              "jp_cn": "よく表示されていて",
+              "tone": "c2"
+            },
+            {
+              "ko": "금방 익숙해지게 됐어요.",
+              "romaja": "geum-bang ik-ssu-kae-ji-ge dwae-sseo-yo.",
+              "en": "I quickly got used to it",
+              "jp_cn": "すぐ慣れるようになった",
+              "tone": "c3"
+            }
+          ]
+        },
+        {
+          "full_ko": "교통카드 하나로 버스도 환승할 수 있으니까 꼭 이용해 보세요!",
+          "chunks": [
+            {
+              "ko": "교통카드 하나로",
+              "romaja": "gyo-tong-ka-deu ha-na-ro",
+              "en": "with one transit card",
+              "jp_cn": "交通カード1枚で",
+              "tone": "c1"
+            },
+            {
+              "ko": "버스도 환승할 수 있으니까",
+              "romaja": "beo-sseu-do hwan-seung-hal su i-sseu-ni-kka",
+              "en": "since you can transfer to buses too",
+              "jp_cn": "バスにも乗り換えできるから",
+              "tone": "c2"
+            },
+            {
+              "ko": "꼭 이용해 보세요!",
+              "romaja": "kkok i-yong-hae bo-se-yo!",
+              "en": "definitely try using it!",
+              "jp_cn": "ぜひ利用してみてください！",
+              "tone": "c3"
+            }
+          ]
+        }
+      ],
+      "full_translation_en": "When I traveled to Seoul, I rode the subway often. At first, the lines looked complicated so I thought I'd get lost. However, colors and numbers are clearly marked at every station, so I quickly got used to it. Since you can even transfer to buses with a single transit card, definitely give it a try!",
+      "full_translation_zh": "去首尔旅行的时候我经常坐地铁。一开始路线看起来很复杂，感觉会迷路。不过每个车站的颜色和编号都标示得很清楚，所以我很快就习惯了。用一张交通卡还能换乘公交车，一定要试试看！",
+      "key_notes": [
+        "Sejong 3 grammar in action: -(으)ㄹ 것 같다 (thought I'd...), -게 됐어요 (came to get used to), -(으)니까 + -아/어 보세요 (since..., please try!).",
+        "Sino-Korean speed-reading: 지하철(地下鉄), 노선(路線), 복잡(複雑), 번호(番号), 표시(表示), 교통(交通), 환승(換乗), 이용(利用)."
+      ]
+    },
+    {
+      "id": "r-t2-solo-travel",
+      "level": "topik2",
+      "badge": "TOPIK 2",
+      "title_ko": "혼자 여행하는 이유",
+      "title_en": "Why I Travel Solo",
+      "source_tag": "Sejong 3 Midpoint · Reading Drill",
+      "sentences": [
+        {
+          "full_ko": "예전에는 친구와 같이 여행하곤 했는데, 요즘은 혼자 떠나는 여행이 더 좋아요.",
+          "chunks": [
+            {
+              "ko": "예전에는",
+              "romaja": "ye-jeo-ne-neun",
+              "en": "in the past",
+              "jp_cn": "以前は",
+              "tone": "c1"
+            },
+            {
+              "ko": "친구와 같이 여행하곤 했는데,",
+              "romaja": "chin-gu-wa ga-chi yeo-haeng-ha-gon haen-neun-de,",
+              "en": "used to travel with friends, but",
+              "jp_cn": "友達とよく旅行したものだが",
+              "tone": "c2"
+            },
+            {
+              "ko": "요즘은 혼자 떠나는 여행이",
+              "romaja": "yo-jeu-meun hon-ja tteo-na-neun yeo-haeng-i",
+              "en": "these days, traveling solo",
+              "jp_cn": "最近は一人で発つ旅が",
+              "tone": "c3"
+            },
+            {
+              "ko": "더 좋아요.",
+              "romaja": "deo jo-a-yo.",
+              "en": "is even better",
+              "jp_cn": "もっと好きです",
+              "tone": "c4"
+            }
+          ]
+        },
+        {
+          "full_ko": "혼자 가면 일정을 내 마음대로 바꿀 수 있거든요.",
+          "chunks": [
+            {
+              "ko": "혼자 가면",
+              "romaja": "hon-ja ga-myeon",
+              "en": "if I go alone",
+              "jp_cn": "一人で行けば",
+              "tone": "c1"
+            },
+            {
+              "ko": "일정을",
+              "romaja": "il-jjeong-eul",
+              "en": "the schedule",
+              "jp_cn": "日程を",
+              "tone": "c2"
+            },
+            {
+              "ko": "내 마음대로",
+              "romaja": "nae ma-eum-dae-ro",
+              "en": "however I like",
+              "jp_cn": "思い通りに",
+              "tone": "c3"
+            },
+            {
+              "ko": "바꿀 수 있거든요.",
+              "romaja": "ba-kkul su it-kkeo-deu-nyo.",
+              "en": "because I can change (you see)",
+              "jp_cn": "変えられるんですよ",
+              "tone": "c4"
+            }
+          ]
+        },
+        {
+          "full_ko": "길을 걷다가 예쁜 서점을 발견하면 들어가서 한 시간 동안 구경하기도 해요.",
+          "chunks": [
+            {
+              "ko": "길을 걷다가",
+              "romaja": "gi-reul geot-tta-ga",
+              "en": "while walking down the street",
+              "jp_cn": "道を歩いていて",
+              "tone": "c1"
+            },
+            {
+              "ko": "예쁜 서점을 발견하면",
+              "romaja": "ye-ppeun seo-jeo-meul bal-gyeo-na-myeon",
+              "en": "if I spot a pretty bookstore",
+              "jp_cn": "素敵な書店を発見したら",
+              "tone": "c2"
+            },
+            {
+              "ko": "들어가서",
+              "romaja": "deu-reo-ga-seo",
+              "en": "go inside and",
+              "jp_cn": "入って",
+              "tone": "c3"
+            },
+            {
+              "ko": "한 시간 동안 구경하기도 해요.",
+              "romaja": "han si-gan dong-an gu-gyeong-ha-gi-do hae-yo.",
+              "en": "sometimes browse for an hour",
+              "jp_cn": "1時間見物したりもする",
+              "tone": "c4"
+            }
+          ]
+        }
+      ],
+      "full_translation_en": "In the past I used to travel with friends, but these days I prefer traveling solo. You see, when I go alone, I can change my schedule however I like. If I spot a pretty bookstore while walking down the street, I sometimes go inside and browse for an hour.",
+      "full_translation_zh": "以前我常和朋友一起旅行，但最近更喜欢独自出发的旅行。因为一个人去的话可以随心所欲地更改日程嘛。在路上走着走着发现一家漂亮的书店，有时也会进去逛上一个小时。",
+      "key_notes": [
+        "3 Sejong 3 stars in 3 sentences: -곤 했다 (used to), -거든요 (you see, it's because...), -기도 해요 (also sometimes do).",
+        "Watch the pronunciation of 일정 → [일쩡] (tensification) and 걷다가 → [걷따가]."
+      ]
+    },
+    {
+      "id": "r-t3-sleep",
+      "level": "topik34",
+      "badge": "TOPIK 3–4",
+      "title_ko": "잠이 부족한 현대인",
+      "title_en": "Sleep-Deprived Modern People",
+      "source_tag": "TOPIK II Reading Style · Vitamin 3",
+      "sentences": [
+        {
+          "full_ko": "요즘 스마트폰을 보느라고 늦게 자는 사람이 점점 늘고 있습니다.",
+          "chunks": [
+            {
+              "ko": "요즘",
+              "romaja": "yo-jeum",
+              "en": "these days",
+              "jp_cn": "最近",
+              "tone": "c1"
+            },
+            {
+              "ko": "스마트폰을 보느라고",
+              "romaja": "seu-ma-teu-po-neul bo-neu-ra-go",
+              "en": "because of watching smartphones",
+              "jp_cn": "スマホを見るのに夢中で",
+              "tone": "c2"
+            },
+            {
+              "ko": "늦게 자는 사람이",
+              "romaja": "neut-kke ja-neun sa-ra-mi",
+              "en": "people who sleep late",
+              "jp_cn": "遅く寝る人が",
+              "tone": "c3"
+            },
+            {
+              "ko": "점점 늘고 있습니다.",
+              "romaja": "jeom-jeom neul-go i-sseum-ni-da.",
+              "en": "are gradually increasing",
+              "jp_cn": "ますます増えている",
+              "tone": "c4"
+            }
+          ]
+        },
+        {
+          "full_ko": "잠이 부족하면 낮에 집중력이 떨어질 뿐만 아니라 건강에도 안 좋은 영향을 미칩니다.",
+          "chunks": [
+            {
+              "ko": "잠이 부족하면",
+              "romaja": "ja-mi bu-jo-ka-myeon",
+              "en": "if sleep is lacking",
+              "jp_cn": "睡眠が不足すると",
+              "tone": "c1"
+            },
+            {
+              "ko": "낮에 집중력이",
+              "romaja": "na-je jip-jjung-nyeo-gi",
+              "en": "daytime focus",
+              "jp_cn": "昼間の集中力が",
+              "tone": "c2"
+            },
+            {
+              "ko": "떨어질 뿐만 아니라",
+              "romaja": "tteo-reo-jil ppun-man a-ni-ra",
+              "en": "not only drops, but also",
+              "jp_cn": "落ちるだけでなく",
+              "tone": "c3"
+            },
+            {
+              "ko": "건강에도 안 좋은 영향을 미칩니다.",
+              "romaja": "geon-gang-e-do an jo-eun yeong-hyang-eul mi-chim-ni-da.",
+              "en": "negatively affects health too",
+              "jp_cn": "健康にも悪い影響を与える",
+              "tone": "c4"
+            }
+          ]
+        },
+        {
+          "full_ko": "따라서 자기 한 시간 전에는 화면을 끄고 조용히 책을 읽는 습관을 들이는 것이 좋습니다.",
+          "chunks": [
+            {
+              "ko": "따라서",
+              "romaja": "tta-ra-seo",
+              "en": "therefore (formal)",
+              "jp_cn": "したがって",
+              "tone": "c1"
+            },
+            {
+              "ko": "자기 한 시간 전에는",
+              "romaja": "ja-gi han si-gan jeo-ne-neun",
+              "en": "one hour before bed",
+              "jp_cn": "寝る1時間前には",
+              "tone": "c2"
+            },
+            {
+              "ko": "화면을 끄고",
+              "romaja": "hwa-myeo-neul kkeu-go",
+              "en": "turn off screens and",
+              "jp_cn": "画面を消して",
+              "tone": "c3"
+            },
+            {
+              "ko": "습관을 들이는 것이 좋습니다.",
+              "romaja": "seup-kkwa-neul deu-ri-neun geo-si jo-sseum-ni-da.",
+              "en": "it is good to build the habit",
+              "jp_cn": "習慣をつけるのがよい",
+              "tone": "c4"
+            }
+          ]
+        }
+      ],
+      "full_translation_en": "These days, more and more people sleep late because they are busy looking at their smartphones. When sleep is lacking, not only does daytime concentration drop, it also negatively impacts health. Therefore, it is good to build a habit of turning off screens an hour before bed and quietly reading a book.",
+      "full_translation_zh": "最近因为看智能手机而晚睡的人越来越多。睡眠不足不仅会导致白天注意力下降，还会对健康产生不良影响。因此，最好养成睡前一小时关闭屏幕、安静看书的习惯。",
+      "key_notes": [
+        "Classic TOPIK II essay collocation: 영향을 미치다 (影響を与える = to have an influence on) and 습관을 들이다 (習慣をつける = to form a habit).",
+        "Grammar spotted: -느라고 (busy doing → neg result), -(으)ㄹ 뿐만 아니라 (not only... but also), 따라서 (therefore, formal)."
+      ]
+    },
+    {
+      "id": "r-t3-habits",
+      "level": "topik34",
+      "badge": "TOPIK 3–4",
+      "title_ko": "작은 습관이 만드는 변화",
+      "title_en": "Changes Made by Small Habits",
+      "source_tag": "TOPIK II Essay · Motivation",
+      "sentences": [
+        {
+          "full_ko": "외국어를 배울 때 처음부터 너무 완벽하게 하려고 하면 쉽게 지치기 마련입니다.",
+          "chunks": [
+            {
+              "ko": "외국어를 배울 때",
+              "romaja": "oe-gu-geo-reul bae-ul ttae",
+              "en": "when learning a foreign language",
+              "jp_cn": "外国語を学ぶ時",
+              "tone": "c1"
+            },
+            {
+              "ko": "처음부터 너무 완벽하게",
+              "romaja": "cheo-eum-bu-teo neo-mu wan-byeo-ka-ge",
+              "en": "too perfectly from the start",
+              "jp_cn": "最初から完璧に",
+              "tone": "c2"
+            },
+            {
+              "ko": "하려고 하면",
+              "romaja": "ha-ryeo-go ha-myeon",
+              "en": "if you try to do",
+              "jp_cn": "しようとすると",
+              "tone": "c3"
+            },
+            {
+              "ko": "쉽게 지치기 마련입니다.",
+              "romaja": "swip-kke ji-chi-gi ma-ryeo-nim-ni-da.",
+              "en": "you're bound to burn out easily",
+              "jp_cn": "すぐ疲れがちです",
+              "tone": "c4"
+            }
+          ]
+        },
+        {
+          "full_ko": "그 대신 하루에 한두 쪽씩 꾸준히 읽다 보면 어느새 실력이 크게 늘어 있을 것입니다.",
+          "chunks": [
+            {
+              "ko": "그 대신",
+              "romaja": "geu dae-sin",
+              "en": "instead",
+              "jp_cn": "その代わり",
+              "tone": "c1"
+            },
+            {
+              "ko": "하루에 한두 쪽씩",
+              "romaja": "ha-ru-e han-du jjok-ssik",
+              "en": "1–2 pages a day",
+              "jp_cn": "1日1〜2ページずつ",
+              "tone": "c2"
+            },
+            {
+              "ko": "꾸준히 읽다 보면",
+              "romaja": "kku-ju-ni ik-tta bo-myeon",
+              "en": "if you keep reading steadily",
+              "jp_cn": "コツコツ読み続けるうちに",
+              "tone": "c3"
+            },
+            {
+              "ko": "어느새 실력이 크게 늘어 있을 것입니다.",
+              "romaja": "eo-neu-sae sil-lyeo-gi keu-ge neu-reo i-sseul kkeo-sim-ni-da.",
+              "en": "before you know it, your skill will have grown",
+              "jp_cn": "いつの間にか実力が大きく伸びているでしょう",
+              "tone": "c4"
+            }
+          ]
+        }
+      ],
+      "full_translation_en": "When learning a foreign language, if you try to do everything too perfectly from the start, you're bound to burn out easily. Instead, if you steadily read one or two pages a day, before you know it your skills will have grown tremendously.",
+      "full_translation_zh": "学习外语时，如果一开始就想做到太完美，往往很容易感到疲惫。相反，如果每天坚持读一两页，不知不觉中你的实力就会大幅提升。",
+      "key_notes": [
+        "Literally the Soumatome philosophy in Korean! Notice 하루에 한두 쪽씩 (1–2 pages per day) + -다 보면 (as you keep doing...).",
+        "Sino-Korean speed-reading: 외국어(外国語), 완벽(完璧), 대신(代身/代わり), 실력(実力)."
+      ]
+    }
+  ],
+  "atlas": {
+    "question_words": [
+      {
+        "ko": "뭐 (무엇)",
+        "romaja": "mwo",
+        "en": "What",
+        "jp_cn": "何 / 什么",
+        "ex": "뭐 먹어요?"
+      },
+      {
+        "ko": "어디",
+        "romaja": "eo-di",
+        "en": "Where",
+        "jp_cn": "どこ / 哪里",
+        "ex": "어디에 가요?"
+      },
+      {
+        "ko": "누구 (누가)",
+        "romaja": "nu-gu / nu-ga",
+        "en": "Who (subj: 누가)",
+        "jp_cn": "誰 / 谁",
+        "ex": "누가 왔어요?"
+      },
+      {
+        "ko": "왜",
+        "romaja": "wae",
+        "en": "Why",
+        "jp_cn": "なぜ / 为什么",
+        "ex": "왜 안 왔어요?"
+      },
+      {
+        "ko": "몇 시",
+        "romaja": "myeot si",
+        "en": "What time",
+        "jp_cn": "何時 / 几点",
+        "ex": "지금 몇 시예요?"
+      },
+      {
+        "ko": "어느",
+        "romaja": "eo-neu",
+        "en": "Which (+ Noun)",
+        "jp_cn": "どの / 哪个",
+        "ex": "어느 나라 사람이에요?"
+      },
+      {
+        "ko": "어떻게",
+        "romaja": "eo-tteo-ke",
+        "en": "How",
+        "jp_cn": "どうやって / 怎么",
+        "ex": "어떻게 가요?"
+      },
+      {
+        "ko": "누구의",
+        "romaja": "nu-gu-e",
+        "en": "Whose",
+        "jp_cn": "誰の / 谁的",
+        "ex": "누구의 가방이에요?"
+      },
+      {
+        "ko": "몇 살",
+        "romaja": "myeot sal",
+        "en": "How old",
+        "jp_cn": "何歳 / 几岁",
+        "ex": "몇 살이에요?"
+      },
+      {
+        "ko": "얼마",
+        "romaja": "eol-ma",
+        "en": "How much",
+        "jp_cn": "いくら / 多少钱",
+        "ex": "이거 얼마예요?"
+      },
+      {
+        "ko": "몇 개",
+        "romaja": "myeot gae",
+        "en": "How many (items)",
+        "jp_cn": "何個 / 几个",
+        "ex": "사과 몇 개 살까요?"
+      },
+      {
+        "ko": "며칠",
+        "romaja": "myeo-chil",
+        "en": "What date / how many days",
+        "jp_cn": "何日 / 几号·几天",
+        "ex": "오늘 며칠이에요?"
+      }
+    ],
+    "frequency_adverbs": [
+      {
+        "ko": "언제나 / 항상",
+        "romaja": "eon-je-na / hang-sang",
+        "pct": 100,
+        "en": "Always",
+        "jp_cn": "いつも / 总是",
+        "ex": "항상 감사해요."
+      },
+      {
+        "ko": "보통",
+        "romaja": "bo-tong",
+        "pct": 90,
+        "en": "Usually",
+        "jp_cn": "普通・たいてい / 通常",
+        "ex": "보통 7시에 일어나요."
+      },
+      {
+        "ko": "자주",
+        "romaja": "ja-ju",
+        "pct": 70,
+        "en": "Often",
+        "jp_cn": "よく / 经常",
+        "ex": "카페에 자주 가요."
+      },
+      {
+        "ko": "가끔",
+        "romaja": "ga-kkeum",
+        "pct": 50,
+        "en": "Sometimes",
+        "jp_cn": "時々 / 偶尔",
+        "ex": "가끔 영화를 봐요."
+      },
+      {
+        "ko": "별로 (안)",
+        "romaja": "byeol-lo (an)",
+        "pct": 10,
+        "en": "Not really (+ neg)",
+        "jp_cn": "あまり〜ない / 不怎么",
+        "ex": "매운 음식을 별로 안 좋아해요."
+      },
+      {
+        "ko": "전혀 (안)",
+        "romaja": "jeon-hyeo (an)",
+        "pct": 0,
+        "en": "Not at all (+ neg)",
+        "jp_cn": "全然〜ない / 完全不",
+        "ex": "전혀 모르겠어요."
+      }
+    ],
+    "pronouns": [
+      {
+        "ko": "저는 / 전",
+        "romaja": "jeo-neun / jeon",
+        "en": "I (humble + topic)",
+        "jp_cn": "私は(丁寧) / 我(敬语)"
+      },
+      {
+        "ko": "나는 / 난",
+        "romaja": "na-neun / nan",
+        "en": "I (plain + topic)",
+        "jp_cn": "私は / 我"
+      },
+      {
+        "ko": "제가",
+        "romaja": "je-ga",
+        "en": "I (humble + subject)",
+        "jp_cn": "私が(丁寧) / 我(主语敬语)"
+      },
+      {
+        "ko": "내가",
+        "romaja": "nae-ga",
+        "en": "I (plain + subject)",
+        "jp_cn": "私が / 我(主语)"
+      },
+      {
+        "ko": "저를 / 절",
+        "romaja": "jeo-reul / jeol",
+        "en": "me (humble + obj)",
+        "jp_cn": "私を(丁寧) / 我(宾语)"
+      },
+      {
+        "ko": "나를 / 날",
+        "romaja": "na-reul / nal",
+        "en": "me (plain + obj)",
+        "jp_cn": "私を / 我(宾语)"
+      },
+      {
+        "ko": "저의 / 제",
+        "romaja": "jeo-e / je",
+        "en": "my (humble)",
+        "jp_cn": "私の(丁寧) / 我的(敬语)"
+      },
+      {
+        "ko": "나의 / 내",
+        "romaja": "na-e / nae",
+        "en": "my (plain)",
+        "jp_cn": "私の / 我的"
+      },
+      {
+        "ko": "저희는 / 저희가",
+        "romaja": "jeo-hui-neun",
+        "en": "we (humble)",
+        "jp_cn": "私どもは / 我们(谦称)"
+      },
+      {
+        "ko": "우리는 / 우리가",
+        "romaja": "u-ri-neun",
+        "en": "we (inclusive)",
+        "jp_cn": "私たちは / 我们"
+      },
+      {
+        "ko": "저희(의) / 우리(의)",
+        "romaja": "jeo-hui / u-ri",
+        "en": "our (우리 집 = my home!)",
+        "jp_cn": "私たちの / 我们的"
+      },
+      {
+        "ko": "너는 / 넌",
+        "romaja": "neo-neun / neon",
+        "en": "you (casual + topic)",
+        "jp_cn": "君は / 你"
+      },
+      {
+        "ko": "네가 (니가)",
+        "romaja": "ne-ga (ni-ga)",
+        "en": "you (spoken 'ni-ga' to avoid 내가!)",
+        "jp_cn": "君が / 你(口语读ni-ga)"
+      },
+      {
+        "ko": "너를 / 널",
+        "romaja": "neo-reul / neol",
+        "en": "you (casual + obj)",
+        "jp_cn": "君を / 你(宾语)"
+      },
+      {
+        "ko": "너의 / 네",
+        "romaja": "neo-e / ne",
+        "en": "your (casual)",
+        "jp_cn": "君の / 你的"
+      }
+    ],
+    "core_verbs": [
+      {
+        "ko": "하다",
+        "romaja": "ha-da",
+        "en": "do",
+        "jp_cn": "する / 做",
+        "irreg": "여(해요)"
+      },
+      {
+        "ko": "가다",
+        "romaja": "ga-da",
+        "en": "go",
+        "jp_cn": "行く / 去",
+        "irreg": ""
+      },
+      {
+        "ko": "오다",
+        "romaja": "o-da",
+        "en": "come",
+        "jp_cn": "来る / 来",
+        "irreg": ""
+      },
+      {
+        "ko": "보다",
+        "romaja": "bo-da",
+        "en": "see / watch",
+        "jp_cn": "見る / 看",
+        "irreg": ""
+      },
+      {
+        "ko": "듣다",
+        "romaja": "deut-da",
+        "en": "listen",
+        "jp_cn": "聞く / 听",
+        "irreg": "ㄷ(들어요)"
+      },
+      {
+        "ko": "쓰다",
+        "romaja": "sseu-da",
+        "en": "write / use / wear(hat)",
+        "jp_cn": "書く・使う / 写·用",
+        "irreg": "ㅡ(써요)"
+      },
+      {
+        "ko": "읽다",
+        "romaja": "ik-da",
+        "en": "read",
+        "jp_cn": "読む / 读",
+        "irreg": ""
+      },
+      {
+        "ko": "사다",
+        "romaja": "sa-da",
+        "en": "buy",
+        "jp_cn": "買う / 买",
+        "irreg": ""
+      },
+      {
+        "ko": "팔다",
+        "romaja": "pal-da",
+        "en": "sell",
+        "jp_cn": "売る / 卖",
+        "irreg": "ㄹ(파세요)"
+      },
+      {
+        "ko": "외우다",
+        "romaja": "oe-u-da",
+        "en": "memorize",
+        "jp_cn": "覚える / 背诵",
+        "irreg": ""
+      },
+      {
+        "ko": "배우다",
+        "romaja": "bae-u-da",
+        "en": "learn",
+        "jp_cn": "習う / 学",
+        "irreg": ""
+      },
+      {
+        "ko": "부르다",
+        "romaja": "bu-reu-da",
+        "en": "call / sing",
+        "jp_cn": "呼ぶ・歌う / 叫·唱",
+        "irreg": "르(불러요)"
+      },
+      {
+        "ko": "타다",
+        "romaja": "ta-da",
+        "en": "ride / board",
+        "jp_cn": "乗る / 乘坐",
+        "irreg": ""
+      },
+      {
+        "ko": "주다",
+        "romaja": "ju-da",
+        "en": "give",
+        "jp_cn": "あげる / 给",
+        "irreg": ""
+      },
+      {
+        "ko": "내리다",
+        "romaja": "nae-ri-da",
+        "en": "get off / fall(rain)",
+        "jp_cn": "降りる / 下车·下(雨)",
+        "irreg": ""
+      },
+      {
+        "ko": "치다",
+        "romaja": "chi-da",
+        "en": "hit / play(piano/tennis)",
+        "jp_cn": "打つ・弾く / 打·弹",
+        "irreg": ""
+      },
+      {
+        "ko": "차다",
+        "romaja": "cha-da",
+        "en": "kick / wear(watch)",
+        "jp_cn": "蹴る / 踢",
+        "irreg": ""
+      },
+      {
+        "ko": "밀다",
+        "romaja": "mil-da",
+        "en": "push",
+        "jp_cn": "押す / 推",
+        "irreg": "ㄹ"
+      },
+      {
+        "ko": "당기다",
+        "romaja": "dang-gi-da",
+        "en": "pull",
+        "jp_cn": "引く / 拉",
+        "irreg": ""
+      },
+      {
+        "ko": "만나다",
+        "romaja": "man-na-da",
+        "en": "meet",
+        "jp_cn": "会う / 见面",
+        "irreg": ""
+      },
+      {
+        "ko": "먹다",
+        "romaja": "meok-da",
+        "en": "eat",
+        "jp_cn": "食べる / 吃",
+        "irreg": ""
+      },
+      {
+        "ko": "마시다",
+        "romaja": "ma-si-da",
+        "en": "drink",
+        "jp_cn": "飲む / 喝",
+        "irreg": ""
+      },
+      {
+        "ko": "씻다",
+        "romaja": "ssit-da",
+        "en": "wash",
+        "jp_cn": "洗う / 洗",
+        "irreg": ""
+      },
+      {
+        "ko": "널다",
+        "romaja": "neol-da",
+        "en": "hang (laundry)",
+        "jp_cn": "干す / 晾晒",
+        "irreg": "ㄹ"
+      },
+      {
+        "ko": "입다",
+        "romaja": "ip-da",
+        "en": "wear (clothes)",
+        "jp_cn": "着る / 穿",
+        "irreg": ""
+      },
+      {
+        "ko": "찾다",
+        "romaja": "chat-da",
+        "en": "look for / find",
+        "jp_cn": "探す / 找",
+        "irreg": ""
+      },
+      {
+        "ko": "벗다",
+        "romaja": "beot-da",
+        "en": "take off",
+        "jp_cn": "脱ぐ / 脱",
+        "irreg": ""
+      },
+      {
+        "ko": "열다",
+        "romaja": "yeol-da",
+        "en": "open",
+        "jp_cn": "開ける / 开",
+        "irreg": "ㄹ"
+      },
+      {
+        "ko": "닫다",
+        "romaja": "dat-da",
+        "en": "close",
+        "jp_cn": "閉める / 关",
+        "irreg": ""
+      },
+      {
+        "ko": "웃다",
+        "romaja": "ut-da",
+        "en": "laugh / smile",
+        "jp_cn": "笑う / 笑",
+        "irreg": ""
+      },
+      {
+        "ko": "울다",
+        "romaja": "ul-da",
+        "en": "cry",
+        "jp_cn": "泣く / 哭",
+        "irreg": "ㄹ"
+      },
+      {
+        "ko": "화내다",
+        "romaja": "hwa-nae-da",
+        "en": "get angry",
+        "jp_cn": "怒る / 发火",
+        "irreg": ""
+      },
+      {
+        "ko": "즐기다",
+        "romaja": "jeul-gi-da",
+        "en": "enjoy",
+        "jp_cn": "楽しむ / 享受",
+        "irreg": ""
+      },
+      {
+        "ko": "알다",
+        "romaja": "al-da",
+        "en": "know",
+        "jp_cn": "知る / 知道",
+        "irreg": "ㄹ(아세요)"
+      },
+      {
+        "ko": "모르다",
+        "romaja": "mo-reu-da",
+        "en": "not know",
+        "jp_cn": "知らない / 不知道",
+        "irreg": "르(몰라요)"
+      },
+      {
+        "ko": "잊다",
+        "romaja": "it-da",
+        "en": "forget",
+        "jp_cn": "忘れる / 忘记",
+        "irreg": ""
+      }
+    ],
+    "irregular_summary": [
+      {
+        "type": "ㅂ 불규칙",
+        "rule": "ㅂ → 우 before vowel (돕다/곱다 → 오)",
+        "examples": "춥다 → 추워요 · 어렵다 → 어려워요 · 돕다 → 도와요",
+        "exceptions": "입다(입어요), 잡다(잡아요), 좁다(좁아요)"
+      },
+      {
+        "type": "ㄷ 불규칙",
+        "rule": "ㄷ → ㄹ before vowel",
+        "examples": "듣다 → 들어요 · 걷다 → 걸어요 · 묻다 → 물어요",
+        "exceptions": "닫다(닫아요), 받다(받아요), 믿다(믿어요)"
+      },
+      {
+        "type": "르 불규칙",
+        "rule": "ㅡ drops, extra ㄹ added before -아/어",
+        "examples": "모르다 → 몰라요 · 빠르다 → 빨라요 · 부르다 → 불러요",
+        "exceptions": "따르다(따라요), 치르다(치러요)"
+      },
+      {
+        "type": "ㅡ 탈락",
+        "rule": "ㅡ drops before -아/어; look at preceding vowel",
+        "examples": "쓰다 → 써요 · 바쁘다 → 바빠요 · 예쁘다 → 예뻐요",
+        "exceptions": "Applies to ALL ㅡ-stem verbs/adjectives!"
+      },
+      {
+        "type": "ㄹ 탈락",
+        "rule": "ㄹ drops before ㄴ, ㅂ, ㅅ (Remember: '노비사'!)",
+        "examples": "살다 → 사세요 / 삽니다 / 사는 · 알다 → 아는",
+        "exceptions": "Applies to ALL ㄹ-stem verbs/adjectives!"
+      },
+      {
+        "type": "ㅅ 불규칙",
+        "rule": "ㅅ drops before vowel (vowels do NOT merge)",
+        "examples": "낫다 → 나아요 · 짓다 → 지어요 · 붓다 → 부어요",
+        "exceptions": "웃다(웃어요), 씻다(씻어요), 벗다(벗어요)"
+      },
+      {
+        "type": "ㅎ 불규칙",
+        "rule": "ㅎ drops before ㄴ/ㅁ/vowel (colors & 이렇다/그렇다)",
+        "examples": "그렇다 → 그래요 / 그런 · 빨갛다 → 빨개요 / 빨간",
+        "exceptions": "좋다(좋아요), 넣다(넣어요), 많다(많아요)"
+      }
+    ],
+    "conjunctions": [
+      {
+        "group": "Contrast (但是 / しかし)",
+        "items": [
+          {
+            "ko": "근데",
+            "romaja": "geun-de",
+            "en": "but / by the way (spoken)",
+            "jp_cn": "でも・ところで / 可是(口语)"
+          },
+          {
+            "ko": "그런데",
+            "romaja": "geu-reon-de",
+            "en": "however / by the way",
+            "jp_cn": "ところが / 但是·不过"
+          },
+          {
+            "ko": "하지만",
+            "romaja": "ha-ji-man",
+            "en": "but / however",
+            "jp_cn": "しかし / 但是"
+          },
+          {
+            "ko": "그러나",
+            "romaja": "geu-reo-na",
+            "en": "however (written/formal)",
+            "jp_cn": "しかしながら / 然而(书面)"
+          },
+          {
+            "ko": "도리어 / 오히려",
+            "romaja": "do-ri-eo / o-hi-ryeo",
+            "en": "on the contrary / rather",
+            "jp_cn": "むしろ / 反而"
+          }
+        ]
+      },
+      {
+        "group": "Cause & Result (所以 / だから)",
+        "items": [
+          {
+            "ko": "그래서",
+            "romaja": "geu-rae-seo",
+            "en": "so / therefore (everyday)",
+            "jp_cn": "だから / 所以"
+          },
+          {
+            "ko": "따라서",
+            "romaja": "tta-ra-seo",
+            "en": "consequently / therefore (formal)",
+            "jp_cn": "したがって / 因此(书面)"
+          },
+          {
+            "ko": "그러면 / 그럼",
+            "romaja": "geu-reo-myeon / geu-reom",
+            "en": "then / if so",
+            "jp_cn": "それでは・じゃあ / 那么"
+          },
+          {
+            "ko": "즉",
+            "romaja": "jeuk",
+            "en": "that is / namely (即)",
+            "jp_cn": "すなわち / 即"
+          }
+        ]
+      },
+      {
+        "group": "Addition & Sequence (而且 / そして)",
+        "items": [
+          {
+            "ko": "그리고",
+            "romaja": "geu-ri-go",
+            "en": "and / and then",
+            "jp_cn": "そして / 然后·并且"
+          },
+          {
+            "ko": "이어 / 이어서",
+            "romaja": "i-eo / i-eo-seo",
+            "en": "following / next",
+            "jp_cn": "続いて / 接着"
+          },
+          {
+            "ko": "게다가",
+            "romaja": "ge-da-ga",
+            "en": "moreover / on top of that",
+            "jp_cn": "その上 / 而且·何况"
+          },
+          {
+            "ko": "더구나",
+            "romaja": "deo-gu-na",
+            "en": "furthermore / especially",
+            "jp_cn": "さらに / 尤其·况且"
+          },
+          {
+            "ko": "및",
+            "romaja": "mit",
+            "en": "and / as well as (formal)",
+            "jp_cn": "及び / 及·与"
+          }
+        ]
+      },
+      {
+        "group": "Choice & Summary (或者·无论如何)",
+        "items": [
+          {
+            "ko": "아니면",
+            "romaja": "a-ni-myeon",
+            "en": "or / otherwise (spoken)",
+            "jp_cn": "それとも / 或者(口语)"
+          },
+          {
+            "ko": "또는 / 혹은",
+            "romaja": "tto-neun / ho-geun",
+            "en": "or (written/formal)",
+            "jp_cn": "または・あるいは / 或者"
+          },
+          {
+            "ko": "예컨대",
+            "romaja": "ye-keon-dae",
+            "en": "for example (formal)",
+            "jp_cn": "例えば / 例如"
+          },
+          {
+            "ko": "아무튼 / 어쨌든 / 하여튼",
+            "romaja": "a-mu-teun / eo-jjaet-deun",
+            "en": "anyway / in any case",
+            "jp_cn": "とにかく / 无论如何·总之"
+          }
+        ]
+      }
+    ]
+  },
+  "vocab": {
+    "intro": "You already use Anki for vocab — use this TOPIK Cognate Explorer to spot free Hanja/Japanese sound-alikes and export any level directly to Anki (.tsv)!",
+    "levels": [
+      {
+        "id": "topik1",
+        "badge": "TOPIK 1",
+        "title": "TOPIK 1 High-Yield & Hanja/JP Shortcuts",
+        "items": [
+          {
+            "ko": "약속",
+            "romaja": "yak-ssok",
+            "en": "promise / appointment",
+            "hanja": "約束",
+            "jp": "やくそく",
+            "ex": "오늘 친구와 약속이 있어요."
+          },
+          {
+            "ko": "준비",
+            "romaja": "jun-bi",
+            "en": "preparation",
+            "hanja": "準備",
+            "jp": "じゅんび",
+            "ex": "여행 준비를 다 했어요."
+          },
+          {
+            "ko": "도서관",
+            "romaja": "do-seo-gwan",
+            "en": "library",
+            "hanja": "図書館",
+            "jp": "としょかん",
+            "ex": "도서관에서 책을 빌렸어요."
+          },
+          {
+            "ko": "가족",
+            "romaja": "ga-jok",
+            "en": "family",
+            "hanja": "家族",
+            "jp": "かぞく",
+            "ex": "가족과 함께 저녁을 먹어요."
+          },
+          {
+            "ko": "시간",
+            "romaja": "si-gan",
+            "en": "time / hour",
+            "hanja": "時間",
+            "jp": "じかん",
+            "ex": "주말에 시간이 있어요?"
+          },
+          {
+            "ko": "운동",
+            "romaja": "un-dong",
+            "en": "exercise",
+            "hanja": "運動",
+            "jp": "うんどう",
+            "ex": "아침마다 공원에서 운동해요."
+          },
+          {
+            "ko": "여행",
+            "romaja": "yeo-haeng",
+            "en": "travel",
+            "hanja": "旅行",
+            "jp": "りょこう",
+            "ex": "혼자 여행하는 것을 좋아해요."
+          },
+          {
+            "ko": "기분",
+            "romaja": "gi-bun",
+            "en": "mood / feeling",
+            "hanja": "気分",
+            "jp": "きぶん",
+            "ex": "오늘 기분이 정말 좋아요."
+          },
+          {
+            "ko": "편리하다",
+            "romaja": "pyeol-li-ha-da",
+            "en": "convenient",
+            "hanja": "便利",
+            "jp": "べんり",
+            "ex": "서울 지하철은 아주 편리해요."
+          },
+          {
+            "ko": "간단하다",
+            "romaja": "gan-da-na-da",
+            "en": "simple",
+            "hanja": "簡単",
+            "jp": "かんたん",
+            "ex": "아침은 간단하게 먹어요."
+          }
+        ]
+      },
+      {
+        "id": "topik2",
+        "badge": "TOPIK 2",
+        "title": "TOPIK 2 (Sejong 2–3 / Vitamin 2) Cognate Boost",
+        "items": [
+          {
+            "ko": "결혼",
+            "romaja": "gyeol-hon",
+            "en": "marriage",
+            "hanja": "結婚",
+            "jp": "けっこん",
+            "ex": "미래에 결혼하지 않아요."
+          },
+          {
+            "ko": "자유",
+            "romaja": "ja-yu",
+            "en": "freedom",
+            "hanja": "自由",
+            "jp": "じゆう",
+            "ex": "나에게 자유를 더 선호해."
+          },
+          {
+            "ko": "존중하다",
+            "romaja": "jon-jung-ha-da",
+            "en": "to respect",
+            "hanja": "尊重",
+            "jp": "そんちょう",
+            "ex": "스스로를 존중하고 사랑해요."
+          },
+          {
+            "ko": "기대하다",
+            "romaja": "gi-dae-ha-da",
+            "en": "to expect / look forward",
+            "hanja": "期待",
+            "jp": "きたい",
+            "ex": "주말 콘서트를 기대하고 있어요."
+          },
+          {
+            "ko": "만족하다",
+            "romaja": "man-jo-ka-da",
+            "en": "to be satisfied",
+            "hanja": "満足",
+            "jp": "まんぞく",
+            "ex": "지금 생활에 만족해요."
+          },
+          {
+            "ko": "선택",
+            "romaja": "seon-taek",
+            "en": "choice / selection",
+            "hanja": "選択",
+            "jp": "せんたく",
+            "ex": "모든 사람은 자신의 선택을 해요."
+          },
+          {
+            "ko": "연락",
+            "romaja": "yeol-lak",
+            "en": "contact",
+            "hanja": "連絡",
+            "jp": "れんらく",
+            "ex": "도착하면 꼭 연락해 주세요."
+          },
+          {
+            "ko": "경험",
+            "romaja": "gyeong-heom",
+            "en": "experience",
+            "hanja": "経験",
+            "jp": "けいけん",
+            "ex": "좋은 경험이 되었어요."
+          },
+          {
+            "ko": "관심",
+            "romaja": "gwan-sim",
+            "en": "interest",
+            "hanja": "関心",
+            "jp": "かんしん",
+            "ex": "한국 문화에 관심이 많아요."
+          },
+          {
+            "ko": "습관",
+            "romaja": "seup-kkwan",
+            "en": "habit",
+            "hanja": "習慣",
+            "jp": "しゅうかん",
+            "ex": "매일 읽는 습관을 만들었어요."
+          }
+        ]
+      },
+      {
+        "id": "topik34",
+        "badge": "TOPIK 3–4",
+        "title": "TOPIK 3–4 (TOPIK II Reading & Essay Core)",
+        "items": [
+          {
+            "ko": "현대인",
+            "romaja": "hyeon-dae-in",
+            "en": "modern person",
+            "hanja": "現代人",
+            "jp": "げんだいじん",
+            "ex": "많은 현대인이 수면 부족을 겪어요."
+          },
+          {
+            "ko": "영향",
+            "romaja": "yeong-hyang",
+            "en": "influence / impact",
+            "hanja": "影響",
+            "jp": "えいきょう",
+            "ex": "수면은 건강에 큰 영향을 미쳐요."
+          },
+          {
+            "ko": "포함하다",
+            "romaja": "po-ham-ha-da",
+            "en": "to include",
+            "hanja": "包含",
+            "jp": "ふくむ(包含)",
+            "ex": "이 가격에 아침 식사가 포함돼요."
+          },
+          {
+            "ko": "선호하다",
+            "romaja": "seon-ho-ha-da",
+            "en": "to prefer",
+            "hanja": "選好",
+            "jp": "好む(選好)",
+            "ex": "조용한 카페를 선호해요."
+          },
+          {
+            "ko": "단순함",
+            "romaja": "dan-sun-ham",
+            "en": "simplicity",
+            "hanja": "単純",
+            "jp": "たんじゅん",
+            "ex": "혼자서 단순함과 행복을 느껴요."
+          },
+          {
+            "ko": "부족하다",
+            "romaja": "bu-jo-ka-da",
+            "en": "to be lacking / insufficient",
+            "hanja": "不足",
+            "jp": "ふそく",
+            "ex": "요즘 잠이 많이 부족해요."
+          },
+          {
+            "ko": "집중력",
+            "romaja": "jip-jjung-nyeok",
+            "en": "concentration",
+            "hanja": "集中力",
+            "jp": "しゅうちゅうりょく",
+            "ex": "아침에 집중력이 가장 높아요."
+          },
+          {
+            "ko": "변화",
+            "romaja": "byeon-hwa",
+            "en": "change / transformation",
+            "hanja": "変化",
+            "jp": "へんか",
+            "ex": "작은 습관이 큰 변화를 만들어요."
+          }
+        ]
+      }
+    ]
+  },
+  "grammar_index": [
+    {
+      "id": "g-ieyo",
+      "pattern": "N-이에요/예요 & N-이/가 아니다",
+      "meaning": "To be N / To NOT be N",
+      "jp_cn": "JP: 〜です / 〜ではありません · CN: 是 / 不是",
+      "level_id": "topik1",
+      "level_badge": "TOPIK 1",
+      "day_id": "t1-w1-d1",
+      "day_label": "Day 1",
+      "textbook_ref": "Sejong 1 Ch 1–2 · Vitamin 1 Ch 1"
+    },
+    {
+      "id": "g-eunneun-iga",
+      "pattern": "N-은/는 vs N-이/가",
+      "meaning": "Topic/Contrast marker vs Subject/New-info marker",
+      "jp_cn": "JP: は (은/는) vs が (이/가) — nearly identical!",
+      "level_id": "topik1",
+      "level_badge": "TOPIK 1",
+      "day_id": "t1-w1-d1",
+      "day_label": "Day 1",
+      "textbook_ref": "Sejong 1 Ch 1–2 · Vitamin 1 Ch 1"
+    },
+    {
+      "id": "g-e-eseo",
+      "pattern": "Place-에 vs Place-에서",
+      "meaning": "Static location / destination vs Action location / 'from'",
+      "jp_cn": "JP: に (에) vs で・から (에서) · CN: 在(静态)/去 vs 在(动作)/从",
+      "level_id": "topik1",
+      "level_badge": "TOPIK 1",
+      "day_id": "t1-w1-d1",
+      "day_label": "Day 1",
+      "textbook_ref": "Sejong 1 Ch 1–2 · Vitamin 1 Ch 1"
+    },
+    {
+      "id": "g-an-mot",
+      "pattern": "안 / -지 않다 vs 못 / -지 못하다",
+      "meaning": "Don't (choice/fact) vs Can't (inability/circumstance)",
+      "jp_cn": "JP: 〜ない (안) vs 〜できない (못) · CN: 不 vs 不能/没能",
+      "level_id": "topik1",
+      "level_badge": "TOPIK 1",
+      "day_id": "t1-w1-d2",
+      "day_label": "Day 2",
+      "textbook_ref": "Sejong 1 Ch 5–8 · Vitamin 1 Ch 3"
+    },
+    {
+      "id": "g-gosipda",
+      "pattern": "V-고 싶다",
+      "meaning": "Want to V (1st & 2nd person only!)",
+      "jp_cn": "JP: 〜たい · CN: 想做…",
+      "level_id": "topik1",
+      "level_badge": "TOPIK 1",
+      "day_id": "t1-w1-d2",
+      "day_label": "Day 2",
+      "textbook_ref": "Sejong 1 Ch 5–8 · Vitamin 1 Ch 3"
+    },
+    {
+      "id": "g-useyo-juseyo",
+      "pattern": "V-(으)세요 & V-아/어 주세요",
+      "meaning": "Please do (polite command) / Please do FOR me",
+      "jp_cn": "JP: 〜てください (세요) / 〜てくれますか (아/어 주세요) · CN: 请… / 请帮我…",
+      "level_id": "topik1",
+      "level_badge": "TOPIK 1",
+      "day_id": "t1-w1-d2",
+      "day_label": "Day 2",
+      "textbook_ref": "Sejong 1 Ch 5–8 · Vitamin 1 Ch 3"
+    },
+    {
+      "id": "g-go-aseo",
+      "pattern": "V-고 vs A/V-아/어서",
+      "meaning": "And / then (independent) vs Because / and then (tight sequence)",
+      "jp_cn": "JP: 〜て (고/아/어서) / 〜ので (아/어서) · CN: 和·然后 vs 因为·接着",
+      "level_id": "topik1",
+      "level_badge": "TOPIK 1",
+      "day_id": "t1-w2-d1",
+      "day_label": "Day 3",
+      "textbook_ref": "Sejong 1 Ch 10–12 · Vitamin 1 Ch 5"
+    },
+    {
+      "id": "g-myeonseo",
+      "pattern": "V-(으)면서",
+      "meaning": "While doing V1, (same subject) does V2",
+      "jp_cn": "JP: 〜ながら · CN: 一边…一边…",
+      "level_id": "topik1",
+      "level_badge": "TOPIK 1",
+      "day_id": "t1-w2-d1",
+      "day_label": "Day 3",
+      "textbook_ref": "Sejong 1 Ch 10–12 · Vitamin 1 Ch 5"
+    },
+    {
+      "id": "g-su-itda",
+      "pattern": "V-(으)ㄹ 수 있다 / 없다 & -아/어도 되다 / -(으)면 안 되다",
+      "meaning": "Can / cannot V · May I V / Must not V",
+      "jp_cn": "JP: 〜ことができる / 〜てもいい / 〜てはいけない · CN: 能/不能 · 可以/不可以",
+      "level_id": "topik1",
+      "level_badge": "TOPIK 1",
+      "day_id": "t1-w2-d2",
+      "day_label": "Day 4",
+      "textbook_ref": "Sejong 2 Ch 1–4 · Vitamin 1 Ch 6"
+    },
+    {
+      "id": "g-modifiers",
+      "pattern": "Noun Modifiers: A-(으)ㄴ N · V-는 N (pres) · V-(으)ㄴ N (past) · V-(으)ㄹ N (fut)",
+      "meaning": "Adjective/Verb describing a Noun (the N that...)",
+      "jp_cn": "JP: 連体形 (食べる人 / 食べた人) · CN: …的 + 名词",
+      "level_id": "topik1",
+      "level_badge": "TOPIK 1",
+      "day_id": "t1-w2-d2",
+      "day_label": "Day 4",
+      "textbook_ref": "Sejong 2 Ch 1–4 · Vitamin 1 Ch 6"
+    },
+    {
+      "id": "g-ryeogo-giro",
+      "pattern": "V-(으)려고 하다 vs V-기로 하다",
+      "meaning": "Intend to / plan to vs Decided to / agreed to",
+      "jp_cn": "JP: 〜ようと思う vs 〜ことにする · CN: 打算做 vs 决定做",
+      "level_id": "topik2",
+      "level_badge": "TOPIK 2",
+      "day_id": "t2-w1-d1",
+      "day_label": "Day 1",
+      "textbook_ref": "Sejong 2 Ch 11–13 · Vitamin 2 Ch 1"
+    },
+    {
+      "id": "g-boda-jeok",
+      "pattern": "V-아/어 보다 & V-(으)ㄴ 적이 있다/없다",
+      "meaning": "Try doing V / Have (never) experienced V",
+      "jp_cn": "JP: 〜てみる / 〜たことがある · CN: 试着做 / 曾经做过",
+      "level_id": "topik2",
+      "level_badge": "TOPIK 2",
+      "day_id": "t2-w1-d1",
+      "day_label": "Day 1",
+      "textbook_ref": "Sejong 2 Ch 11–13 · Vitamin 2 Ch 1"
+    },
+    {
+      "id": "g-neunde",
+      "pattern": "A-(으)ㄴ데 / V-는데 / N-인데",
+      "meaning": "Sets background context / soft 'but' / 'and so...'",
+      "jp_cn": "JP: 〜んですが / 〜けれど · CN: …但是 / (铺垫背景)",
+      "level_id": "topik2",
+      "level_badge": "TOPIK 2",
+      "day_id": "t2-w2-d1",
+      "day_label": "Day 2",
+      "textbook_ref": "Sejong 3 Ch 1–5 · Vitamin 2 Ch 3"
+    },
+    {
+      "id": "g-giwihaeseo",
+      "pattern": "V-기 위해서 / N-을/를 위해서",
+      "meaning": "In order to V / For the sake of N",
+      "jp_cn": "JP: 〜ために · CN: 为了…",
+      "level_id": "topik2",
+      "level_badge": "TOPIK 2",
+      "day_id": "t2-w2-d1",
+      "day_label": "Day 2",
+      "textbook_ref": "Sejong 3 Ch 1–5 · Vitamin 2 Ch 3"
+    },
+    {
+      "id": "g-nikka-ttaemune",
+      "pattern": "-(으)니까 vs -기 때문에",
+      "meaning": "Because (subjective / pairs with commands) vs Because (clear objective cause)",
+      "jp_cn": "JP: 〜から (니까) vs 〜せいで・〜ため (때문에) · CN: 因为(可接祈使) vs 因为(客观原因)",
+      "level_id": "topik2",
+      "level_badge": "TOPIK 2",
+      "day_id": "t2-w2-d1",
+      "day_label": "Day 2",
+      "textbook_ref": "Sejong 3 Ch 1–5 · Vitamin 2 Ch 3"
+    },
+    {
+      "id": "g-gedoeda",
+      "pattern": "V-게 되다",
+      "meaning": "Come to / end up / turn out to V (change by circumstance)",
+      "jp_cn": "JP: 〜ようになる / 〜ことになる · CN: 变得… / 成为…",
+      "level_id": "topik2",
+      "level_badge": "TOPIK 2",
+      "day_id": "t2-w3-d1",
+      "day_label": "Day 3 · YOU ARE HERE",
+      "textbook_ref": "Sejong 3 Ch 6–8 (Dream Sower) · Vitamin 2 Ch 4"
+    },
+    {
+      "id": "g-gonaseo",
+      "pattern": "V-고 나서",
+      "meaning": "After finishing V1, do V2",
+      "jp_cn": "JP: 〜てから · CN: 做完…以后",
+      "level_id": "topik2",
+      "level_badge": "TOPIK 2",
+      "day_id": "t2-w3-d1",
+      "day_label": "Day 3 · YOU ARE HERE",
+      "textbook_ref": "Sejong 3 Ch 6–8 (Dream Sower) · Vitamin 2 Ch 4"
+    },
+    {
+      "id": "g-goitda",
+      "pattern": "V-고 있다",
+      "meaning": "Be in the middle of V-ing / wearing (resultant state)",
+      "jp_cn": "JP: 〜ている · CN: 正在做… / 穿着…",
+      "level_id": "topik2",
+      "level_badge": "TOPIK 2",
+      "day_id": "t2-w3-d1",
+      "day_label": "Day 3 · YOU ARE HERE",
+      "textbook_ref": "Sejong 3 Ch 6–8 (Dream Sower) · Vitamin 2 Ch 4"
+    },
+    {
+      "id": "g-geotgatda",
+      "pattern": "A-(으)ㄴ / V-는 / -(으)ㄹ 것 같다",
+      "meaning": "It seems / looks like / I think (soft opinion or guess)",
+      "jp_cn": "JP: 〜みたいだ / 〜と思う · CN: 好像… / 似乎…",
+      "level_id": "topik2",
+      "level_badge": "TOPIK 2",
+      "day_id": "t2-w3-d2",
+      "day_label": "Day 4",
+      "textbook_ref": "Sejong 3 Ch 8–10 · Vitamin 2 Ch 5"
+    },
+    {
+      "id": "g-naboda",
+      "pattern": "V-나 보다 / A-(으)ㄴ가 보다",
+      "meaning": "Must be / seems like (inference from direct evidence!)",
+      "jp_cn": "JP: 〜ようだ / 〜らしい (根拠あり) · CN: 看来… / 好像(有依据)",
+      "level_id": "topik2",
+      "level_badge": "TOPIK 2",
+      "day_id": "t2-w3-d2",
+      "day_label": "Day 4",
+      "textbook_ref": "Sejong 3 Ch 8–10 · Vitamin 2 Ch 5"
+    },
+    {
+      "id": "g-jul-alda",
+      "pattern": "V-(으)ㄹ 줄 알다 / 모르다 & -나요? / -(으)ㄴ가요?",
+      "meaning": "Know how to V / Don't know how to V · Soft polite questions",
+      "jp_cn": "JP: 〜方を知っている / 〜でしょうか(柔らかな質問) · CN: 会做… / 委婉疑问",
+      "level_id": "topik2",
+      "level_badge": "TOPIK 2",
+      "day_id": "t2-w3-d2",
+      "day_label": "Day 4",
+      "textbook_ref": "Sejong 3 Ch 8–10 · Vitamin 2 Ch 5"
+    },
+    {
+      "id": "g-geodeunyo",
+      "pattern": "A/V-거든요 & A/V-네요 & A/V-는걸요",
+      "meaning": "Giving a reason listener doesn't know / Expressing surprise / Mildly countering or exclaiming",
+      "jp_cn": "JP: 〜んですよ (거든요) / 〜ですね!(네요) / 〜ものですよ(는걸요) · CN: 因为…嘛 / 真…呀 / 其实…呢",
+      "level_id": "topik2",
+      "level_badge": "TOPIK 2",
+      "day_id": "t2-w4-d1",
+      "day_label": "Day 5",
+      "textbook_ref": "Sejong 3 Ch 11–13 · Vitamin 2 Ch 6"
+    },
+    {
+      "id": "g-gonhada-gidohada",
+      "pattern": "V-곤 하다 · V-기도 하다 · V-는 길이다",
+      "meaning": "Used to / often do · Also sometimes do · Be on the way to",
+      "jp_cn": "JP: よく〜したものだ / 〜することもある / 〜途中だ · CN: 常常… / 也做… / 去…的路上",
+      "level_id": "topik2",
+      "level_badge": "TOPIK 2",
+      "day_id": "t2-w4-d1",
+      "day_label": "Day 5",
+      "textbook_ref": "Sejong 3 Ch 11–13 · Vitamin 2 Ch 6"
+    },
+    {
+      "id": "g-indirect-quote",
+      "pattern": "Statement -ㄴ/는대요 · Adj -대요 · Noun -(이)래요 · Question -냬요 · Command -(으)래요 · Suggestion -재요",
+      "meaning": "I heard that... / (Someone) said that...",
+      "jp_cn": "JP: 〜そうだ / 〜と言っていた (伝聞・間接話法) · CN: 听说… / 说…(间接引语)",
+      "level_id": "topik2",
+      "level_badge": "TOPIK 2",
+      "day_id": "t2-w4-d2",
+      "day_label": "Day 6",
+      "textbook_ref": "Sejong 3 Ch 13–14 · Vitamin 2 Ch 7"
+    },
+    {
+      "id": "g-neurago-barame",
+      "pattern": "V-느라고 vs V-는 바람에",
+      "meaning": "Because I was busy doing V (same subj, neg result) vs Because V unexpectedly happened (neg result)",
+      "jp_cn": "JP: 〜するのに(忙しくて) vs 〜したせいで(急に) · CN: 因为忙着做… / 因为(意外)…导致",
+      "level_id": "topik34",
+      "level_badge": "TOPIK 3–4",
+      "day_id": "t3-w1-d1",
+      "day_label": "Day 1",
+      "textbook_ref": "Sejong 4 Ch 1–3 · Vitamin 3 Ch 1"
+    },
+    {
+      "id": "g-dabomyeon",
+      "pattern": "V-다 보면",
+      "meaning": "If you keep doing V, eventually you'll find/become...",
+      "jp_cn": "JP: 〜し続けていると / 〜しているうちに · CN: 如果继续做…的话(自然就会…)",
+      "level_id": "topik34",
+      "level_badge": "TOPIK 3–4",
+      "day_id": "t3-w1-d1",
+      "day_label": "Day 1",
+      "textbook_ref": "Sejong 4 Ch 1–3 · Vitamin 3 Ch 1"
+    },
+    {
+      "id": "g-giman-cheok",
+      "pattern": "V-기만 하면 되다 · A/V-는 척하다 · V-고자 하다",
+      "meaning": "All you need to do is V · Pretend to V · Intend/wish to V (formal)",
+      "jp_cn": "JP: 〜さえすればいい / 〜ふりをする / 〜ようとする · CN: 只要做…就可以 / 装作… / 打算做…(书面)",
+      "level_id": "topik34",
+      "level_badge": "TOPIK 3–4",
+      "day_id": "t3-w1-d2",
+      "day_label": "Day 2",
+      "textbook_ref": "Sejong 4 Ch 4–7 · Vitamin 3 Ch 3"
+    },
+    {
+      "id": "g-dasipi-dani-namana",
+      "pattern": "V-다시피 · A/V-다니 · V-나 마나 · V-듯이 · 될 수 있는 대로 / -ㄴ 한",
+      "meaning": "As you know/see · Surprise ('To think that...!') · Pointless whether or not · As if · As much as possible",
+      "jp_cn": "JP: ご存じの通り / 〜なんて! / 〜ても無駄 / 〜のように / できるだけ · CN: 正如… / 居然… / 不管是否都 / 像…一样 / 尽可能",
+      "level_id": "topik34",
+      "level_badge": "TOPIK 3–4",
+      "day_id": "t3-w1-d2",
+      "day_label": "Day 2",
+      "textbook_ref": "Sejong 4 Ch 4–7 · Vitamin 3 Ch 3"
+    }
+  ]
+}
