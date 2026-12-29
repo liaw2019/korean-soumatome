@@ -28,40 +28,58 @@ def _g(
 
 SOUMATOME_DATA = {
     "pacing_guide": {
-        "title": "Soumatome × Shin Kanzen Master Grammar Roadmap",
-        "subtitle": "115 essential TOPIK 1–4 grammar points structured into daily 15–25 min spreads, aligned with Sejong 1–4, Vitamin Korean 1–3, and HowToStudyKorean.",
+        "title": "TOPIK 1–6 Grammar Studio (Soumatome × Shin Kanzen Master)",
+        "subtitle": "160+ essential Korean grammar patterns across TOPIK 1 to TOPIK 6, organized by level and function category with EN / 日本語 / 中文 bridges.",
         "current_beacon": {
             "day_id": "t2-w3-d1",
-            "label": "Halfway Sejong 3 (TOPIK 2 · W3 D1)",
-            "advice": "Use the Master Index to skim TOPIK 1 & TOPIK 2 Weeks 1–2, then do 1 daily spread from TOPIK 2 Week 3 + 1 short Reading passage per day.",
+            "label": "Halfway Sejong 3 (TOPIK 2 · W3)",
+            "advice": "Browse by TOPIK 1–6 level and filter by function category (Particles, Cause, Contrast, Quotes, Rhetoric), or follow the daily pacing spreads.",
         },
         "tracks": [
             {
                 "id": "topik1",
                 "badge": "TOPIK 1",
-                "title": "TOPIK I · Level 1 (40 Grammar Points)",
-                "textbooks": "Sejong 1–2 · Vitamin Korean 1",
-                "pace": "2 Weeks · 7 Daily Spreads · ~15 min/day",
+                "title": "TOPIK 1 · Core Foundations",
+                "textbooks": "Sejong 1–2 · Vitamin 1",
+                "pace": "2 Weeks · ~15 min/day",
                 "vocab_target": "~800 words",
                 "goal": "All core particles (은/는, 이/가, 에/에서, 밖에, 마다), tenses, negation, connectors, and noun modifiers.",
             },
             {
                 "id": "topik2",
                 "badge": "TOPIK 2",
-                "title": "TOPIK I · Level 2 (41 Grammar Points)",
+                "title": "TOPIK 2 · Elementary-Intermediate",
                 "textbooks": "Dream Sower / Sejong 2–3 · Vitamin 2",
-                "pace": "4 Weeks · 7 Daily Spreads · ~20 min/day",
+                "pace": "4 Weeks · ~20 min/day",
                 "vocab_target": "~1,800 words",
-                "goal": "Intentions, state changes (-게 되다/-아/어지다), soft endings (-거든요/-잖아요/-네요), guesses, habits, and all indirect quotations.",
+                "goal": "Intentions, auxiliaries (-아/어 놓다/버리다), state changes, soft endings (-거든요/-잖아요), and indirect quotations.",
             },
             {
-                "id": "topik34",
-                "badge": "TOPIK 3–4",
-                "title": "TOPIK II · Level 3–4 (34 Grammar Points)",
-                "textbooks": "Sejong 4 · Vitamin 3 · TOPIK II Core",
-                "pace": "2 Weeks · 6 Daily Spreads · ~25 min/day",
-                "vocab_target": "~3,500 words",
-                "goal": "Shin Kanzen Master intermediate depth: negative causes, concessions, limits, attitudes, and formal essay connectors.",
+                "id": "topik3",
+                "badge": "TOPIK 3",
+                "title": "TOPIK 3 · Lower Intermediate",
+                "textbooks": "Sejong 4 · Vitamin 3",
+                "pace": "3 Weeks · ~20 min/day",
+                "vocab_target": "~3,000 words",
+                "goal": "Negative causes (-느라고/-는 바람에), concessions (-는데도/-반면에), conditions (-수록/-다 보면), and nuances.",
+            },
+            {
+                "id": "topik4",
+                "badge": "TOPIK 4",
+                "title": "TOPIK 4 · Upper Intermediate",
+                "textbooks": "Sejong 5–6 · Vitamin 4",
+                "pace": "4 Weeks · ~25 min/day",
+                "vocab_target": "~4,500 words",
+                "goal": "News/essay patterns: -자마자, -채로, -(으)ㄹ까 봐, -더니, -는 김에, -아/어 봤자, -기 일쑤이다, -는 법이다.",
+            },
+            {
+                "id": "topik56",
+                "badge": "TOPIK 5–6",
+                "title": "TOPIK 5–6 · Advanced & Rhetoric",
+                "textbooks": "Sejong 7–8 · TOPIK II High-Score",
+                "pace": "6 Weeks · ~30 min/day",
+                "vocab_target": "~6,500+ words",
+                "goal": "Formal essays & editorials: -(으)ㅁ에 따라, -(으)로 인하여, -(으)ㄹ지언정, -느니 차라리, -기 짝이 없다, -(으)ㄹ 따름이다.",
             },
         ],
     },
@@ -393,12 +411,12 @@ SOUMATOME_DATA = {
             ],
         },
         # =========================================================
-        # TOPIK 3–4 — 34 DISTINCT SHIN KANZEN MASTER-LEVEL POINTS
+        # TOPIK 3 — 30 DISTINCT LOWER-INTERMEDIATE POINTS
         # =========================================================
         {
-            "id": "topik34",
-            "badge": "TOPIK 3–4",
-            "title": "TOPIK 3–4 · Intermediate Mastery (34 Points)",
+            "id": "topik3",
+            "badge": "TOPIK 3",
+            "title": "TOPIK 3 · Lower Intermediate (Sejong 4 / Vitamin 3)",
             "textbooks": "Sejong 4 · Vitamin 3 · TOPIK II Core",
             "weeks": [
                 {
@@ -505,6 +523,136 @@ SOUMATOME_DATA = {
                             "quiz": [
                                 {"q": "Translate 'That café is worth visiting (行く価値がある)': 그 카페는 가 볼 ___.", "options": ["만해요", "편이에요", "텐데요"], "answer": 0, "explain": "-(으)ㄹ 만하다 = worth doing (〜する価値がある)."},
                                 {"q": "Translate 'the coffee I was drinking (unfinished)': 제가 마시___ 커피", "options": ["던", "는", "ㄹ"], "answer": 0, "explain": "-던 marks a past habitual or unfinished action → 마시던 커피."},
+                            ],
+                        },
+                    ],
+                },
+            ],
+        },
+        # =========================================================
+        # TOPIK 4 — 24 DISTINCT UPPER-INTERMEDIATE POINTS
+        # =========================================================
+        {
+            "id": "topik4",
+            "badge": "TOPIK 4",
+            "title": "TOPIK 4 · Upper Intermediate (Sejong 5–6 / Vitamin 4)",
+            "textbooks": "Sejong 5–6 · Vitamin Korean 4",
+            "weeks": [
+                {
+                    "id": "t4-w1",
+                    "title": "Time, Sequence, State & Cause Nuances",
+                    "days": [
+                        {
+                            "id": "t4-w1-d1",
+                            "day_label": "Unit 1",
+                            "title": "Immediate Sequence & Simultaneous States (-자마자, -채로, -는 김에, -던 차에, -더니, -았/었더니)",
+                            "textbook_ref": "Sejong 5 · Vitamin 4",
+                            "est_minutes": 25,
+                            "summary": "Precision time and observation connectors seen in every TOPIK 4 listening & reading text.",
+                            "grammar": [
+                                _g("g-jamaja", "V-자마자", "Time", "As soon as V1, V2 happens", "Verb stem + 자마자 (NO past tense!)", "JP: 〜た途端に / 〜するやいなや · CN: 一…就…", "Immediate transition from V1 to V2.", [("집에 도착하자마자 샤워했어요.", "ji-be do-cha-ka-ja-ma-ja sya-wo-hae-sseo-yo.", "As soon as I got home, I showered.", "家に着くやいなやシャワーを浴びた")]),
+                                _g("g-chaero", "V-(으)ㄴ 채(로)", "Aspect", "While keeping the state of V (as is)", "V-(으)ㄴ 채로 (same subject)", "JP: 〜たまま · CN: 保持…的状态 / 穿着…", "Exact twin of Japanese 〜たまま!", [("안경을 쓴 채로 잠이 들었어요.", "an-gyeong-eul sseun chae-ro ja-mi deu-reo-sseo-yo.", "I fell asleep with my glasses still on.", "眼鏡をかけたまま眠ってしまった")]),
+                                _g("g-neungime", "V-(으)ㄴ/는 김에", "Connectors", "While you're at it / Since you're already doing V", "V-는 김에 (ongoing/planned) · V-(으)ㄴ 김에 (completed)", "JP: 〜ついでに · CN: 顺便… / 趁着…", "Exact twin of Japanese 〜ついでに!", [("시내에 나간 김에 책도 샀어요.", "si-nae-e na-gan gi-me chaek-tto sa-sseo-yo.", "While I was out downtown, I bought a book too.", "街に出たついでに本も買った")]),
+                                _g("g-deonchae", "V-던 차에 / V-(으)려던 차에", "Time", "Just when I was about to / in the middle of", "V-(으)려던 차에", "JP: 〜しようとしていたところに · CN: 正打算…的时候(刚好)", "Great for coincidences!", [("마침 전화하려던 차에 연락이 왔어요.", "ma-chim jeon-hwa-ha-ryeo-deon cha-e yeol-la-gi wa-sseo-yo.", "Just as I was about to call, you reached out!", "ちょうど電話しようとしていたところに連絡が来た")]),
+                                _g("g-deoni", "A/V-더니 & -았/었더니", "Cause", "Observed past trend → change (-더니) · I did X → discovered Y (-았/었더니)", "2nd/3rd subj + 더니 · 1st subj + 았/었더니", "JP: 〜していたら(変化) / 〜してみたら · CN: 刚才还…结果… / 我试着…结果发现…", "Crucial TOPIK 4 distinction: -더니 = 3rd person; -았/었더니 = 1st person action leading to discovery.", [("아침에는 맑더니 오후에 비가 와요.", "a-chi-me-neun mak-tteo-ni o-hu-e bi-ga wa-yo.", "It was clear this morning, and now it's raining.", "朝は晴れていたのに午後は雨だ")]),
+                                _g("g-eulkkabwa", "A/V-(으)ㄹ까 봐", "Cause", "Worried that… / Because I'm afraid that…", "A/V-(으)ㄹ까 봐 (서)", "JP: 〜するのではないかと心配して · CN: 担心… / 生怕…", "Extremely common in both speech and TOPIK II!", [("늦을까 봐 택시를 탔어요.", "neu-jeul-kka bwa taek-ssi-reul ta-sseo-yo.", "I took a taxi because I was worried I'd be late.", "遅れるかと思ってタクシーに乗った")]),
+                            ],
+                            "quiz": [
+                                {"q": "Translate 'I slept with the light on (電気をつけたまま)': 불을 켠 ___ 잤어요.", "options": ["채로", "김에", "자마자"], "answer": 0, "explain": "-(으)ㄴ 채로 = 〜たまま (keeping a state)."},
+                            ],
+                        },
+                        {
+                            "id": "t4-w1-d2",
+                            "day_label": "Unit 2",
+                            "title": "Futility, Habits, Emphasis & Scope (-아/어 봤자, -기 일쑤이다, -는 법이다, -조차, -마저, -치고)",
+                            "textbook_ref": "Sejong 6 · Vitamin 4",
+                            "est_minutes": 25,
+                            "summary": "Express 'even if you try it's pointless', 'all too often', 'even (extreme)', and 'for a…'.",
+                            "grammar": [
+                                _g("g-bwatjja", "A/V-아/어 봤자", "Contrast", "Even if you try V, it's no use", "V-아/어 봤자 (소용없어요)", "JP: 〜してみたところで(無駄) · CN: 就算试着…也没用", "Pessimistic/realistic cousin of -아/어도.", [("지금 뛰어 봤자 기차를 못 타요.", "ji-geum ttwi-eo bwat-jja gi-cha-reul mot ta-yo.", "Even if we run now, we won't catch the train.", "今走ったところで電車に乗れない")]),
+                                _g("g-ilssu", "V-기 일쑤이다", "Habits", "Be prone to / All too often (negative habit)", "Verb stem + 기 일쑤예요 / 입니다", "JP: 〜しがちだ / よく〜する(悪い癖) · CN: 动不动就… / 经常(不好)", "Always describes an undesirable recurring habit.", [("바쁘다 보면 약속을 잊어버리기 일쑤예요.", "ba-ppeu-da bo-myeon yak-sso-geul i-jeo-beo-ri-gi il-ssu-ye-yo.", "When I get busy, I all too often forget appointments.", "忙しいと約束を忘れがちです")]),
+                                _g("g-beobida", "A/V-(으)ㄴ/는 법이다", "Nuance", "It is natural / In the nature of things that…", "V-는 법이다 · A-(으)ㄴ 법이다", "JP: 〜ものだ(当然の道理) · CN: 本来就是…的(常理)", "Close cousin of -기 마련이다; states a general life law.", [("노력하면 좋은 결과가 따르는 법이에요.", "no-ryeo-ka-myeon jo-eun gyeol-gwa-ga tta-reu-neun beo-bi-e-yo.", "If you put in effort, good results naturally follow.", "努力すれば良い結果がついてくるものだ")]),
+                                _g("g-jocha", "N-조차", "Particles", "Even N (minimum expectation unmet!)", "Noun + 조차 (+ negative)", "JP: 〜さえ · CN: 连…都(不)", "Stronger than 도 — implies even the most basic thing failed.", [("너무 바빠서 물 마실 시간조차 없어요.", "neo-mu ba-ppa-seo mul ma-sil si-gan-jo-cha eop-sseo-yo.", "I'm so busy I don't even have time to drink water.", "水を飲む時間さえない")]),
+                                _g("g-majeo", "N-마저", "Particles", "Even the last remaining N", "Noun + 마저", "JP: 〜まで(最後のものまで) · CN: 就连最后的…也", "Implies everything else is gone, and now even the final one too.", [("믿었던 친구마저 나를 떠났어요.", "mi-deot-tteon chin-gu-ma-jeo na-reul tteo-na-sseo-yo.", "Even the friend I trusted left me.", "信じていた友達まで私を離れた")]),
+                                _g("g-chigo", "N-치고", "Particles", "For a N (considering it's N) · Every single N without exception", "N치고 (+ adj/neg)", "JP: 〜にしては / 〜ともあろうものが · CN: 作为…来说 / 凡是…没有不…", "Two classic uses: 겨울치고 따뜻해요 (warm for winter) & 공짜치고 좋다.", [("겨울 날씨치고는 꽤 따뜻하네요.", "gyeo-ul nal-ssi-chi-go-neun kkwae tta-tteu-ta-ne-yo.", "For winter weather, it's quite warm!", "冬の天気にしてはかなり暖かいですね")]),
+                            ],
+                            "quiz": [
+                                {"q": "Translate 'Even my name (名前さえ) he forgot': 제 이름___ 잊어버렸어요.", "options": ["조차", "치고", "밖에"], "answer": 0, "explain": "N-조차 = 〜さえ (even the most basic thing)."},
+                            ],
+                        },
+                        {
+                            "id": "t4-w1-d3",
+                            "day_label": "Unit 3",
+                            "title": "Nuanced Aspect & Deduction (-는 셈이다, -는 둥 마는 둥, -는 통에, -아/어 대다, -다간, -기에 앞서)",
+                            "textbook_ref": "Sejong 6 · TOPIK II Reading",
+                            "est_minutes": 25,
+                            "summary": "Rich expressive idioms and formal transitions that push you past TOPIK 4.",
+                            "grammar": [
+                                _g("g-semida", "A/V-(으)ㄴ/는 셈이다", "Evaluation", "Practically / In effect / Amounts to", "V-(으)ㄴ/는 셈이에요", "JP: 〜ようなものだ / 〜計算になる · CN: 算是… / 相当于…", "Summarizes a situation loosely ('basically finished').", [("이 정도면 거의 다 끝난 셈이에요.", "i jeong-do-myeon geo-ui da kkeun-nan se-mi-e-yo.", "At this point, it's practically all finished.", "これくらいならほぼ終わったようなものだ")]),
+                                _g("g-dungman", "V-(으)ㄴ/는 둥 마는 둥", "Nuance", "Half-heartedly / Barely doing V", "V-는 둥 마는 둥 하다", "JP: 〜するやらしないやら(いい加減に) · CN: 敷衍地… / 似做非做", "Describes careless or rushed action.", [("아침을 먹는 둥 마는 둥 하고 나갔어요.", "a-chi-meul meong-neun dung ma-neun dung ha-go na-ga-sseo-yo.", "I barely ate breakfast and rushed out.", "朝ご飯を食べるか食べないかで出かけた")]),
+                                _g("g-neuntonge", "V-는 통에 / N 통에", "Cause", "Amid the commotion/chaos of… (neg result)", "V-는 통에", "JP: 〜騒ぎのせいで · CN: 在…混乱/吵闹中(导致)", "Always involves a chaotic, noisy, or hectic cause.", [("아이들이 떠드는 통에 집중을 못 했어요.", "a-i-deu-ri tteo-deu-neun tong-e jip-jjung-eul mo-tae-sseo-yo.", "Because the kids were making a racket, I couldn't focus.", "子供たちが騒ぐせいで集中できなかった")]),
+                                _g("g-aodaeda", "V-아/어 대다", "Aspect", "Keep doing V excessively / nonstop", "Verb stem + 아/어 대요", "JP: 〜しまくる / やたらと〜する · CN: 没完没了地…", "Slightly exasperated tone for repeated intense actions.", [("밤새 기침을 해 대서 잠을 못 잤어요.", "bam-sae gi-chi-meul hae dae-seo ja-meul mot jja-sseo-yo.", "I kept coughing all night so I couldn't sleep.", "一晩中咳き込み続けて寝られなかった")]),
+                                _g("g-dagan", "V-다간 (다가는)", "Condition", "If you keep doing V like this, [bad outcome]!", "Verb stem + 다간(는)", "JP: 〜していたら(悪い結果になる) · CN: 要是继续这样…的话(会出事)", "Warning pattern — always followed by a negative consequence.", [("계속 그렇게 무리하다간 쓰러질 거예요.", "gye-sok geu-reo-ke mu-ri-ha-da-gan sseu-reo-jil kkeo-ye-yo.", "If you keep pushing yourself like that, you'll collapse.", "そんなに無理をしていたら倒れますよ")]),
+                                _g("g-gieapseo", "V-기에 앞서 / N에 앞서", "Connectors", "Prior to / Before (formal speech & essays)", "N에 앞서 · V-기에 앞서", "JP: 〜に先立って · CN: 在…之前(书面/演讲)", "Classic TOPIK II opening phrase.", [("발표를 시작하기에 앞서 감사 말씀을 드립니다.", "bal-pyo-reul si-ja-ka-gi-e ap-sseo gam-sa mal-sseu-meul deu-rim-ni-da.", "Before starting the presentation, I'd like to express my thanks.", "発表に先立ち感謝申し上げます")]),
+                            ],
+                            "quiz": [
+                                {"q": "Translate 'Before beginning the meeting (会議に先立ち)': 회의를 시작하___ 안내 말씀 드리겠습니다.", "options": ["기에 앞서", "는 통에", "는 셈이에요"], "answer": 0, "explain": "-기에 앞서 = 〜に先立って (formal 'prior to')."},
+                            ],
+                        },
+                    ],
+                },
+            ],
+        },
+        # =========================================================
+        # TOPIK 5–6 — 20 DISTINCT ADVANCED & EDITORIAL POINTS
+        # =========================================================
+        {
+            "id": "topik56",
+            "badge": "TOPIK 5–6",
+            "title": "TOPIK 5–6 · Advanced & Academic Rhetoric",
+            "textbooks": "Sejong 7–8 · TOPIK II High-Score",
+            "weeks": [
+                {
+                    "id": "t56-w1",
+                    "title": "Formal Essays, News & High-Level Concessions",
+                    "days": [
+                        {
+                            "id": "t56-w1-d1",
+                            "day_label": "Unit 1",
+                            "title": "Academic Cause, Change & Concession (-(으)ㅁ에 따라, -(으)로 인하여, -(으)ㅁ에도 불구하고, -(으)ㄹ지언정, -(으)ㄹ 뿐더러, -느니 차라리)",
+                            "textbook_ref": "TOPIK 5–6 Essay & Reading Core",
+                            "est_minutes": 30,
+                            "summary": "The high-scoring written structures that appear in every TOPIK 5–6 editorial and Q54 essay.",
+                            "grammar": [
+                                _g("g-mettara", "A/V-(으)ㅁ에 따라 / N에 따라", "Connectors", "In accordance with / As X changes, Y changes", "V-(으)ㅁ에 따라 · N에 따라", "JP: 〜に伴って / 〜に従って · CN: 随着… / 根据…", "Exact twin of Japanese 〜に伴って! Essential for TOPIK Q53 graph descriptions.", [("1인 가구가 증가함에 따라 소형 주택 수요가 늘고 있다.", "i-rin ga-gu-ga jeung-ga-ha-me tta-ra so-hyeong ju-taek su-yo-ga neul-go it-tta.", "As single-person households increase, demand for small housing is growing.", "単身世帯の増加に伴い小型住宅の需要が増えている")]),
+                                _g("g-inhayeo", "N-(으)로 인하여 / 인해", "Cause", "Due to / Owing to (formal cause)", "Noun + (으)로 인해(서) / 인한 N", "JP: 〜によって / 〜により · CN: 由于… / 因…所致", "Formal news/essay equivalent of 때문에.", [("기후 변화로 인해 이상 기온 현상이 잦아지고 있다.", "gi-hu byeon-hwa-ro i-nae i-sang gi-on hyeon-sang-i ja-ja-ji-go it-tta.", "Due to climate change, abnormal temperature events are becoming frequent.", "気候変動により異常気温現象が頻発している")]),
+                                _g("g-bulguhago", "A/V-(으)ㅁ에도 불구하고 / N에도 불구하고", "Contrast", "Notwithstanding / Despite (formal)", "V-(으)ㅁ에도 불구하고 · N에도 불구하고", "JP: 〜にもかかわらず · CN: 尽管…仍然…", "Formal written counterpart of -는데도.", [("어려운 여건에도 불구하고 프로젝트를 성공적으로 마쳤다.", "eo-ryeo-un yeo-kkeo-ne-do bul-gu-ha-go peu-ro-jek-teu-reul seong-gong-jeo-geu-ro ma-chyeot-tta.", "Despite difficult conditions, we completed the project successfully.", "厳しい条件にもかかわらず成功裏に終えた")]),
+                                _g("g-jieonjeong", "A/V-(으)ㄹ지언정 / -(으)ㄹ망정", "Contrast", "Even if I were to X, I would never Y", "Stem + (으)ㄹ지언정", "JP: 〜ことはあっても(決して〜ない) · CN: 宁可…也绝不…", "Dramatic, resolute concession in formal essays.", [("실패할지언정 포기하지는 않겠다.", "sil-pae-hal-jji-eon-jeong po-gi-ha-ji-neun an-ket-tta.", "Even if I fail, I will never give up.", "失敗することはあっても諦めはしない")]),
+                                _g("g-ppundeoreo", "A/V-(으)ㄹ 뿐더러", "Connectors", "Not only…, moreover… (formal)", "Stem + (으)ㄹ 뿐더러", "JP: 〜ばかりでなく · CN: 不仅…而且…(书面)", "Elevated sibling of -(으)ㄹ 뿐만 아니라.", [("이 정책은 비용이 적게 들 뿐더러 효과도 크다.", "i jeong-chae-geun bi-yong-i jeok-kke deul ppun-deo-reo hyo-kwa-do keu-da.", "This policy not only costs little, its effect is also large.", "費用が少ないばかりでなく効果も大きい")]),
+                                _g("g-neuni", "V-느니 차라리 / V-(으)ㄹ 바에야", "Choice", "Rather than doing X, I'd sooner do Y", "V-느니 차라리 · V-(으)ㄹ 바에야", "JP: 〜するくらいならいっそ〜する · CN: 与其…不如干脆…", "Expresses strong preference against an undesirable option.", [("불평만 하느니 차라리 직접 해결하는 게 낫다.", "bul-pyeong-man ha-neu-ni cha-ra-ri jik-jjeop hae-gyeo-ra-neun ge nat-tta.", "Rather than just complaining, it's better to solve it yourself.", "文句ばかり言うくらいならいっそ自分で解決する方がましだ")]),
+                            ],
+                            "quiz": [
+                                {"q": "TOPIK Q53 Graph phrase: 'As smartphone usage increased (増加に伴い)': 스마트폰 사용이 증가___.", "options": ["함에 따라", "할지언정", "하느니"], "answer": 0, "explain": "-(으)ㅁ에 따라 = 〜に伴って (as X changes, Y changes)."},
+                            ],
+                        },
+                        {
+                            "id": "t56-w1-d2",
+                            "day_label": "Unit 2",
+                            "title": "Advanced Rhetoric & Idiomatic Endings (-기 나름이다, -기 짝이 없다, -다 못해, -(으)ㄹ 따름이다, -(으)ㄹ 나위 없다, -기에 망정이지, -는 족족)",
+                            "textbook_ref": "TOPIK 5–6 High-Score Mastery",
+                            "est_minutes": 30,
+                            "summary": "Master-level idioms that distinguish TOPIK 6 readers and writers.",
+                            "grammar": [
+                                _g("g-nareum", "V-기 나름이다 / N 나름이다", "Nuance", "Depends entirely on how one does V", "V-기 나름이에요 / 입니다", "JP: 〜次第だ · CN: 全看怎么… / 取决于…", "Classic proverb-like structure: 생각하기 나름이다 (it depends on how you think).", [("인생은 마음먹기 나름이라고 합니다.", "in-saeng-eun ma-eum-meok-kki na-reu-mi-ra-go ham-ni-da.", "They say life depends on how you set your mind.", "人生は心の持ちよう次第だと言います")]),
+                                _g("g-jjagieopda", "A-기 짝이 없다", "Evaluation", "Exceedingly / Beyond words (Adj)", "Adjective stem + 기 짝이 없다", "JP: この上なく〜だ / 極めて〜だ · CN: 无比… / 极其…", "Emphatic literary/formal intensifier (고맙기 짝이 없다, 어이없기 짝이 없다).", [("그의 무책임한 태도는 실망스럽기 짝이 없다.", "geu-e mu-chae-gi-man tae-do-neun sil-mang-sseu-reop-kki jja-gi eop-tta.", "His irresponsible attitude is utterly disappointing.", "無責任な態度はこの上なく失望させられる")]),
+                                _g("g-damotae", "A/V-다 못해", "Cause", "Unable to bear/hold back X any longer, ended up Y", "Stem + 다 못해", "JP: 〜しきれずに / 〜のあまり · CN: 实在忍受不了…以至于…", "Shows an emotion or action reaching its breaking point.", [("기다리다 못해 먼저 출발했어요.", "gi-da-ri-da mo-tae meon-jeo chul-ba-rae-sseo-yo.", "Unable to wait any longer, I left first.", "待ちきれずに先に出発しました")]),
+                                _g("g-ttareum", "A/V-(으)ㄹ 따름이다", "Endings", "Can only / Merely / Nothing more than (formal)", "Stem + (으)ㄹ 따름입니다", "JP: 〜ばかりだ / 〜のみである · CN: 只是…而已(书面)", "Humble, formal ending (감사할 따름입니다 = I can only be grateful).", [("도움을 주신 분들께 감사할 따름입니다.", "do-u-meul ju-sin bun-deul-kke gam-sa-hal tta-reu-mim-ni-da.", "I am simply grateful to everyone who helped.", "助けてくださった方々に感謝するばかりです")]),
+                                _g("g-nawi", "V-(으)ㄹ 나위 없다", "Evaluation", "Could not be better / Leaves nothing to be desired", "더할 나위 없다 / 말할 나위 없다", "JP: この上ない / 言うまでもない · CN: 无可挑剔 / 不言而喻", "Set idioms: 더할 나위 없이 좋다 (couldn't be better), 말할 나위 없다 (needless to say).", [("여행하기에 더할 나위 없이 좋은 날씨다.", "yeo-haeng-ha-gi-e deo-hal na-wi eop-ssi jo-eun nal-ssi-da.", "It's weather that couldn't be better for traveling.", "旅行するのにこの上なく良い天気だ")]),
+                                _g("g-mangjeong", "A/V-기에 망정이지", "Nuance", "Thankfully X happened, otherwise [disaster]!", "Past/Pres + 기에 망정이지 (그렇지 않았으면…)", "JP: 〜だったからよかったものの · CN: 幸亏…不然就糟了", "Expresses huge relief at narrowly avoiding a bad outcome.", [("일찍 출발했기에 망정이지 하마터면 놓칠 뻔했어요.", "il-jjik chul-ba-raet-kki-e mang-jeong-i-ji ha-ma-teo-myeon no-chil ppeo-nae-sseo-yo.", "Good thing we left early, otherwise we would've missed it!", "早く出発したからよかったものの危うく乗り遅れるところだった")]),
+                                _g("g-jokjok", "V-는 족족", "Time", "Every single time without fail (as soon as each one)", "Verb stem + 는 족족", "JP: 〜するそばから / 〜するたびに全部 · CN: 每…一个就…一个", "Vivid repetition: 버는 족족 쓰다 (spend money as fast as you earn it).", [("새 단어를 외우는 족족 까먹는 것 같아요.", "sae da-neo-reul oe-u-neun jok-jjok kka-meong-neun geot ga-ta-yo.", "It feels like I forget new words as fast as I memorize them.", "新しい単語を覚えるそばから忘れる気がします")]),
+                            ],
+                            "quiz": [
+                                {"q": "Translate 'It depends on how you use it (使い方次第だ)': 사용하기 ___.", "options": ["나름이에요", "짝이 없어요", "망정이지요"], "answer": 0, "explain": "-기 나름이다 = 〜次第だ (depends on how one does it)."},
                             ],
                         },
                     ],

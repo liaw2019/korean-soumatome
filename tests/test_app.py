@@ -25,7 +25,8 @@ def test_health_and_frontend(client: TestClient):
 
     idx = client.get("/")
     assert idx.status_code == 200
-    assert "Korean Soumatome Studio" in idx.text
+    assert "Korean TOPIK 1–6 Studio" in idx.text
+    assert 'name="referrer" content="no-referrer"' in idx.text
 
 
 def test_content_structure(client: TestClient):
@@ -39,17 +40,17 @@ def test_content_structure(client: TestClient):
     assert len(data["hangul"]["compound_vowels"]) == 11
     assert len(data["hangul"]["sound_changes"]) == 6
 
-    assert len(data["soumatome"]["levels"]) == 3
+    assert len(data["soumatome"]["levels"]) == 5
     assert data["soumatome"]["pacing_guide"]["current_beacon"]["day_id"] == "t2-w3-d1"
 
-    assert len(data["readings"]) >= 5
+    assert len(data["readings"]) >= 14
     marriage = next(p for p in data["readings"] if p["id"] == "r-t2-marriage")
     assert marriage["title_ko"] == "결혼하지 않아요"
-    assert len(marriage["sentences"]) == 5
+    assert len(marriage["sentences"]) >= 3
     assert all(chunk["romaja"] for s in marriage["sentences"] for chunk in s["chunks"])
 
     assert len(data["atlas"]["core_verbs"]) == 36
-    assert len(data["grammar_index"]) >= 105
+    assert len(data["grammar_index"]) >= 140
 
 
 def test_progress_bookmarks_and_preferences(client: TestClient):

@@ -14,12 +14,13 @@ const state = {
   activeLevelId: "topik2",
   activeDayId: "t2-w3-d1",
   activeReadingLevel: "all",
-  activeReadingId: "r-t2-marriage",
+  activeReadingId: "r-t2-subway",
   readingTestMode: false,
   atlasSearch: "",
   atlasLevelFilter: "all",
   atlasCatFilter: "all",
   vocabLevel: "topik2",
+  vocabCat: "all",
   hangulQuizItem: null,
 };
 
@@ -524,8 +525,10 @@ function renderReading() {
           ${[
             ["all", "All Levels"],
             ["topik1", "TOPIK 1"],
-            ["topik2", "TOPIK 2 (Sejong 2–3)"],
-            ["topik34", "TOPIK 3–4"],
+            ["topik2", "TOPIK 2"],
+            ["topik3", "TOPIK 3"],
+            ["topik4", "TOPIK 4"],
+            ["topik56", "TOPIK 5–6"],
           ]
             .map(
               ([id, label]) =>
@@ -821,7 +824,9 @@ function renderAtlas() {
           ["all", "All Levels"],
           ["topik1", "TOPIK 1"],
           ["topik2", "TOPIK 2"],
-          ["topik34", "TOPIK 3–4"],
+          ["topik3", "TOPIK 3"],
+          ["topik4", "TOPIK 4"],
+          ["topik56", "TOPIK 5–6"],
         ]
           .map(
             ([id, label]) =>
@@ -1028,12 +1033,17 @@ function renderVocab() {
   const root = document.getElementById("tab-vocab");
   const v = state.content.vocab;
   const activeLvl = v.levels.find((l) => l.id === state.vocabLevel) || v.levels[0];
+  const cats = ["all", ...Array.from(new Set(activeLvl.items.map((it) => it.cat || "General")))];
+  const visibleItems =
+    state.vocabCat === "all"
+      ? activeLvl.items
+      : activeLvl.items.filter((it) => (it.cat || "General") === state.vocabCat);
 
   root.innerHTML = `
     <div class="card">
       <div class="section-header">
         <div>
-          <h2>TOPIK Vocab &amp; Hanja/Japanese Bridge</h2>
+          <h2>TOPIK 1–6 Vocab &amp; Hanja/Japanese Bridge</h2>
           <p>${esc(v.intro)}</p>
         </div>
         <div style="display:flex; gap:8px; flex-wrap:wrap;">
@@ -1041,16 +1051,25 @@ function renderVocab() {
             ⬇ Export ${esc(activeLvl.badge)} Vocab (.tsv)
           </button>
           <button class="btn" data-export-scope="vocab" data-export-level="all">
-            ⬇ All Vocab (.tsv)
+            ⬇ All TOPIK 1–6 Vocab (.tsv)
           </button>
         </div>
       </div>
 
-      <div class="pill-row" style="margin-bottom:14px;">
+      <div class="pill-row" style="margin-bottom:8px;">
         ${v.levels
           .map(
             (l) =>
-              `<button class="filter-pill ${l.id === activeLvl.id ? "active" : ""}" data-vlvl="${esc(l.id)}">${esc(l.badge)} · ${esc(l.title)}</button>`
+              `<button class="filter-pill ${l.id === activeLvl.id ? "active" : ""}" data-vlvl="${esc(l.id)}">${esc(l.badge)}</button>`
+          )
+          .join("")}
+      </div>
+
+      <div class="pill-row" style="margin-bottom:14px;">
+        ${cats
+          .map(
+            (c) =>
+              `<button class="filter-pill ${state.vocabCat === c ? "active" : ""}" data-vcat="${esc(c)}">${c === "all" ? "All Categories" : esc(c)}</button>`
           )
           .join("")}
       </div>
@@ -1059,6 +1078,7 @@ function renderVocab() {
         <table class="clean-table">
           <thead>
             <tr>
+              <th>Category</th>
               <th>Korean</th>
               <th>English</th>
               <th class="jpcn-text">Hanja · 日本語</th>
@@ -1067,10 +1087,11 @@ function renderVocab() {
             </tr>
           </thead>
           <tbody>
-            ${activeLvl.items
+            ${visibleItems
               .map(
                 (it) => `
               <tr>
+                <td><span class="badge soft">${esc(it.cat || "Core")}</span></td>
                 <td>
                   <strong style="font-size:15px; color:var(--primary);">${esc(it.ko)}</strong>
                   <div class="romaja-text" style="font-size:11.5px; color:var(--muted);">${esc(it.romaja)}</div>
@@ -1092,6 +1113,14 @@ function renderVocab() {
   root.querySelectorAll("[data-vlvl]").forEach((b) => {
     b.onclick = () => {
       state.vocabLevel = b.dataset.vlvl;
+      state.vocabCat = "all";
+      renderVocab();
+    };
+  });
+
+  root.querySelectorAll("[data-vcat]").forEach((b) => {
+    b.onclick = () => {
+      state.vocabCat = b.dataset.vcat;
       renderVocab();
     };
   });
@@ -1119,7 +1148,7 @@ async function init() {
     STATIC_MODE = false;
   } catch (_err) {
     STATIC_MODE = true;
-    const contentRes = await fetch("./content.json");
+    const contentRes = await fetch("./content.json?v=3");
     state.content = await contentRes.json();
     const saved = loadLocalUserState();
     if (saved) state.user = saved;

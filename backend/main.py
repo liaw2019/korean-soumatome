@@ -108,7 +108,7 @@ def update_preference(payload: PreferencePayload):
 @app.get("/api/export/anki", response_class=PlainTextResponse)
 def export_anki(
     scope: Literal["vocab", "grammar"] = Query("vocab"),
-    level: Literal["all", "topik1", "topik2", "topik34"] = Query("all"),
+    level: Literal["all", "topik1", "topik2", "topik3", "topik4", "topik56"] = Query("all"),
 ):
     buf = io.StringIO()
     writer = csv.writer(buf, delimiter="\t", lineterminator="\n")
