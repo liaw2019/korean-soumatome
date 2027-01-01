@@ -14,6 +14,7 @@ from pydantic import BaseModel, Field
 from backend.content.atlas import ATLAS_DATA
 from backend.content.hangul import HANGUL_DATA
 from backend.content.readings import READINGS_DATA
+from backend.content.resources import RESOURCES_DATA
 from backend.content.soumatome import SOUMATOME_DATA
 from backend.content.vocab import VOCAB_DATA
 from backend.db import get_all_state, init_db, set_preference, set_progress, toggle_bookmark
@@ -81,6 +82,7 @@ def get_all_content():
         "readings": READINGS_DATA,
         "atlas": ATLAS_DATA,
         "vocab": VOCAB_DATA,
+        "resources": RESOURCES_DATA,
         "grammar_index": grammar_index,
     }
 

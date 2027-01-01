@@ -11,6 +11,7 @@ sys.path.insert(0, str(ROOT))
 from backend.content.atlas import ATLAS_DATA
 from backend.content.hangul import HANGUL_DATA
 from backend.content.readings import READINGS_DATA
+from backend.content.resources import RESOURCES_DATA
 from backend.content.soumatome import SOUMATOME_DATA
 from backend.content.vocab import VOCAB_DATA
 
@@ -45,6 +46,7 @@ def build() -> None:
         "readings": READINGS_DATA,
         "atlas": ATLAS_DATA,
         "vocab": VOCAB_DATA,
+        "resources": RESOURCES_DATA,
         "grammar_index": grammar_index,
     }
 

@@ -21,6 +21,7 @@ const state = {
   atlasCatFilter: "all",
   vocabLevel: "topik2",
   vocabCat: "all",
+  resourceCat: "all",
   hangulQuizItem: null,
 };
 
@@ -1129,6 +1130,67 @@ function renderVocab() {
   bindExportButtons(root);
 }
 
+// ---------------- 6. CURATED RESOURCES TAB ----------------
+function renderResources() {
+  const root = document.getElementById("tab-resources");
+  const r = state.content.resources;
+  if (!r) return;
+  const cats = ["all", ...Array.from(new Set(r.items.map((it) => it.category)))];
+  const visible =
+    state.resourceCat === "all"
+      ? r.items
+      : r.items.filter((it) => it.category === state.resourceCat);
+
+  root.innerHTML = `
+    <div class="card">
+      <div class="section-header">
+        <div>
+          <h2>${esc(r.title)}</h2>
+          <p>${esc(r.subtitle)}</p>
+        </div>
+      </div>
+
+      <div class="pill-row" style="margin-bottom:16px;">
+        ${cats
+          .map(
+            (c) =>
+              `<button class="filter-pill ${state.resourceCat === c ? "active" : ""}" data-rescat="${esc(c)}">${c === "all" ? "All Resources" : esc(c)}</button>`
+          )
+          .join("")}
+      </div>
+
+      <div class="roadmap-grid" style="grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));">
+        ${visible
+          .map(
+            (it) => `
+          <a href="${esc(it.url)}" target="_blank" rel="noopener noreferrer" class="track-card" style="text-decoration:none; color:inherit; display:flex; flex-direction:column; justify-content:space-between; gap:10px;">
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap;">
+                <span class="badge">${esc(it.category)}</span>
+                <span class="badge soft">${esc(it.badge)}</span>
+              </div>
+              <h3 style="margin:10px 0 4px; color:var(--primary);">${esc(it.name)} ↗</h3>
+              <p style="margin:0; font-size:13px; color:var(--ink);">${esc(it.summary)}</p>
+            </div>
+            <div style="font-size:12px; color:var(--muted); border-top:1px solid var(--border); padding-top:8px;">
+              <strong>Best for:</strong> ${esc(it.best_for)}
+            </div>
+          </a>
+        `
+          )
+          .join("")}
+      </div>
+    </div>
+  `;
+
+  root.querySelectorAll("[data-rescat]").forEach((b) => {
+    b.onclick = () => {
+      state.resourceCat = b.dataset.rescat;
+      renderResources();
+    };
+  });
+}
+
 function bindAudioButtons(container) {
   container.querySelectorAll("[data-speak]").forEach((el) => {
     el.onclick = (e) => {
@@ -1148,7 +1210,7 @@ async function init() {
     STATIC_MODE = false;
   } catch (_err) {
     STATIC_MODE = true;
-    const contentRes = await fetch("./content.json?v=3");
+    const contentRes = await fetch("./content.json?v=4");
     state.content = await contentRes.json();
     const saved = loadLocalUserState();
     if (saved) state.user = saved;
@@ -1196,6 +1258,7 @@ async function init() {
   renderHangul();
   renderAtlas();
   renderVocab();
+  renderResources();
 }
 
 init().catch((err) => {

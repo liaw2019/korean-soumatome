@@ -6274,6 +6274,84 @@
       }
     ]
   },
+  "resources": {
+    "title": "Curated Korean Learning Resources",
+    "subtitle": "Hand-picked external companions for TOPIK 1–6 grammar, graded stories, vocabulary, and sentence parsing.",
+    "items": [
+      {
+        "id": "res-kgm",
+        "category": "Grammar",
+        "name": "Korean Grammar Map",
+        "url": "https://koreangrammarmap.com/",
+        "badge": "311 Patterns · TOPIK 1–6",
+        "summary": "Most comprehensive free TOPIK 1–6 grammar syllabus (L1: 59, L2: 50, L3: 56, L4: 55, L5: 50, L6: 40). Great as a Shin Kanzen Master-style master checklist.",
+        "best_for": "Full TOPIK 1–6 grammar roadmap & press/written registers"
+      },
+      {
+        "id": "res-kparticles",
+        "category": "Grammar",
+        "name": "Korean Particles (TOPIK)",
+        "url": "https://koreanparticles.com/topik",
+        "badge": "157 Lessons · NIKL Aligned",
+        "summary": "Clear, plain-English grammar & particle lessons aligned to South Korea's official NIKL curriculum, complete with romanization, common mistakes, and checks.",
+        "best_for": "Deep-diving tricky particles & avoiding beginner/intermediate mistakes"
+      },
+      {
+        "id": "res-topiklord-grammar",
+        "category": "Grammar",
+        "name": "TOPIK Lord — Grammar",
+        "url": "https://www.topiklord.com/grammar",
+        "badge": "TOPIK 1–6",
+        "summary": "Structured TOPIK grammar reference organized cleanly by level alongside TOPIK Lord's vocabulary lists.",
+        "best_for": "Fast TOPIK-level grammar review alongside vocab study"
+      },
+      {
+        "id": "res-htsk",
+        "category": "Grammar",
+        "name": "HowToStudyKorean",
+        "url": "https://www.howtostudykorean.com/",
+        "badge": "Unit 0–7",
+        "summary": "Exhaustive, long-form explanations of Korean grammar mechanics from Hangul through advanced syntax.",
+        "best_for": "When you want a thorough 'why does this work?' deep dive"
+      },
+      {
+        "id": "res-inklingo",
+        "category": "Reading",
+        "name": "Inklingo — Korean Stories",
+        "url": "https://www.inklingo.app/korean/stories/",
+        "badge": "Graded Reading",
+        "summary": "Short, engaging graded Korean stories designed specifically to build reading fluency and vocabulary in context.",
+        "best_for": "Daily reading practice to strengthen reading speed & comprehension"
+      },
+      {
+        "id": "res-mirinae",
+        "category": "Tools",
+        "name": "Mirinae Korean Explorer",
+        "url": "https://mirinae.io/",
+        "badge": "Sentence Parser",
+        "summary": "Paste any Korean sentence or paragraph to get an instant color-coded breakdown of particles, conjugations, and grammar patterns.",
+        "best_for": "Unpacking tricky sentences from stories, articles, or Sejong 3+"
+      },
+      {
+        "id": "res-topikindepth",
+        "category": "Vocab",
+        "name": "TOPIK In Depth",
+        "url": "https://topikindepth.com/en/",
+        "badge": "TOPIK 1–6 Vocab",
+        "summary": "Clean, level-sorted TOPIK 1–6 vocabulary reference — ideal for cross-checking what to add to your Anki deck.",
+        "best_for": "Tracking TOPIK 1–6 vocabulary coverage"
+      },
+      {
+        "id": "res-topiklord",
+        "category": "Vocab",
+        "name": "TOPIK Lord",
+        "url": "https://www.topiklord.com/",
+        "badge": "TOPIK 1–6 Hub",
+        "summary": "TOPIK-focused vocabulary and grammar study portal organized by official exam level.",
+        "best_for": "Level-by-level TOPIK vocab & exam prep"
+      }
+    ]
+  },
   "grammar_index": [
     {
       "id": "g-ieyo",
