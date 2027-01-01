@@ -1210,7 +1210,7 @@ async function init() {
     STATIC_MODE = false;
   } catch (_err) {
     STATIC_MODE = true;
-    const contentRes = await fetch("./content.json?v=4");
+    const contentRes = await fetch("./content.json?v=5");
     state.content = await contentRes.json();
     const saved = loadLocalUserState();
     if (saved) state.user = saved;

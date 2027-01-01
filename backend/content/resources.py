@@ -50,6 +50,15 @@ RESOURCES_DATA = {
             "best_for": "Daily reading practice to strengthen reading speed & comprehension",
         },
         {
+            "id": "res-kwp",
+            "category": "Tools",
+            "name": "Korean Wiki Project — Interactive Hangul",
+            "url": "https://www.koreanwikiproject.com/interactive/index.html",
+            "badge": "Interactive Hangul",
+            "summary": "Interactive clickable Hangul chart with native audio for consonant + vowel combinations, batchim, and sound-change drills.",
+            "best_for": "Quick Hangul sound reinforcement & syllable-block recognition",
+        },
+        {
             "id": "res-mirinae",
             "category": "Tools",
             "name": "Mirinae Korean Explorer",
